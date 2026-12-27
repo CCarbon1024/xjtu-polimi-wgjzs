@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>外国建筑史 2 · 复习网站 | History of Architecture 2</title>
+<meta name="description" content="外国建筑史 2 期末复习网站：164 道互动题库、20 讲 1767 页 PPT 逐页双语讲解、冲刺手册、按题型清单与三套模拟卷。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --paper:#f2ecdf; --paper2:#f8f3e7; --card:#fffdf7; --ink:#211b14; --ink2:#3c3428;
+  --muted:#7b7060; --line:#e2d8c4; --line2:#cfc3ab; --red:#a32e1a; --red-d:#8a2614;
+  --red2:#c0503a; --gold:#a67a22; --teal:#1b6b63;
+  --shadow:0 1px 2px rgba(60,45,20,.05), 0 10px 30px rgba(60,45,20,.07);
+  --serif:Georgia,"Times New Roman","Songti SC","Noto Serif CJK SC",serif;
+  --sans:"Segoe UI","PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6;
+  background-image:radial-gradient(rgba(120,95,50,.05) 1px, transparent 1px);background-size:22px 22px}
+a{color:inherit}
+img{display:block}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:#d3c6ad;border-radius:6px;border:2px solid var(--paper)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+/* ---------- top ---------- */
+header.top{position:sticky;top:0;z-index:50;background:rgba(242,236,223,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{max-width:1100px;margin:0 auto;padding:11px 24px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:baseline;gap:9px;text-decoration:none;white-space:nowrap}
+.brand b{font-family:var(--serif);font-size:18px;font-weight:400;letter-spacing:.03em}
+.brand span{font-size:10.5px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+.nav{margin-left:auto;display:flex;gap:20px;align-items:center}
+.nav a{font-size:13px;color:var(--ink2);text-decoration:none;padding:3px 0;border-bottom:1.5px solid transparent;transition:.15s;white-space:nowrap}
+.nav a:hover{color:var(--red);border-bottom-color:var(--red)}
+
+/* ---------- hero ---------- */
+.hero{border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(255,253,247,.55),rgba(242,236,223,0))}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:52px;align-items:center;padding:54px 0 50px}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.2vw,66px);line-height:1.02;margin:15px 0 0;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--red);margin-left:.06em}
+h1 small{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(17px,1.7vw,21px);color:var(--ink2);letter-spacing:.05em;margin-top:14px;line-height:1.45}
+.lead{font-size:14.3px;color:var(--muted);line-height:1.8;max-width:52ch;margin:16px 0 0}
+.lead b{color:var(--ink2);font-weight:600}
+.exam{display:inline-flex;align-items:center;gap:11px;margin-top:22px;border:1px solid var(--line2);background:var(--card);border-radius:2px;padding:8px 15px;font-size:12.5px;color:var(--ink2);letter-spacing:.02em}
+.exam b{font-family:var(--serif);color:var(--red);font-size:14.5px;letter-spacing:.07em;font-weight:400}
+.exam i{width:1px;height:12px;background:var(--line2);display:inline-block}
+.cta{display:flex;gap:11px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 21px;border-radius:2px;text-decoration:none;font-size:14px;letter-spacing:.02em;border:1px solid var(--red);transition:.18s}
+.btn.pri{background:var(--red);color:#fff6ec}
+.btn.pri:hover{background:var(--red-d);border-color:var(--red-d)}
+.btn.gh{border-color:var(--line2);color:var(--ink);background:rgba(255,253,247,.5)}
+.btn.gh:hover{border-color:var(--red);color:var(--red)}
+.collage{display:grid;grid-template-columns:1.12fr .88fr;grid-template-rows:1fr 1fr;gap:9px;height:396px}
+.tile{position:relative;overflow:hidden;background:#2a241b;border:1px solid var(--line2);border-radius:2px;text-decoration:none}
+.tile.tall{grid-row:1 / span 2}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease;filter:saturate(.92) contrast(1.02)}
+.tile:hover img{transform:scale(1.035)}
+.tile span{position:absolute;left:0;right:0;bottom:0;padding:22px 11px 7px;font-size:10.5px;color:#fff;letter-spacing:.04em;line-height:1.4;
+  background:linear-gradient(transparent,rgba(22,16,8,.78));font-family:var(--sans)}
+.tile span b{display:block;font-family:var(--serif);font-weight:400;font-size:12.5px;letter-spacing:.03em}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);background:var(--card);border-radius:3px;margin:34px 0 6px;box-shadow:var(--shadow)}
+.stat{padding:16px 8px 14px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:31px;color:var(--red);line-height:1.12}
+.stat span{font-size:11.5px;color:var(--muted);letter-spacing:.05em}
+
+/* ---------- sections ---------- */
+section{padding:40px 0 8px;scroll-margin-top:74px}
+.sechead{display:flex;align-items:baseline;gap:13px;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:20px}
+.sechead .no{font-family:var(--serif);font-size:13.5px;color:var(--red);letter-spacing:.06em}
+.sechead h2{font-family:var(--serif);font-weight:400;font-size:26px;margin:0;letter-spacing:.02em}
+.sechead .en{margin-left:auto;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.secintro{font-size:13.5px;color:var(--muted);line-height:1.78;margin:0 0 16px;max-width:940px}
+.secintro a{color:var(--red);text-decoration:none;border-bottom:1px solid rgba(163,46,26,.35);padding-bottom:1px}
+.secintro a:hover{border-bottom-color:var(--red)}
+
+/* ---------- feature quiz ---------- */
+.feature{display:grid;grid-template-columns:1.38fr .82fr;background:var(--card);border:1px solid var(--line2);border-left:3px solid var(--red);border-radius:3px;text-decoration:none;overflow:hidden;box-shadow:var(--shadow);transition:.2s}
+.feature:hover{transform:translateY(-2px);box-shadow:0 3px 8px rgba(60,45,20,.07),0 18px 44px rgba(60,45,20,.12)}
+.f-main{padding:25px 28px 22px}
+.tag{display:inline-block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);border:1px solid rgba(163,46,26,.35);padding:2px 8px;border-radius:2px}
+.feature h3{font-family:var(--serif);font-weight:400;font-size:29px;margin:12px 0 7px;line-height:1.2;letter-spacing:.01em}
+.feature h3 span{color:var(--red);font-style:italic}
+.feature p{color:var(--ink2);font-size:13.8px;line-height:1.75;margin:0 0 12px;max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.chip{font-size:11.5px;border:1px solid var(--line);background:var(--paper2);padding:2px 9px;border-radius:999px;color:var(--ink2);white-space:nowrap}
+.go{font-size:13.5px;color:var(--red);font-weight:600;letter-spacing:.03em}
+.f-side{border-left:1px dashed var(--line2);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;text-align:center;background:linear-gradient(155deg,#fbf6ea,#f3ebda)}
+.f-side b{font-family:var(--serif);font-weight:400;font-size:78px;color:var(--red);line-height:.95;letter-spacing:-.01em}
+.f-side small{font-size:11.5px;color:var(--muted);letter-spacing:.1em;margin-top:6px}
+.f-side .div{width:34px;height:1px;background:var(--line2);margin:13px 0 11px}
+.f-side em{font-style:normal;font-size:12.5px;color:var(--ink2);line-height:1.7}
+.f-side em span{color:var(--red);font-family:var(--serif);font-size:14px}
+
+/* ---------- resource cards ---------- */
+.grid3{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+.res{background:var(--card);border:1px solid var(--line);border-radius:3px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:.2s;box-shadow:0 1px 2px rgba(60,45,20,.04)}
+.res:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line2)}
+.rim{aspect-ratio:16/9;overflow:hidden;background:#e9e1d0;border-bottom:1px solid var(--line)}
+.rim img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.res:hover .rim img{transform:scale(1.04)}
+.rbody{padding:14px 16px 14px;display:flex;flex-direction:column;flex:1}
+.kick{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.res h3{font-family:var(--serif);font-weight:400;font-size:19.5px;margin:5px 0 6px;line-height:1.32}
+.res p{font-size:12.7px;color:var(--muted);line-height:1.68;margin:0 0 13px}
+.rmeta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--red);border-top:1px dashed var(--line);padding-top:9px;letter-spacing:.02em}
+.rmeta span:last-child{color:var(--muted);white-space:nowrap}
+
+/* ---------- lessons ---------- */
+.lessons{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin-top:4px}
+.lesson{display:flex;align-items:center;gap:12px;padding:9px 14px;border:1px solid var(--line);background:var(--card);border-radius:2px;text-decoration:none;transition:.15s}
+.lesson:hover{border-color:var(--red);color:var(--red);transform:translateX(2px)}
+.lesson .ln{font-family:var(--serif);font-size:13px;color:var(--red);width:22px;flex:none;letter-spacing:.02em}
+.lesson .lt{font-size:13.2px;flex:1;line-height:1.4}
+.lesson .lp{font-size:11px;color:var(--muted);white-space:nowrap;letter-spacing:.02em}
+.lesson:hover .lp{color:var(--red2)}
+
+/* ---------- pdf ---------- */
+.pdfs{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.pdf{display:flex;gap:14px;align-items:center;border:1px solid var(--line);background:var(--card);padding:12px 16px;text-decoration:none;border-radius:2px;transition:.16s}
+.pdf:hover{border-color:var(--red);box-shadow:0 4px 14px rgba(60,45,20,.07)}
+.ico{font-family:var(--serif);font-size:10px;letter-spacing:.09em;background:var(--red);color:#fff6ec;padding:8px 7px;border-radius:2px;flex:none;line-height:1}
+.pdf b{display:block;font-family:var(--serif);font-weight:400;font-size:15px;color:var(--ink);line-height:1.35}
+.pdf span{font-size:11.3px;color:var(--muted);letter-spacing:.02em}
+.dl{margin-left:auto;font-size:11.5px;color:var(--red);white-space:nowrap;letter-spacing:.03em}
+.files{border:1px solid var(--line);background:var(--paper2);border-radius:2px;margin-top:14px;padding:4px 16px}
+.filerow{display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line);font-size:12.6px;color:var(--muted);line-height:1.65}
+.filerow:last-child{border-bottom:none}
+.filerow code{font-family:Consolas,"SF Mono",Menlo,monospace;font-size:11.8px;color:var(--ink2);color:var(--red);flex:none}
+.filerow span{flex:1}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);margin-top:46px;padding:26px 0 34px;font-size:12px;color:var(--muted);letter-spacing:.03em}
+.footin{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+.footin b{font-family:var(--serif);font-weight:400;color:var(--ink2);font-size:13px}
+
+/* ---------- responsive ---------- */
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:34px;padding:40px 0 40px}
+  .collage{height:330px;max-width:640px}
+  .feature{grid-template-columns:1fr}
+  .f-side{border-left:none;border-top:1px dashed var(--line2);flex-direction:row;gap:18px;padding:16px}
+  .f-side .div{display:none}
+  .f-side b{font-size:56px}
+  .grid3{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  .nav{gap:13px;overflow-x:auto;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{font-size:12px}
+  .brand span{display:none}
+  .grid3{grid-template-columns:1fr}
+  .lessons{grid-template-columns:1fr}
+  .pdfs{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{border-right:none;border-bottom:1px solid var(--line);padding:13px 6px 11px}
+  .stat:nth-child(odd){border-right:1px solid var(--line)}
+  .stat:last-child{grid-column:1 / -1;border-right:none;border-bottom:none}
+  .sechead{flex-wrap:wrap}
+  .sechead .en{margin-left:0;flex-basis:100%}
+  .collage{height:280px;gap:7px}
+  .tile span{font-size:9.5px;padding:18px 8px 6px}
+  .tile span b{font-size:11px}
+  .wrap{padding:0 18px}
+  .topin{padding:9px 18px;gap:12px}
+  .f-main{padding:20px 18px 18px}
+  .feature h3{font-size:25px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="topin">
+    <a class="brand" href="index.html"><b>外国建筑史 2</b><span>Review Site</span></a>
+    <nav class="nav">
+      <a href="#quiz">互动题库</a>
+      <a href="#lessons">逐页讲解</a>
+      <a href="#pdf">打印版</a>
+      <a href="#files">随包文件</a>
+    </nav>
+  </div>
+</header>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">History of Architecture 2 · Final Review</div>
+      <h1>外国建筑史 <em>2</em>
+        <small>现代性的五种回答 · 一条逻辑线</small>
+      </h1>
+      <p class="lead">从 Piranesi 与 Ledoux 的感知危机，到铁与玻璃、Haussmann 与芝加哥、Le Corbusier 与 Mies 的空间，再到 Bauhaus、苏联先锋派与极权国家——<b>现代性不是某一年开始的风格，而是对古典秩序崩解的五种回答</b>。这站把 20 讲课件、原卷题型与三套模拟卷收在一起。</p>
+      <div class="exam"><b>12 · 29</b><i></i>期末 · 全英文<i></i>100 分钟<i></i>100 分</div>
+      <div class="cta">
+        <a class="btn pri" href="外建史2_互动题库.html">进入互动题库 →</a>
+        <a class="btn gh" href="PPT逐页双语讲解/index.html">从 PPT 逐页读起</a>
+      </div>
+    </div>
+    <div class="collage" aria-label="课程代表建筑">
+      <a class="tile tall" href="PPT逐页双语讲解/14a_密斯上.html" title="Barcelona Pavilion · Mies van der Rohe, 1929">
+        <img src="mock_assets/barcelona.jpg" alt="巴塞罗那德国馆">
+        <span><b>Barcelona Pavilion</b>Mies van der Rohe · 1929</span>
+      </a>
+      <a class="tile" href="PPT逐页双语讲解/08_赖特.html" title="Fallingwater · Frank Lloyd Wright, 1935–39">
+        <img src="mock_assets/kaufmann.jpg" alt="流水别墅">
+        <span><b>Fallingwater</b>Frank Lloyd Wright · 1935–39</span>
+      </a>
+      <a class="tile" href="PPT逐页双语讲解/18_巴西利亚.html" title="Cathedral of Brasília · Oscar Niemeyer, 1958–60">
+        <img src="mock_assets/cathedral.jpg" alt="巴西利亚大教堂">
+        <span><b>Cathedral of Brasília</b>Oscar Niemeyer · 1958–60</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="stats">
+    <div class="stat"><b>164</b><span>道互动题</span></div>
+    <div class="stat"><b>20</b><span>讲逐页讲解</span></div>
+    <div class="stat"><b>1767</b><span>页 PPT 原文对照</span></div>
+    <div class="stat"><b>3</b><span>套模拟卷（空白+答案）</span></div>
+    <div class="stat"><b>4</b><span>份 A4 打印版 PDF</span></div>
+  </div>
+
+  <section id="quiz">
+    <div class="sechead"><span class="no">01</span><h2>刷题与自测</h2><span class="en">Practice &amp; Mock Exams</span></div>
+
+    <a class="feature" href="外建史2_互动题库.html">
+      <div class="f-main">
+        <span class="tag">推荐先做</span>
+        <h3>互动题库 <span>· 164 题</span></h3>
+        <p>按上届原卷 Q1–Q10 分 10 个板块：单选、双选、填空、配对、看图识建筑、三步识图（楼 / 建筑师 / 国家）、楼层与年代排序、简答自评。每题做完即判，解析为<b>英文 Explanation + 中文解析</b>双语；模拟考按原卷结构随机组 10 题、100 分、100 分钟倒计时，错题自动进错题本。</p>
+        <div class="chips">
+          <span class="chip">模拟考 100 分钟</span>
+          <span class="chip">随机 20 题</span>
+          <span class="chip">错题本</span>
+          <span class="chip">中英双语解析</span>
+          <span class="chip">配图可放大</span>
+        </div>
+        <span class="go">打开题库 →</span>
+      </div>
+      <div class="f-side">
+        <b>164</b>
+        <small>QUESTIONS · 10 SECTIONS</small>
+        <div class="div"></div>
+        <em><span>122</span> 道客观题即时判分<br><span>42</span> 道简答与论述自评</em>
+      </div>
+    </a>
+
+    <div class="grid3">
+      <a class="res" href="外建史2_两天冲刺复习.html">
+        <div class="rim"><img src="assets/savoye_plans.jpg" alt="Villa Savoye 三层平面"></div>
+        <div class="rbody">
+          <div class="kick">Handbook · 冲刺手册</div>
+          <h3>两天冲刺复习手册</h3>
+          <p>五种危机串成一条逻辑线：Day 1 五章 + Day 2 九章，配 66 张课堂原图、12 张必认平面、原卷 10 题答案与英文作答模板。</p>
+          <div class="rmeta"><span>网页版 · 图文并茂 →</span><span>中英对照</span></div>
+        </div>
+      </a>
+      <a class="res" href="外建史2_按题型复习清单.html">
+        <div class="rim"><img src="mock_assets/palazzo_lavoro.jpg" alt="Palazzo del Lavoro, Nervi"></div>
+        <div class="rbody">
+          <div class="kick">By Question Type · 按题型</div>
+          <h3>按题型复习清单</h3>
+          <p>完全按原卷 Q1–Q10 重排：46 栋建筑速查表、17 条主题句、17 条材料事实、12 张必认图、Savoye 判层口诀与 40 余条年代轴。</p>
+          <div class="rmeta"><span>网页版 · 查漏补缺 →</span><span>10 个题型</span></div>
+        </div>
+      </a>
+      <a class="res" href="外建史2_模拟试卷三套.html">
+        <div class="rim"><img src="mock_assets/barcelona_plan.jpg" alt="Barcelona Pavilion 平面"></div>
+        <div class="rbody">
+          <div class="kick">Mock Papers · 三套模拟卷</div>
+          <h3>模拟试卷三套（空白 + 答案）</h3>
+          <p>每套 10 题 / 100 分 / 100 分钟，与原卷同构：A 同构重练、B 换角度、C 拔高。网页内可切换空白卷与答案卷，答案卷含答案速查、采分点与配图。</p>
+          <div class="rmeta"><span>网页版 · 6 份合一 →</span><span>PDF 见下</span></div>
+        </div>
+      </a>
+      <a class="res" href="PPT逐页双语讲解/识图专项.html">
+        <div class="rim"><img src="mock_assets/tugendhat.jpg" alt="Tugendhat House 平面图"></div>
+        <div class="rbody">
+          <div class="kick">Image ID · 识图专项</div>
+          <h3>识图专项 · 平立剖面自测</h3>
+          <p>133 例课件平面 / 立面 / 剖面图，按 12 讲分组：先只看图猜建筑，再逐点核对建筑师、年份、识别线索与易混提醒，附「识图三步法」。</p>
+          <div class="rmeta"><span>网页版 · 先猜后看 →</span><span>133 例 · 12 讲</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="lessons">
+    <div class="sechead"><span class="no">02</span><h2>PPT 逐页双语讲解</h2><span class="en">20 Lectures · 1767 Pages</span></div>
+    <p class="secintro">20 讲课件逐页做成卡片：每页＝原页高清图（可点击放大）＋ 英文原文 ＋ 中文对照 ＋ 考点讲解，含平面 / 立面的页面带「识图」标记。<a href="PPT逐页双语讲解/index.html">打开逐页讲解总目录 ↗</a>　另配 <a href="PPT逐页双语讲解/识图专项.html">识图专项 · 平立剖面自测（133 例）↗</a></p>
+    <div class="lessons">
+      <a class="lesson" href="PPT逐页双语讲解/01_导论_什么是建筑的现代性.html"><span class="ln">01</span><span class="lt">导论：什么是建筑中的现代性？</span><span class="lp">65 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html"><span class="ln">02</span><span class="lt">19 世纪的诸种现代性</span><span class="lp">72 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/03_铁器建筑.html"><span class="ln">03</span><span class="lt">铁器建筑：工程师的登场</span><span class="lp">80 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/04_奥斯曼与加尼叶.html"><span class="ln">04</span><span class="lt">奥斯曼巴黎改造与加尼叶歌剧院</span><span class="lp">70 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html"><span class="ln">05</span><span class="lt">皮拉内西与勒杜：古典主义的终结</span><span class="lp">80 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/06_早期城市规划.html"><span class="ln">06</span><span class="lt">早期现代城市规划</span><span class="lp">63 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/07_芝加哥.html"><span class="ln">07</span><span class="lt">芝加哥：美国大城市的诞生</span><span class="lp">90 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/08_赖特.html"><span class="ln">08</span><span class="lt">赖特：草原住宅与有机建筑</span><span class="lp">90 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/09_勒柯布西耶上.html"><span class="ln">09</span><span class="lt">勒·柯布西耶（上）：纯粹主义与新建筑五点</span><span class="lp">86 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/10_勒柯布西耶下.html"><span class="ln">10</span><span class="lt">勒·柯布西耶（下）：光辉城市与未建蓝图</span><span class="lp">120 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/11_包豪斯.html"><span class="ln">11</span><span class="lt">包豪斯：工艺、工业与现代设计教育</span><span class="lp">113 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/12_苏联先锋派.html"><span class="ln">12</span><span class="lt">苏联先锋派：构成主义与社会主义城市</span><span class="lp">128 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/13_陶特与魏玛德国.html"><span class="ln">13</span><span class="lt">陶特与魏玛德国：表现主义与社会住宅</span><span class="lp">87 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/14a_密斯上.html"><span class="ln">14A</span><span class="lt">密斯（上）：从柏林到巴塞罗那</span><span class="lp">70 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/14b_密斯下.html"><span class="ln">14B</span><span class="lt">密斯（下）：美国时期与通用空间</span><span class="lp">52 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/15_极权主义建筑.html"><span class="ln">15</span><span class="lt">极权主义建筑：意大利与苏联</span><span class="lp">166 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/16_内尔维.html"><span class="ln">16</span><span class="lt">内尔维：钢筋混凝土的结构诗学</span><span class="lp">64 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/17_阿尔托.html"><span class="ln">17</span><span class="lt">阿尔托：有机现代主义与芬兰</span><span class="lp">91 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/18_巴西利亚.html"><span class="ln">18</span><span class="lt">巴西利亚：现代主义乌托邦与新首都</span><span class="lp">110 页</span></a>
+      <a class="lesson" href="PPT逐页双语讲解/19_战后勒柯布西耶.html"><span class="ln">19</span><span class="lt">战后勒·柯布西耶：模度、朗香与昌迪加尔</span><span class="lp">70 页</span></a>
+    </div>
+  </section>
+
+  <section id="pdf">
+    <div class="sechead"><span class="no">03</span><h2>打印版 PDF</h2><span class="en">Print-ready · A4</span></div>
+    <p class="secintro">四份 A4 排版的打印版，适合离线打印或存到手机 / 平板看。网页版内容更全，PDF 适合动笔勾画。</p>
+    <div class="pdfs">
+      <a class="pdf" href="PDF打印版/外建史2_两天冲刺复习.pdf" target="_blank" rel="noopener">
+        <span class="ico">PDF</span>
+        <div><b>两天冲刺复习手册</b><span>37 页 · A4 · 含 66 张配图与原卷答案</span></div>
+        <span class="dl">打开 ↗</span>
+      </a>
+      <a class="pdf" href="PDF打印版/外建史2_按题型复习清单.pdf" target="_blank" rel="noopener">
+        <span class="ico">PDF</span>
+        <div><b>按题型复习清单</b><span>11 页 · A4 · 46 栋建筑速查 + 12 张必认图</span></div>
+        <span class="dl">打开 ↗</span>
+      </a>
+      <a class="pdf" href="PDF打印版/外建史2_模拟试卷_空白卷.pdf" target="_blank" rel="noopener">
+        <span class="ico">PDF</span>
+        <div><b>模拟试卷 · 空白卷（三套）</b><span>12 页 · A4 · A 卷 p1–4 / B 卷 p5–8 / C 卷 p9–12</span></div>
+        <span class="dl">打开 ↗</span>
+      </a>
+      <a class="pdf" href="PDF打印版/外建史2_模拟试卷_答案卷.pdf" target="_blank" rel="noopener">
+        <span class="ico">PDF</span>
+        <div><b>模拟试卷 · 答案卷（三套）</b><span>15 页 · A4 · 答案速查 + 采分点 + 双语解析</span></div>
+        <span class="dl">打开 ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="files">
+    <div class="sechead"><span class="no">04</span><h2>随包文件与部署</h2><span class="en">Files &amp; Deploy</span></div>
+    <p class="secintro">整个文件夹是纯静态站点，没有任何外部依赖或后端。换电脑后直接双击 <b>index.html</b> 即可离线使用；也可以把整个文件夹传到任意静态托管（Nginx / COS / OSS / GitHub Pages / Vercel / Netlify），入口就是 <b>index.html</b>。详细步骤见 <b>README.md</b>。</p>
+    <div class="files">
+      <div class="filerow"><code>外建史2_题库.json</code><span>164 道题的结构化题库（分类、选项、答案、双语解析），可导入 Anki 或二次加工。</span></div>
+      <div class="filerow"><code>README.md</code><span>部署说明：直接打开 / 本地起服务 / 上传到服务器与静态托管。</span></div>
+      <div class="filerow"><code>start-windows.bat</code><span>Windows 双击：在本机起一个静态服务器并打开浏览器（需要 Python）。</span></div>
+      <div class="filerow"><code>start-mac.command</code><span>macOS 双击：同上（首次可能需要在「隐私与安全性」里放行）。</span></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footin">
+    <span><b>外国建筑史 2 · 复习网站</b> — 静态站点 · 无外部依赖 · 离线可用</span>
+    <span>内容整理自课程 PPT 与上届原卷 · 仅供复习使用</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+# 外国建筑史 2 · 复习网站（部署包）
+
+纯静态网站，**不需要 Node、PHP、数据库，也没有任何外部 CDN/字体依赖**。解压后即可离线使用，也可以把整个文件夹原样上传到任意静态托管。
+
+- 站点入口：`index.html`
+- 全部资源（图片 / CSS / JS / PDF）都在本文件夹内，保持目录结构即可
+
+---
+
+## 一、换电脑后怎么用（三种方式，任选其一）
+
+### 方式 A：直接打开（最快，无需任何环境）
+
+解压后双击根目录的 **`index.html`**，用 Chrome / Edge / Safari 打开即可。
+
+- 所有页面、题库、1767 页 PPT 配图都在本地，断网也能用
+- 答题记录存在浏览器 `localStorage`（按域名隔离）
+- 小提示：用 `file://` 直接打开时个别浏览器对本地 PDF 预览较保守，点 PDF 若只是下载而不预览，改用方式 B 即可
+
+### 方式 B：本地起一个静态服务器（推荐）
+
+**Windows**：双击 `start-windows.bat`（需要已装 Python；没有则退回方式 A）
+**macOS**：双击 `start-mac.command`（首次可能需在「系统设置 → 隐私与安全性」里允许）
+**任何系统（命令行）**：
+
+```bash
+cd 外建史2_复习网站
+python3 -m http.server 8000
+# 然后浏览器打开 http://localhost:8000/
+```
+
+停止服务：终端按 `Ctrl + C`。
+
+### 方式 C：部署到服务器 / 静态托管
+
+整个文件夹就是站点根目录，入口 `index.html`，**不要只传 HTML 而漏掉 `assets/`、`mock_assets/`、`PPT逐页双语讲解/assets/`**。
+
+**Nginx**（放到 `/var/www/review/`）：
+
+```nginx
+server {
+    listen 80;
+    server_name your.domain.com;
+    root /var/www/review;
+    index index.html;
+    charset utf-8;
+
+    # 静态资源长缓存（可选）
+    location ~* \.(jpg|jpeg|png|svg|css|js|pdf)$ {
+        expires 30d;
+        add_header Cache-Control "public";
+    }
+}
+```
+
+**对象存储静态网站**（腾讯云 COS / 阿里云 OSS）：新建存储桶 → 开启「静态网站」→ 默认首页填 `index.html` → 把本文件夹内所有内容上传到桶根目录。
+
+**GitHub Pages / Vercel / Netlify**：把本文件夹作为仓库根目录推送（或直接拖拽上传），无需构建命令，发布目录填 `.` 或 `/`。
+
+> 说明：文件名和目录名含中文（UTF-8），主流的 Nginx、COS/OSS、GitHub Pages、Vercel、Netlify 都能正常处理。若部署到老旧 Windows IIS 且出现 404，请开启 URL 编码 / 将站点目录名改为英文后再试。
+
+---
+
+## 二、包里有什么
+
+```
+外建史2_复习网站/
+├── index.html                      ← 站点首页（门户导航，部署入口）
+├── favicon.svg
+├── README.md                       ← 本文件
+├── start-windows.bat / start-mac.command
+│
+├── 外建史2_互动题库.html           164 题互动题库（图片已内嵌，单文件可独立打开）
+├── 外建史2_两天冲刺复习.html        两天冲刺复习手册（网页版）
+├── 外建史2_按题型复习清单.html      按原卷 Q1–Q10 题型重排的清单
+├── 外建史2_模拟试卷三套.html        三套模拟卷（空白卷 + 答案卷共 6 份）
+├── 外建史2_题库.json               164 题结构化题库（可导入 Anki / 二次加工）
+│
+├── assets/                        冲刺手册与题型清单用的 72 张配图
+├── mock_assets/                   模拟卷与首页用的 27 张干净配图
+│
+├── PPT逐页双语讲解/               20 讲 · 1767 页逐页双语讲解
+│   ├── index.html                 逐页讲解总目录
+│   ├── 01_导论_什么是建筑的现代性.html … 19_战后勒柯布西耶.html
+│   ├── 识图专项.html               133 例平 / 立 / 剖面识图自测（按 12 讲分组）
+│   └── assets/                    lesson.css / lesson.js / pages（各讲页面图）
+│
+└── PDF打印版/
+    ├── 外建史2_两天冲刺复习.pdf          37 页
+    ├── 外建史2_按题型复习清单.pdf        11 页
+    ├── 外建史2_模拟试卷_空白卷.pdf       12 页（A p1–4 / B p5–8 / C p9–12）
+    └── 外建史2_模拟试卷_答案卷.pdf       15 页（A p1–5 / B p6–10 / C p11–15）
+```
+
+## 三、常见问题
+
+| 问题 | 说明 |
+|---|---|
+| 打开首页后图片不显示 | 说明只拷贝了 HTML，漏了 `assets/`、`mock_assets/`、`PPT逐页双语讲解/assets/`；请整文件夹一起拷贝 |
+| 题库答题记录丢了 / 想清空 | 记录存在当前浏览器的 `localStorage`（键 `wjjs2_quiz_v1`），换浏览器或清缓存会重置；题库页右下角有「清空记录」 |
+| 换了主机名后记录不见了 | 正常现象：`localStorage` 按「协议+域名+端口」隔离，`file://`、`localhost:8000` 与线上域名各自独立 |
+| 手机能用吗 | 能。页面已适配手机宽度，可把整个文件夹放到手机本地或部署到公网后用手机浏览器访问 |
+| 文件有点大 | 主要是 `PPT逐页双语讲解/assets/pages` 里的 1767 张课件原页图（约 147 MB），用于点击放大看平面图，不建议删减 |
+| 能打印吗 | 四份 PDF 就是 A4 打印版；网页版也可以用浏览器「打印 / 另存为 PDF」 |

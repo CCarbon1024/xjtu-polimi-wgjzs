@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>外建史 2 · 按题型复习清单 | Exam-Type Playbook</title>
+<style>
+:root{
+  --paper:#f7f4ed; --paper2:#fffdf8; --ink:#1d1b18; --muted:#6f685d; --line:#ded6c7;
+  --red:#a8392a; --teal:#1c5a60; --gold:#9b7427; --soft-red:#f3e3dd; --soft-teal:#dfebea; --soft-gold:#f4ecd9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;font-size:15px;line-height:1.66;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px}
+a{color:var(--teal)}
+.serif,h1,h2,h3,.ten{font-family:Georgia,"Times New Roman","Songti SC","SimSun",serif}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:60;background:rgba(247,244,237,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.top .nw{max-width:1080px;margin:0 auto;padding:0 22px;display:flex;align-items:center;gap:13px;height:44px;overflow-x:auto;white-space:nowrap}
+nav.top b{font-family:Georgia,serif;font-size:13px;letter-spacing:.03em;color:var(--red)}
+nav.top a{font-size:12px;color:var(--muted);text-decoration:none}
+nav.top a:hover{color:var(--red)}
+nav.top .sep{width:1px;height:15px;background:var(--line);flex:none}
+
+/* hero */
+header.hero{padding:46px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--red);font-weight:700}
+h1{font-weight:400;font-size:44px;line-height:1.16;margin:12px 0 8px;letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--red)}
+.sub{font-size:16.5px;color:var(--muted);max-width:820px;margin:0 0 18px}
+.meta-row{display:flex;flex-wrap:wrap;gap:9px}
+.pill{display:inline-block;font-size:12px;letter-spacing:.03em;padding:4px 11px;border:1px solid var(--line);border-radius:99px;background:var(--paper2)}
+.pill.red{border-color:#e0b6ac;background:var(--soft-red);color:var(--red)}
+.pill.teal{border-color:#b7d1d1;background:var(--soft-teal);color:var(--teal)}
+.pill.gold{border-color:#e2d0a8;background:var(--soft-gold);color:var(--gold)}
+
+/* sections */
+section{padding:34px 0 6px}
+.sec-head{display:flex;align-items:baseline;gap:13px;border-bottom:2px solid var(--ink);padding-bottom:7px;margin-bottom:14px}
+.sec-head .no{font-family:Georgia,serif;font-size:14px;color:var(--red);letter-spacing:.06em}
+.sec-head h2{font-weight:400;font-size:28px;margin:0;letter-spacing:-.01em;line-height:1.2}
+.sec-head .en{margin-left:auto;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+h3{font-weight:400;font-size:21px;margin:26px 0 4px;line-height:1.3}
+h3 .n{color:var(--red);font-style:italic;margin-right:5px}
+.lead{color:var(--muted);margin:6px 0 12px}
+.small{font-size:12.8px;color:var(--muted)}
+
+/* type card head */
+.tcard{border:1px solid var(--line);background:var(--paper2);border-radius:3px;margin:10px 0 4px;overflow:hidden;break-inside:avoid}
+.tcard .top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#efe9dc;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.tcard .qno{font-family:Georgia,serif;font-weight:700;font-size:14px;color:#fff;background:var(--ink);border-radius:2px;padding:1px 8px}
+.tcard .kind{font-weight:700;font-size:13px;letter-spacing:.02em}
+.tcard .pts{margin-left:auto;font-family:"Segoe UI",sans-serif;font-size:11px;letter-spacing:.08em;color:var(--red);font-weight:700;text-transform:uppercase}
+.tcard .body{display:grid;grid-template-columns:1.25fr 1fr;gap:0}
+.tcard .cell{padding:8px 14px 9px;font-size:13px;line-height:1.6}
+.tcard .cell + .cell{border-left:1px solid var(--line)}
+.tcard .lab{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:1px}
+
+/* callouts */
+.rule{border-left:3px solid var(--red);padding:6px 0 6px 13px;margin:10px 0;font-size:14.2px;line-height:1.65}
+.rule b{color:var(--red)}
+.tip{border-left:3px solid var(--gold);background:var(--soft-gold);padding:8px 13px;font-size:13px;color:#4a3a17;margin:12px 0;border-radius:0 3px 3px 0}
+.tip b{color:#7a5a16}
+.trap{border:1px dashed #c9bfa9;padding:8px 13px;font-size:13px;color:#4c463c;border-radius:3px;margin:12px 0}
+.trap b{color:var(--red)}
+.anskey{background:var(--soft-teal);border-left:3px solid var(--teal);padding:8px 13px;font-size:13.6px;margin:10px 0;border-radius:0 3px 3px 0}
+.anskey b{color:#123f43}
+.box{border:1px solid var(--line);background:var(--paper2);padding:11px 15px;border-radius:3px;margin:12px 0}
+.box h4{margin:0 0 5px;font-size:13.6px}
+.box p,.box li{font-size:13.2px;line-height:1.68}
+.box ul,.box ol{margin:4px 0 0;padding-left:18px}
+
+/* tables */
+table.t{width:100%;border-collapse:collapse;font-size:12.9px;margin:8px 0;background:var(--paper2)}
+table.t th,table.t td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top;line-height:1.5}
+table.t th{background:#efe9dc;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#4d4639;font-weight:700}
+table.t td.en{font-family:Georgia,serif}
+table.t td.y{white-space:nowrap;font-variant-numeric:tabular-nums}
+table.t td.c{white-space:nowrap}
+table.t tr:nth-child(even) td{background:#fcfaf4}
+table.t.mini{font-size:12.2px}
+table.t.mini th,table.t.mini td{padding:4px 7px}
+.tw{overflow-x:auto}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 6px}
+.gcard{border:1px solid var(--line);background:var(--paper2);border-radius:3px;overflow:hidden;break-inside:avoid}
+.gcard .im{height:170px;background:#fff;display:flex;align-items:center;justify-content:center;padding:5px;border-bottom:1px solid var(--line)}
+.gcard .im img{max-height:158px;max-width:100%;object-fit:contain;mix-blend-mode:multiply}
+.gcard .cap{padding:6px 9px 8px;font-size:12.4px;line-height:1.45}
+.gcard .cap b{display:block;font-family:Georgia,serif;font-weight:400;font-size:14px;line-height:1.25}
+.gcard .cap span{display:block;color:var(--muted);font-size:11.5px;margin-top:1px}
+.gcard .cap em{font-style:normal;color:var(--red);font-weight:600}
+
+/* chronology */
+.chrono{columns:2;column-gap:30px;font-size:12.6px;line-height:1.62;margin:8px 0}
+.chrono p{margin:0 0 2px;break-inside:avoid}
+.chrono b{font-family:Georgia,serif;color:var(--red);font-weight:400;display:inline-block;min-width:66px}
+.chrono i{font-style:normal;color:var(--muted)}
+
+/* checklist */
+.check{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px;font-size:13px;margin:8px 0}
+.check p{margin:2px 0;padding-left:20px;position:relative}
+.check p::before{content:"";position:absolute;left:0;top:5px;width:11px;height:11px;border:1px solid #9a927f;border-radius:2px;background:#fff}
+
+footer{border-top:1px solid var(--line);margin-top:36px;padding:16px 0 40px;color:var(--muted);font-size:12.3px}
+
+/* print */
+@page{size:A4;margin:11mm 12mm}
+@media print{
+  body{background:#fff;font-size:9.3pt;line-height:1.5}
+  nav.top,header.hero,footer{display:none!important}
+  .wrap{max-width:none;padding:0}
+  section{padding:10px 0 2px}
+  .sec-head{margin-bottom:8px;padding-bottom:4px}
+  .sec-head h2{font-size:17pt}
+  h1{font-size:26pt}
+  h3{font-size:13pt;margin:12px 0 3px}
+  .lead{margin:4px 0 7px;font-size:9.6pt}
+  .tcard{margin:7px 0 3px}
+  .tcard .cell{font-size:8.7pt;padding:5px 9px 6px}
+  .rule{font-size:9.4pt;margin:7px 0}
+  .tip,.trap,.anskey{font-size:8.6pt;padding:5px 9px;margin:8px 0}
+  .box{padding:7px 10px;margin:8px 0}
+  .box p,.box li{font-size:8.8pt}
+  table.t{font-size:8.3pt;margin:5px 0}
+  table.t.mini{font-size:8pt}
+  table.t th,table.t td{padding:3px 6px}
+  .gal{grid-template-columns:repeat(3,1fr);gap:7px}
+  .gcard .im{height:104px}
+  .gcard .im img{max-height:94px}
+  .gcard .cap{font-size:8pt;padding:4px 6px 5px}
+  .gcard .cap b{font-size:9.3pt}
+  .gcard .cap span{font-size:7.6pt}
+  .chrono{font-size:8.2pt;columns:2;column-gap:20px}
+  .check{font-size:8.8pt;gap:2px 18px}
+  .break{break-before:page}
+  .avoid{break-inside:avoid}
+  table.t tr{break-inside:avoid}
+  .chrono p{break-inside:avoid}
+  .tcard .body{grid-template-columns:1.25fr 1fr!important}
+  .tcard .cell + .cell{border-left:1px solid var(--line)!important;border-top:none!important}
+  .gal{grid-template-columns:repeat(3,1fr)!important}
+  .check{grid-template-columns:1fr 1fr!important}
+  .chrono{columns:2!important}
+}
+@media(max-width:920px){
+  .gal{grid-template-columns:1fr 1fr}
+  .tcard .body{grid-template-columns:1fr}
+  .tcard .cell + .cell{border-left:none;border-top:1px solid var(--line)}
+  .gal,.check{grid-template-columns:1fr 1fr}
+  .chrono{columns:1}
+  header.hero h1{font-size:32px}
+}
+@media(max-width:600px){
+  .gal,.check{grid-template-columns:1fr}
+  .gcard .im{height:220px}
+  .gcard .im img{max-height:206px}
+  .wrap{padding:0 15px}
+}
+</style>
+</head>
+<body>
+<nav class="top"><div class="nw">
+  <b>外建史 2 · 按题型复习</b>
+  <a href="#overview">总览</a><span class="sep"></span>
+  <a href="#q1">Q1 单选</a><a href="#q2">Q2 列举</a><a href="#q3">Q3 双选</a>
+  <a href="#q4">Q4 配对·人</a><a href="#q5">Q5 配对·主题</a><a href="#q6">Q6 材料</a>
+  <a href="#q7">Q7 小图</a><a href="#q8">Q8–Q9 大图</a><a href="#q10">Q10 平面</a>
+  <a href="#final">考前</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Exam-Type Playbook · 2026</div>
+  <h1>按题型复习清单<br><em>10 个题型，各自背什么</em></h1>
+  <p class="sub">不按“第几讲”，按“第几题”。把 20 讲 PPT 重新切成 10 个题型的必背包：每类给「考法 → 必背 → 例题 → 坑点」。配合原卷与三套模拟卷使用：先看题型，再背对应内容，最后用例题自测。</p>
+  <div class="meta-row">
+    <span class="pill red">10 个题型</span>
+    <span class="pill">原卷 + 模拟 A/B/C</span>
+    <span class="pill">46 栋建筑速查</span>
+    <span class="pill teal">17 条主题句</span>
+    <span class="pill gold">27 张配图</span>
+  </div>
+</div></header>
+
+<!-- ================= OVERVIEW ================= -->
+<section id="overview"><div class="wrap">
+  <div class="sec-head"><span class="no">00</span><h2>总览：分数分布与时间分配</h2><span class="en">Overview</span></div>
+  <p class="lead">上一届原卷 10 题、100 分：<b>82 分绑在具体作品</b>（配对 22 + 识图/平面 44 + Q3/Q6 16），只有 Q1（8）和 Q2（10）是纯立场与默写。所以先保“作品题”，再用立场题拉分。</p>
+  <div class="tw"><table class="t">
+    <tr><th>题号</th><th>卷面题型</th><th>分值</th><th>原卷答案</th><th>你要背的（本清单对应节）</th><th>节</th></tr>
+    <tr><td class="c"><b>1</b></td><td>单选 Single choice</td><td class="c">8</td><td class="c"><b>C</b></td><td>课程立场 + 5 个主题 + 干扰项特征</td><td><a href="#q1">§1</a></td></tr>
+    <tr><td class="c"><b>2</b></td><td>列举 List</td><td class="c">10</td><td>Five Points</td><td>五要点英文 + 拼写；另 3 个备用清单</td><td><a href="#q2">§2</a></td></tr>
+    <tr><td class="c"><b>3</b></td><td>双选 Choose TWO</td><td class="c">8</td><td class="c"><b>B + F</b></td><td>Barcelona 8 柱十字 + 数字池</td><td><a href="#q3">§3</a></td></tr>
+    <tr><td class="c"><b>4</b></td><td>配对（建筑 ↔ 人）</td><td class="c">10</td><td>A-4 B-1 C-5 D-2 E-3</td><td>46 栋建筑的表：建筑 / 人 / 国 / 年 / 钩子</td><td><a href="#q4">§4</a></td></tr>
+    <tr><td class="c"><b>5</b></td><td>配对（主题 ↔ 作品）</td><td class="c">12</td><td>A-2 B-4 C-5 D-3 E-6 F-1</td><td>17 条主题句 → 作品 / 人 / 关键词</td><td><a href="#q5">§5</a></td></tr>
+    <tr><td class="c"><b>6</b></td><td>单选（材料/事实）</td><td class="c">8</td><td class="c"><b>C</b></td><td>17 条材料 / 结构事实</td><td><a href="#q6">§6</a></td></tr>
+    <tr><td class="c"><b>7</b></td><td>识图（四小图）</td><td class="c">8</td><td>A 可辨*</td><td>12 张必认平面 / 照片 + 判图四步</td><td><a href="#q7">§7</a></td></tr>
+    <tr><td class="c"><b>8</b></td><td>识图（大图）</td><td class="c">12</td><td>Aalto / Baker / USA</td><td>四行模板 + 12 栋大图</td><td><a href="#q8">§8</a></td></tr>
+    <tr><td class="c"><b>9</b></td><td>识图（大图）</td><td class="c">12</td><td>Gropius / Dessau / Germany</td><td>同上 + 国家—作品对照</td><td><a href="#q8">§8</a></td></tr>
+    <tr><td class="c"><b>10</b></td><td>排序 + 标注</td><td class="c">12</td><td class="c"><b>B → A → C</b></td><td>Savoye 三层平面 + 年代轴</td><td><a href="#q10">§9</a></td></tr>
+  </table></div>
+  <p class="small">* 原卷 Q7 照片只拍清 A（Barcelona Pavilion 平面）；B/C/D 未强行认定。</p>
+
+  <div class="box avoid">
+    <h4>100 分钟的时间表（照这个顺序做，别从 Q1 往下死磕）</h4>
+    <table class="t mini" style="margin:4px 0 0">
+      <tr><th>时段</th><th>做什么</th><th>控制点</th></tr>
+      <tr><td class="c">0–30 min</td><td>Part I：Q1 → Q2 → Q3 → Q6（34 分，会就写，不会先跳）→ Q4、Q5 配对（22 分）</td><td>每道匹配不超 1 分钟；先填“一眼确定”的</td></tr>
+      <tr><td class="c">30–70 min</td><td>Part II：Q7（8）→ Q8（12）→ Q9（12）→ Q10（12）</td><td>识图先写人 / 楼 / 国三行，再补特征；Q10 先判楼层顺序</td></tr>
+      <tr><td class="c">70–85 min</td><td>回头补空：配对里剩下的、Q2 拼写检查、Q10 的 6 个标注</td><td>Q10 每个字母都要落到 A/B/C 某一层</td></tr>
+      <tr><td class="c">85–100 min</td><td>复查：<b>人名拼写、国名、楼层顺序</b></td><td>“宁简勿繁”：错的拼写比少写一句更亏</td></tr>
+    </table>
+  </div>
+</div></section>
+
+<!-- ================= Q1 ================= -->
+<section id="q1"><div class="wrap">
+  <div class="sec-head"><span class="no">01</span><h2>Q1 · 单选 8 分 —— 课程立场</h2><span class="en">Single Choice · Course Position</span></div>
+
+  <div class="tcard"><div class="top"><span class="qno">Q1</span><span class="kind">单选 · 4 选 1</span><span class="pts">8 marks</span></div>
+    <div class="body">
+      <div class="cell"><div class="lab">怎么考（原卷）</div>“When does modernity in architecture begin?” —— 四个选项各给一个“唯一起点”，答案是 <b>C：begins in different historical periods, depending on the themes we observe</b>。</div>
+      <div class="cell"><div class="lab">还可能怎么问</div>谁把 Piranesi 视为现代主义先驱？ / 课程为什么用 Barcelona Pavilion？ / 哪一个词是课程立场？（模拟 A Q1、模拟 C Q1）</div>
+    </div>
+  </div>
+
+  <h3><span class="n">1.</span>必背 5 条</h3>
+  <ol class="num" style="font-size:14px;line-height:1.75;padding-left:20px;margin:8px 0">
+    <li><b>Polysignificant modernism（多义的现代主义）</b> —— 标准句：<i>Modernity is polysignificant: it has no single origin, style or date; it begins at a different moment depending on the theme we observe.</i></li>
+    <li><b>五个观察主题（the themes）：</b>language（形式语言）· technique（建造技术）· space（空间）· function / programme（功能）· tectonics（构造）· urban &amp; social（城市与社会）。</li>
+    <li><b>Barcelona Pavilion = beginning or conclusion?</b> 同一栋 1929 年的亭子，既可读作“现代主义的开端”，也可读作“古典传统的结论”——用什么主题看，就得到什么起点。</li>
+    <li><b>Piranesi 的先驱线：</b>Emil Kaufmann（1933）把 Piranesi 读成现代主义的先驱（从感知、运动、失序出发）。→ 感知线 = <i>Carceri</i>。</li>
+    <li><b>课程是“主题史”，不是风格百科：</b>每个 -ism 都要落回具体建筑与问题：modernity as a set of <i>responses to crises</i>。</li>
+  </ol>
+
+  <div class="tip"><b>干扰项三件套（看到就排除）：</b>① 单一日期（1923 <i>Vers une architecture</i> / 1929 Barcelona / 1945）；② 单一风格（International Style）；③ 单一材料（iron &amp; glass 决定一切）。凡说“began in [某年]”或“is a single style”的选项，几乎都错。</div>
+
+  <div class="anskey"><b>例题答案：</b>原卷 Q1 → <b>C</b>　·　模拟 A Q1 → <b>C</b>　·　模拟 C Q1（social condenser 定义）→ <b>B</b>（不是风格，是纲领：collectivise everyday life）。</div>
+</div></section>
+
+<!-- ================= Q2 ================= -->
+<section id="q2"><div class="wrap">
+  <div class="sec-head"><span class="no">02</span><h2>Q2 · 列举 10 分 —— Five Points</h2><span class="en">List · Le Corbusier's Five Points</span></div>
+
+  <div class="tcard"><div class="top"><span class="qno">Q2</span><span class="kind">列举 / 默写</span><span class="pts">10 marks</span></div>
+    <div class="body">
+      <div class="cell"><div class="lab">怎么考（原卷）</div>“List the five points of architecture by Le Corbusier.” —— 写五个英文术语 + 各一句解释，<b>每点 2 分</b>，刚好 10 分。</div>
+      <div class="cell"><div class="lab">还可能怎么换</div>换问法仍然是它：哪栋楼最完整实现？→ Villa Savoye；或者换成 Chicago 四条件 / Bauhaus 分期（见下面“备用清单”）。</div>
+    </div>
+  </div>
+
+  <div class="tw"><table class="t">
+    <tr><th>#</th><th>写这个（English）</th><th>French</th><th>背这一句解释</th><th>在 Villa Savoye 上</th></tr>
+    <tr><td class="c">1</td><td class="en"><b>Pilotis</b></td><td class="en">pilotis</td><td>Columns lift the building off the ground; the ground floor is freed for circulation, parking and garden.</td><td>底层架空、入口与车库</td></tr>
+    <tr><td class="c">2</td><td class="en"><b>Roof garden</b></td><td class="en">toit-jardin</td><td>The ground occupied by the house is returned to the city as a garden on the roof.</td><td>二层屋顶花园</td></tr>
+    <tr><td class="c">3</td><td class="en"><b>Free plan</b></td><td class="en">plan libre</td><td>A load-bearing frame carries all loads, so walls no longer bear weight and can be placed freely.</td><td>二层自由隔断</td></tr>
+    <tr><td class="c">4</td><td class="en"><b>Ribbon window</b> (horizontal)</td><td class="en">fenêtre en longueur</td><td>Long horizontal strip windows light the rooms evenly and connect interior to view.</td><td>横向长窗</td></tr>
+    <tr><td class="c">5</td><td class="en"><b>Free façade</b></td><td class="en">façade libre</td><td>The façade is independent of the structure; it becomes a free surface of composition.</td><td>立面自由开窗</td></tr>
+  </table></div>
+
+  <div class="rule"><b>写法（5 行就够）：</b>每一行 “<b>term</b> — one sentence”。最后加一句 <i>Villa Savoye (1928–31) realises all five.</i> <b>不要写中文，不要只写名词不解释。</b></div>
+  <div class="trap"><b>拼写雷区：</b>pilotis（不是 piloti / pilots）· toit-jardin · plan libre · fenêtre en longueur（长音符）· façade libre（ç）。写不出 ç 就写 “facade”，但别写成 “facade libre” 以外的怪词。</div>
+
+  <h3><span class="n">2.</span>备用清单（如果 Q2 换了问法）</h3>
+  <div class="box">
+    <h4>A. Chicago 摩天楼的四个条件（模拟 B Q2，10 分）</h4>
+    <p style="margin:0"><b>Steel skeleton frame</b>（first fully developed by W. L. B. Jenney, Home Insurance Building, 1884–85）· <b>safe passenger elevator</b> · <b>fireproof construction</b>（hollow-tile / terracotta cladding, fireproof floors）· <b>electric lighting + large plate glass</b>。（可加：raft foundations for the soft soil；the grid plan &amp; speculative office market）</p>
+  </div>
+  <div class="box">
+    <h4>B. Bauhaus：三个阶段 + 三位校长（模拟 C Q2，10 分）</h4>
+    <p style="margin:0"><b>Weimar 1919–25 → Dessau 1925–32 → Berlin 1932–33</b>（1933 closed）；<b>Walter Gropius 1919–28 → Hannes Meyer 1928–30 → Ludwig Mies van der Rohe 1930–33</b>。</p>
+  </div>
+  <div class="box">
+    <h4>C. 另外两条可用的“列举”</h4>
+    <p style="margin:0 0 4px"><b>Team X（对 CIAM 的批判）：</b>cluster · pedestrian deck · mat-building · growth (open-ended, incremental).</p>
+    <p style="margin:0"><b>Sullivan 的商业建筑语言：</b>tripartite composition (base–shaft–cornice) · Chicago window · organic ornament.</p>
+  </div>
+
+  <div class="anskey"><b>例题答案：</b>原卷 Q2 = pilotis / roof garden / free plan / ribbon window / free façade（各 2 分）　·　模拟 A Q2 同题。</div>
+</div></section>
+
+<!-- ================= Q3 ================= -->
+<section id="q3"><div class="wrap">
+  <div class="sec-head"><span class="no">03</span><h2>Q3 · 双选 8 分 —— Barcelona Pavilion</h2><span class="en">Choose TWO · Numbers &amp; Facts</span></div>
+
+  <div class="tcard"><div class="top"><span class="qno">Q3</span><span class="kind">双选（选 TWO）</span><span class="pts">8 marks</span></div>
+    <div class="body">
+      <div class="cell"><div class="lab">怎么考（原卷）</div>“How many pillars in the Barcelona Pavilion by Mies van der Rohe? And what is their shape?” → <b>B：8 根</b> + <b>F：cruciform（十字形）</b>，各 4 分。</div>
+      <div class="cell"><div class="lab">换问法（模拟 A Q3）</div>给 5 个 statement 选 2 个正确的：<b>A</b>（8 cruciform chrome-clad steel columns）和 <b>C</b>（独立墙片引导流动）正确。</div>
+    </div>
+  </div>
+
+  <h3><span class="n">1.</span>Barcelona Pavilion 必背事实</h3>
+  <ul style="font-size:13.8px;line-height:1.72;margin:6px 0;padding-left:20px">
+    <li><b>1928–29 · Mies van der Rohe &amp; Lilly Reich · German Pavilion, International Exposition, Barcelona</b>（临时展馆，1930 拆，1986 重建）。</li>
+    <li><b>8 根十字形镀铬钢柱</b>（8 cruciform, chrome-clad steel columns）承托屋顶；另有 <b>onyx wall（缟玛瑙墙）、marble、glass</b>、两个水池、Georg Kolbe 雕塑 <i>Morgen</i>。</li>
+    <li><b>free plan / flowing space：</b>墙不是承重墙，也不围合房间；独立墙片（independent planes）引导人流、分隔而不封闭。</li>
+    <li>不是使馆（not an embassy）、不是砖木（not brick and timber）、不是承重墙（not load-bearing walls）。</li>
+  </ul>
+
+  <div class="trap"><b>双选套路：</b>原卷考“数字 + 形状”，模拟考“数字 + 空间观念”。选项里出现 <i>permanent / load-bearing / brick and timber / embassy</i> 的，都是错项；两个正确项通常一个讲<b>柱</b>、一个讲<b>墙 / 空间</b>。</div>
+
+  <h3><span class="n">2.</span>数字池（单选 / 双选都从这张表出）</h3>
+  <div class="tw"><table class="t">
+    <tr><th>建筑 / Building</th><th>数字 / Fact</th><th>它是什么</th></tr>
+    <tr><td class="en">Barcelona Pavilion (1929)</td><td class="c"><b>8</b></td><td>cruciform chrome-clad steel columns（十字形钢柱）</td></tr>
+    <tr><td class="en">Farnsworth House (1946–51)</td><td class="c"><b>8</b></td><td>white steel columns，立在室内、与玻璃脱开</td></tr>
+    <tr><td class="en">Palazzo del Lavoro (1959–61)</td><td class="c"><b>16</b></td><td>mushroom-shaped columns（蘑菇柱）撑起方形大厅</td></tr>
+    <tr><td class="en">Cathedral of Brasília (1958–70)</td><td class="c"><b>16</b></td><td>curved concrete ribs（曲肋）向心收拢</td></tr>
+    <tr><td class="en">Seagram Building (1958)</td><td class="c"><b>38</b></td><td>storeys；bronze steel + amber glass + plaza</td></tr>
+    <tr><td class="en">Casa del Fascio (1932–36)</td><td class="c"><b>33 × 33 m</b></td><td>concrete-frame cube（立方体）</td></tr>
+    <tr><td class="en">Crown Hall (1950–56)</td><td class="c"><b>36.6 × 67 m</b></td><td>column-free “universal space”</td></tr>
+    <tr><td class="en">Rusakov Club (1927–28)</td><td class="c"><b>3</b></td><td>fan-shaped auditoria（扇形观众厅）</td></tr>
+    <tr><td class="en">Palazzetto dello Sport (1958–60)</td><td class="c"><b>~60 m</b></td><td>ribbed dome（肋壳穹顶）直径</td></tr>
+    <tr><td class="en">Galerie des Machines (1889)</td><td class="c"><b>115 m</b></td><td>three-hinged arch（三铰拱）跨度</td></tr>
+  </table></div>
+
+  <div class="anskey"><b>例题答案：</b>原卷 Q3 → <b>B + F</b>（8 / cruciform）　·　模拟 A Q3 → <b>A + C</b>　·　模拟 A Q7 B 那张平面就是 Barcelona Pavilion。</div>
+</div></section>
+
+<!-- ================= Q4 ================= -->
+<section id="q4"><div class="wrap">
+  <div class="sec-head"><span class="no">04</span><h2>Q4 · 配对 10 分 —— 建筑 ↔ 建筑师</h2><span class="en">Matching · Building ↔ Architect</span></div>
+
+  <div class="tcard"><div class="top"><span class="qno">Q4</span><span class="kind">配对：5 栋建筑 × 5 位建筑师</span><span class="pts">10 marks</span></div>
+    <div class="body">
+      <div class="cell"><div class="lab">怎么考（原卷）</div>A–E 五栋建筑，1–5 五位建筑师，填数字，每空 2 分。原卷答案：<b>A–4（Britz→Taut）· B–1（Rusakov→Melnikov）· C–5（Crystal Palace→Paxton）· D–2（Robie→Wright）· E–3（Farnsworth→Mies）</b>。</div>
+      <div class="cell"><div class="lab">做题顺序</div>先找“唯一钩子”：马蹄形→Taut；扇形→Melnikov；玻璃温室→Paxton；草原住宅→Wright；玻璃盒→Mies。再填剩下的，别逐项硬想。</div>
+    </div>
+  </div>
+
+  <h3><span class="n">1.</span>46 栋建筑速查（按年代排：建筑 / 人 / 地点 / 年 / 钩子）</h3>
+  <p class="small" style="margin:2px 0 4px">这张表同时覆盖 <b>Q4、Q8、Q9</b>：Q4 只需建筑 → 人；Q8/Q9 还要国家（地点列）和年代。</p>
+  <div class="tw"><table class="t mini">
+    <tr><th style="width:30%">Building / 建筑</th><th style="width:22%">Architect</th><th style="width:20%">City · Country</th><th style="width:9%">Year</th><th>钩子</th></tr>
+    <tr><td class="en">Royal Saltworks, Arc-et-Senans</td><td class="en">Claude-Nicolas Ledoux</td><td>France</td><td class="y">1774–79</td><td>半圆+放射；form = function / symbol</td></tr>
+    <tr><td class="en">Bibliothèque Sainte-Geneviève</td><td class="en">Henri Labrouste</td><td>Paris, France</td><td class="y">1843–50</td><td>铁拱 + 石砌的图书馆</td></tr>
+    <tr><td class="en">Crystal Palace</td><td class="en">Joseph Paxton</td><td>London, UK</td><td class="y">1850–51</td><td>预制铸铁 + 玻璃，模数</td></tr>
+    <tr><td class="en">Opéra Garnier</td><td class="en">Charles Garnier</td><td>Paris, France</td><td class="y">1861–75</td><td>大楼梯 + 第二帝国折衷</td></tr>
+    <tr><td class="en">Galerie des Machines</td><td class="en">Ferdinand Dutert &amp; Victor Contamin</td><td>Paris, France</td><td class="y">1889</td><td>115 m 三铰拱</td></tr>
+    <tr><td class="en">Tour Eiffel</td><td class="en">Gustave Eiffel</td><td>Paris, France</td><td class="y">1889</td><td>300 m 铁塔，受力可见</td></tr>
+    <tr><td class="en">Reliance Building</td><td class="en">Daniel Burnham &amp; John Root</td><td>Chicago, USA</td><td class="y">1890–94</td><td>全玻璃幕墙先声</td></tr>
+    <tr><td class="en">Carson, Pirie, Scott Building</td><td class="en">Louis Sullivan</td><td>Chicago, USA</td><td class="y">1899–1904</td><td>三段式 + Chicago window + 铸铁花</td></tr>
+    <tr><td class="en">Immeuble, rue Franklin</td><td class="en">Auguste Perret</td><td>Paris, France</td><td class="y">1903–04</td><td>暴露的钢筋混凝土框架</td></tr>
+    <tr><td class="en">Unity Temple</td><td class="en">Frank Lloyd Wright</td><td>Oak Park, USA</td><td class="y">1905–08</td><td>整体浇筑混凝土 + 顶光</td></tr>
+    <tr><td class="en">Robie House</td><td class="en">Frank Lloyd Wright</td><td>Chicago, USA</td><td class="y">1908–10</td><td>草原住宅：低檐 + 壁炉</td></tr>
+    <tr><td class="en">Haus am Horn</td><td class="en">Georg Muche</td><td>Weimar, Germany</td><td class="y">1923</td><td>1923 包豪斯展样板房</td></tr>
+    <tr><td class="en">Villa La Roche</td><td class="en">Le Corbusier &amp; Pierre Jeanneret</td><td>Paris, France</td><td class="y">1923–25</td><td>坡道 + 曲线墙 + 自由平面</td></tr>
+    <tr><td class="en">Plan Voisin</td><td class="en">Le Corbusier</td><td>Paris, France</td><td class="y">1925</td><td>十字塔楼 + 网格公园（未建）</td></tr>
+    <tr><td class="en">Bauhaus Building, Dessau</td><td class="en">Walter Gropius</td><td>Dessau, Germany</td><td class="y">1925–26</td><td>风车形 + 跨街桥 + 玻璃车间翼</td></tr>
+    <tr><td class="en">Hufeisensiedlung Britz</td><td class="en">Bruno Taut &amp; Martin Wagner</td><td>Berlin, Germany</td><td class="y">1925–30</td><td>马蹄形 + 色彩 + 门槛</td></tr>
+    <tr><td class="en">The Frankfurt Kitchen</td><td class="en">Margarete Schütte-Lihotzky</td><td>Frankfurt, Germany</td><td class="y">1926</td><td>6.5 ㎡ 嵌入式厨房</td></tr>
+    <tr><td class="en">Rusakov Workers' Club</td><td class="en">Konstantin Melnikov</td><td>Moscow, USSR</td><td class="y">1927–28</td><td>三个扇形观众厅</td></tr>
+    <tr><td class="en">Melnikov House</td><td class="en">Konstantin Melnikov</td><td>Moscow, USSR</td><td class="y">1927–29</td><td>双圆柱 + 六边形窗（砖 + 木）</td></tr>
+    <tr><td class="en">Viipuri Municipal Library</td><td class="en">Alvar Aalto</td><td>Viipuri, Finland</td><td class="y">1927–35</td><td>扇形礼堂 + 光</td></tr>
+    <tr><td class="en">Barcelona Pavilion</td><td class="en">Mies van der Rohe &amp; Lilly Reich</td><td>Barcelona, Spain</td><td class="y">1928–29</td><td>8 十字柱 + 独立墙片</td></tr>
+    <tr><td class="en">Narkomfin Communal House</td><td class="en">Moisei Ginzburg &amp; Ignaty Milinis</td><td>Moscow, USSR</td><td class="y">1928–30</td><td>长板楼 + 公共服务块</td></tr>
+    <tr><td class="en">Villa Tugendhat</td><td class="en">Mies van der Rohe &amp; Lilly Reich</td><td>Brno, Czechoslovakia</td><td class="y">1928–30</td><td>钢柱 + 缟玛瑙 + 开放起居层</td></tr>
+    <tr><td class="en">Villa Savoye</td><td class="en">Le Corbusier &amp; Pierre Jeanneret</td><td>Poissy, France</td><td class="y">1928–31</td><td>五要点完整版</td></tr>
+    <tr><td class="en">Paimio Sanatorium</td><td class="en">Alvar Aalto</td><td>Paimio, Finland</td><td class="y">1929–33</td><td>波浪天花 + 病房阳台</td></tr>
+    <tr><td class="en">Palace of Soviets (competition)</td><td class="en">Boris Iofan</td><td>Moscow, USSR</td><td class="y">1931</td><td>415 m 塔 + 列宁像（未建）</td></tr>
+    <tr><td class="en">Casa del Fascio</td><td class="en">Giuseppe Terragni</td><td>Como, Italy</td><td class="y">1932–36</td><td>33 m 立方体 + 玻璃</td></tr>
+    <tr><td class="en">Fallingwater (Kaufmann House)</td><td class="en">Frank Lloyd Wright</td><td>Bear Run, PA, USA</td><td class="y">1934–37</td><td>悬挑在瀑布上</td></tr>
+    <tr><td class="en">Johnson Wax Administration Building</td><td class="en">Frank Lloyd Wright</td><td>Racine, WI, USA</td><td class="y">1936–39</td><td>树状柱大堂</td></tr>
+    <tr><td class="en">Villa Mairea</td><td class="en">Alvar Aalto</td><td>Noormarkku, Finland</td><td class="y">1938–39</td><td>森林 + 木 / 钢 / 草顶</td></tr>
+    <tr><td class="en">Pampulha Church (S. Francisco de Assis)</td><td class="en">Oscar Niemeyer</td><td>Belo Horizonte, Brazil</td><td class="y">1940–42</td><td>抛物线壳 + 蓝瓷砖</td></tr>
+    <tr><td class="en">Baker House, MIT</td><td class="en">Alvar Aalto</td><td>Cambridge, MA, USA</td><td class="y">1946–49</td><td>蛇形 + 两端锯齿</td></tr>
+    <tr><td class="en">Farnsworth House</td><td class="en">Mies van der Rohe</td><td>Plano, IL, USA</td><td class="y">1946–51</td><td>8 钢柱 + 玻璃盒</td></tr>
+    <tr><td class="en">Säynätsalo Town Hall</td><td class="en">Alvar Aalto</td><td>Säynätsalo, Finland</td><td class="y">1948–52</td><td>抬高内院 + 红砖</td></tr>
+    <tr><td class="en">Ronchamp (Notre-Dame du Haut)</td><td class="en">Le Corbusier</td><td>Ronchamp, France</td><td class="y">1950–55</td><td>曲墙 + 深窗 + 雕塑屋顶</td></tr>
+    <tr><td class="en">Crown Hall, IIT</td><td class="en">Mies van der Rohe</td><td>Chicago, USA</td><td class="y">1950–56</td><td>universal space</td></tr>
+    <tr><td class="en">Muuratsalo Experimental House</td><td class="en">Alvar Aalto</td><td>Muuratsalo, Finland</td><td class="y">1952–53</td><td>方形小院 + 瓷砖拼贴</td></tr>
+    <tr><td class="en">Maisons Jaoul</td><td class="en">Le Corbusier</td><td>Neuilly, France</td><td class="y">1954–56</td><td>béton brut + 砖 + 拱</td></tr>
+    <tr><td class="en">Plano Piloto, Brasília</td><td class="en">Lúcio Costa</td><td>Brasília, Brazil</td><td class="y">1957</td><td>十字 / 飞机形总图</td></tr>
+    <tr><td class="en">Palácio da Alvorada</td><td class="en">Oscar Niemeyer</td><td>Brasília, Brazil</td><td class="y">1957</td><td>玻璃盒 + 白色细柱</td></tr>
+    <tr><td class="en">National Congress</td><td class="en">Oscar Niemeyer</td><td>Brasília, Brazil</td><td class="y">1958</td><td>碗 + 穹顶</td></tr>
+    <tr><td class="en">Seagram Building</td><td class="en">Mies van der Rohe (with Philip Johnson)</td><td>New York, USA</td><td class="y">1958</td><td>38 层 + 广场 + 古铜幕墙</td></tr>
+    <tr><td class="en">Palazzetto dello Sport</td><td class="en">Pier Luigi Nervi</td><td>Rome, Italy</td><td class="y">1958–60</td><td>预制肋壳穹顶</td></tr>
+    <tr><td class="en">Palazzo del Lavoro</td><td class="en">Pier Luigi Nervi</td><td>Turin, Italy</td><td class="y">1959–61</td><td>16 根蘑菇柱</td></tr>
+    <tr><td class="en">Cathedral of Brasília</td><td class="en">Oscar Niemeyer</td><td>Brasília, Brazil</td><td class="y">1958–70</td><td>16 根曲肋向心收拢</td></tr>
+    <tr><td class="en">Free University Berlin</td><td class="en">Candilis, Josic, Woods</td><td>Berlin, Germany</td><td class="y">1964–73</td><td>mat-building</td></tr>
+    <tr><td class="en">Neue Nationalgalerie</td><td class="en">Mies van der Rohe</td><td>Berlin, Germany</td><td class="y">1968</td><td>8 根十字柱托起方形屋顶</td></tr>
+  </table></div>
+
+  <div class="box">
+    <h4>最容易配错的 5 组</h4>
+    <ul>
+      <li><b>Chicago 三件套：</b>Jenney = Home Insurance（钢框架先声）｜ Burnham &amp; Root = Reliance ｜ Sullivan = Carson, Pirie, Scott。</li>
+      <li><b>三个“宫”：</b>Casa del Fascio = Terragni（Como）｜ Palazzo del Lavoro = Nervi（Turin）｜ Palazzo della Civiltà Italiana = Guerrini / La Padula / Romano（EUR, Rome）。</li>
+      <li><b>三位住宅大师：</b>Le Corbusier = La Roche / Savoye / Jaoul；Mies = Barcelona / Tugendhat / Farnsworth / Crown Hall / Seagram / Neue Nationalgalerie；Wright = Robie / Unity Temple / Fallingwater / Johnson Wax。</li>
+      <li><b>苏联线：</b>Rusakov Club + Melnikov House = Melnikov ｜ Narkomfin = Ginzburg ｜ Palace of Soviets = Iofan ｜ Tatlin's Tower = Tatlin。</li>
+      <li><b>法国 19 世纪：</b>Labrouste = Sainte-Geneviève ｜ Garnier = Opéra ｜ Perret = rue Franklin ｜ Eiffel = Tour Eiffel ｜ Dutert &amp; Contamin = Galerie des Machines。</li>
+    </ul>
+  </div>
+</div></section>
+
+<!-- ================= Q5 ================= -->
+<section id="q5"><div class="wrap">
+  <div class="sec-head"><span class="no">05</span><h2>Q5 · 配对 12 分 —— 主题 ↔ 作品</h2><span class="en">Matching · Theme ↔ Work / Architect</span></div>
+
+  <div class="tcard"><div class="top"><span class="qno">Q5</span><span class="kind">配对：6 条主题句 × 6 个作品 / 人</span><span class="pts">12 marks</span></div>
+    <div class="body">
+      <div class="cell"><div class="lab">怎么考（原卷）</div>给 A–F 六条“课程主题句”，配 1–6 六个作品 / 人，每空 2 分。原卷答案：<b>A–2 · B–4 · C–5 · D–3 · E–6 · F–1</b>。</div>
+      <div class="cell"><div class="lab">原卷六条主题</div>A Modernity becomes a global phenomenon → Brasília｜B movement &amp; sensory experience → Piranesi｜C End of classicism → Ledoux｜D New concept of architectural space → La Roche｜E language of commercial architecture → Sullivan / CPS｜F giving a language to the skeleton → Casa del Fascio</div>
+    </div>
+  </div>
+
+  <h3><span class="n">1.</span>17 条主题句 → 作品（把“主题名词”划出来）</h3>
+  <div class="tw"><table class="t mini">
+    <tr><th style="width:42%">Theme（卷面英文）</th><th style="width:30%">Work / Architect</th><th>看到这个词就选它</th></tr>
+    <tr><td class="en">Architecture of movement and sensory experience</td><td class="en">Le Carceri d'invenzione — Piranesi</td><td>movement / sensory → Piranesi</td></tr>
+    <tr><td class="en">The end of classicism</td><td class="en">Royal Saltworks — Ledoux</td><td>end of classicism → Ledoux</td></tr>
+    <tr><td class="en">Iron and glass as a new prefabricated system</td><td class="en">Crystal Palace — Paxton</td><td>iron &amp; glass / prefabricated → Paxton</td></tr>
+    <tr><td class="en">The language of commercial architecture</td><td class="en">Carson, Pirie, Scott — Sullivan</td><td>commercial → Sullivan</td></tr>
+    <tr><td class="en">Giving a language to the skeleton structure</td><td class="en">Casa del Fascio — Terragni</td><td>skeleton → Terragni</td></tr>
+    <tr><td class="en">A new concept of architectural space</td><td class="en">Villa La Roche (or Savoye) — Le Corbusier</td><td>new concept of space → LC</td></tr>
+    <tr><td class="en">Modernity becomes a global phenomenon</td><td class="en">Plano Piloto, Brasília — Costa &amp; Niemeyer</td><td>global → Brasília</td></tr>
+    <tr><td class="en">The “social condenser”</td><td class="en">Rusakov Club — Melnikov / Narkomfin — Ginzburg</td><td>social condenser → Soviet club / commune</td></tr>
+    <tr><td class="en">Form-resistance (structure becomes form)</td><td class="en">Palazzo del Lavoro / Palazzetto — Nervi</td><td>form-resistance → Nervi</td></tr>
+    <tr><td class="en">Universal space</td><td class="en">Crown Hall — Mies van der Rohe</td><td>universal space → Crown Hall</td></tr>
+    <tr><td class="en">Colour and threshold in the Weimar housing estate</td><td class="en">Hufeisensiedlung Britz — Taut</td><td>colour / threshold → Taut</td></tr>
+    <tr><td class="en">“Objectivity”: the fitted kitchen, rationalised home</td><td class="en">Frankfurt Kitchen — Schütte-Lihotzky</td><td>objectivity / kitchen → Frankfurt</td></tr>
+    <tr><td class="en">The garden city as a social and economic diagram</td><td class="en">Garden Cities of To-morrow — Howard</td><td>garden city → Howard</td></tr>
+    <tr><td class="en">The mat-building: critique of CIAM from inside modernism</td><td class="en">Free University Berlin — Candilis, Josic, Woods</td><td>mat-building → Team X</td></tr>
+    <tr><td class="en">Béton brut and the return of material</td><td class="en">Maisons Jaoul — Le Corbusier</td><td>béton brut → Jaoul</td></tr>
+    <tr><td class="en">Sculptural light (postwar)</td><td class="en">Ronchamp — Le Corbusier</td><td>sculptural / light → Ronchamp</td></tr>
+    <tr><td class="en">The organic answer to the machine</td><td class="en">Säynätsalo / Baker House — Aalto</td><td>organic → Aalto</td></tr>
+  </table></div>
+
+  <div class="tip"><b>做题法：</b>先把 A–F 的<b>名词</b>划出来（commercial / skeleton / global / social / resistance / space），再扫右栏找同词；右栏里出现两个 Nervi、两个 Mies、三个 LC 时，用“<b>主题的名词</b>”而不是“人名”去对，因为同一作者会对应多条主题。</div>
+  <div class="anskey"><b>例题答案：</b>原卷 Q5 = A–2 B–4 C–5 D–3 E–6 F–1　·　模拟 A Q5 = A–2 B–4 C–6 D–5 E–1 F–3　·　模拟 B Q5 = A–3 B–1 C–6 D–5 E–4 F–2　·　模拟 C Q5 = A–3 B–5 C–4 D–1 E–2 F–6。</div>
+</div></section>
+
+<!-- ================= Q6 ================= -->
+<section id="q6"><div class="wrap">
+  <div class="sec-head"><span class="no">06</span><h2>Q6 · 单选 8 分 —— 材料 / 结构事实</h2><span class="en">Single Choice · Materials &amp; Structure</span></div>
+
+  <div class="tcard"><div class="top"><span class="qno">Q6</span><span class="kind">单选 · 材料 / 结构</span><span class="pts">8 marks</span></div>
+    <div class="body">
+      <div class="cell"><div class="lab">怎么考（原卷）</div>“The House Melnikov was built with which materials?” → <b>C：bricks and timber</b>（砖 + 木；六边形蜂窝窗）。</div>
+      <div class="cell"><div class="lab">换问法（模拟）</div>模拟 A：Farnsworth 的材料 → steel, glass and travertine；模拟 B：Narkomfin 的描述 → long slab + communal block；模拟 C：Neue Sachlichkeit 的定义。</div>
+    </div>
+  </div>
+
+  <h3><span class="n">1.</span>17 条材料 / 结构事实</h3>
+  <div class="tw"><table class="t mini">
+    <tr><th style="width:30%">Building</th><th style="width:42%">Material / Structure</th><th>记忆钩子</th></tr>
+    <tr><td class="en">Melnikov House (1927–29)</td><td class="en"><b>bricks and timber</b>; hexagonal (honeycomb) windows</td><td>混凝土时代反其道：砖墙 + 木楼板</td></tr>
+    <tr><td class="en">Farnsworth House (1946–51)</td><td class="en"><b>steel frame, glass, travertine</b> terrace</td><td>8 根白钢柱 + 玻璃盒</td></tr>
+    <tr><td class="en">Barcelona Pavilion (1929)</td><td class="en">8 cruciform <b>steel</b> columns; onyx, marble, glass; 2 pools</td><td>柱 + 石 + 水</td></tr>
+    <tr><td class="en">Crystal Palace (1850–51)</td><td class="en">prefabricated <b>cast iron + glass</b>, modular</td><td>铸铁 + 玻璃</td></tr>
+    <tr><td class="en">Galerie des Machines (1889)</td><td class="en">iron / steel <b>three-hinged arches</b>, glass; 115 m span</td><td>三铰拱</td></tr>
+    <tr><td class="en">Villa Savoye (1928–31)</td><td class="en"><b>reinforced concrete</b> frame on pilotis</td><td>混凝土框架 → 自由平面</td></tr>
+    <tr><td class="en">Casa del Fascio (1932–36)</td><td class="en"><b>concrete frame</b>; 33 × 33 m cube; strict grid façade</td><td>“玻璃宅”立方体</td></tr>
+    <tr><td class="en">Unity Temple (1905–08)</td><td class="en"><b>poured-in-place concrete</b> (first major use)</td><td>Wright 的混凝土盒子</td></tr>
+    <tr><td class="en">Bauhaus Dessau (1925–26)</td><td class="en"><b>reinforced concrete frame</b> + glass curtain wall</td><td>车间翼幕墙</td></tr>
+    <tr><td class="en">Palazzetto dello Sport (1958–60)</td><td class="en">prefabricated <b>reinforced concrete ribs</b> + ferrocemento</td><td>肋壳穹顶</td></tr>
+    <tr><td class="en">Palazzo del Lavoro (1959–61)</td><td class="en">16 prefabricated <b>concrete mushroom columns</b></td><td>蘑菇柱大厅</td></tr>
+    <tr><td class="en">Seagram Building (1958)</td><td class="en"><b>bronze-toned steel</b> + amber glass curtain wall</td><td>38 层 + 广场</td></tr>
+    <tr><td class="en">Crown Hall (1950–56)</td><td class="en"><b>steel plate girders</b>; column-free 36.6 × 67 m</td><td>universal space</td></tr>
+    <tr><td class="en">Cathedral of Brasília (1958–70)</td><td class="en">16 <b>concrete ribs</b> (hyperboloid) + glass</td><td>向心曲肋</td></tr>
+    <tr><td class="en">Maisons Jaoul (1954–56)</td><td class="en"><b>béton brut</b> + brick + Catalan vaults</td><td>战后材料回归</td></tr>
+    <tr><td class="en">Tugendhat House (1928–30)</td><td class="en"><b>steel columns</b>, onyx wall, large plate glass</td><td>钢柱 + 缟玛瑙</td></tr>
+    <tr><td class="en">Muuratsalo Experimental House (1952–53)</td><td class="en"><b>brick walls</b> with ceramic tile collage</td><td>砖 + 瓷砖小院</td></tr>
+  </table></div>
+
+  <div class="trap"><b>材料题心法：</b>先想“这位建筑师的技术立场”——<b>Melnikov</b>：钢筋混凝土时代偏用砖 + 木；<b>Mies</b>：钢 + 玻璃 + 石（travertine / onyx）；<b>Nervi</b>：预制混凝土（肋 / 蘑菇柱）；<b>Wright</b>：混凝土 + 石 + 木（落水山庄）；<b>Le Corbusier 战后</b>：béton brut + 砖。选项里的“brick and timber”往往是 Melnikov 的钩子，看到就检查题干问的是不是他。</div>
+  <div class="anskey"><b>例题答案：</b>原卷 Q6 → <b>C</b>（bricks and timber）　·　模拟 A Q6 → <b>B</b>（steel, glass, travertine）　·　模拟 B Q6 → <b>B</b>（long slab + communal block）　·　模拟 C Q6 → <b>B</b>（新客观主义）。</div>
+</div></section>
+
+<!-- ================= Q7 ================= -->
+<section id="q7"><div class="wrap">
+  <div class="sec-head"><span class="no">07</span><h2>Q7 · 识图 8 分 —— 四小图</h2><span class="en">Image Recognition · Four Small Images</span></div>
+
+  <div class="tcard"><div class="top"><span class="qno">Q7</span><span class="kind">识图 · 4 张图</span><span class="pts">8 marks</span></div>
+    <div class="body">
+      <div class="cell"><div class="lab">怎么考（原卷）</div>四张小图（平面 / 总平 / 立面 / 照片），每张 2 分。原卷照片里 <b>A 可辨：Barcelona Pavilion 平面</b>（左上服务块 + 长墙 + 网格铺地 + 水池）；B/C/D 未强行认定。</div>
+      <div class="cell"><div class="lab">四步判图</div>① 图种（平面 / 总平 / 立面 / 照片）→ ② 轮廓（风车 / 蛇形 / 圆 / 方）→ ③ 特征元素（8 柱 / 坡道 / 弧形 / 马蹄 / 扇形）→ ④ 人 + 年。</div>
+    </div>
+  </div>
+
+  <h3><span class="n">1.</span>12 张必认图（平面 / 照片混排）</h3>
+  <div class="gal">
+    <div class="gcard"><div class="im"><img src="mock_assets/barcelona_plan.jpg" alt=""></div><div class="cap"><b>Barcelona Pavilion</b><span>Mies · 1929 · Barcelona<br><em>8 柱 + 独立墙 + 网格水池</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/dessau_plan.jpg" alt=""></div><div class="cap"><b>Bauhaus Building, Dessau</b><span>Gropius · 1925–26 · Germany<br><em>风车翼 + 跨街桥 + 长翼</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/tugendhat.jpg" alt=""></div><div class="cap"><b>Tugendhat House</b><span>Mies · 1928–30 · Brno<br><em>柱网 + 半圆餐区 + 玻璃厅</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/viipuri_plan.jpg" alt=""></div><div class="cap"><b>Viipuri Library</b><span>Aalto · 1927–35 · Finland<br><em>三层叠平面 + 扇形礼堂</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/baker_plan.jpg" alt=""></div><div class="cap"><b>Baker House, MIT</b><span>Aalto · 1946–49 · USA<br><em>蛇形 + 两端锯齿</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/la_roche_plan.jpg" alt=""></div><div class="cap"><b>Villa La Roche</b><span>Le Corbusier · 1923–25 · Paris<br><em>坡道 + 曲线墙 + 自由平面</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/haus_am_horn.jpg" alt=""></div><div class="cap"><b>Haus am Horn</b><span>Georg Muche · 1923 · Weimar<br><em>正方 + 中央天窗</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/plan_voisin.jpg" alt=""></div><div class="cap"><b>Plan Voisin</b><span>Le Corbusier · 1925 · Paris<br><em>十字塔楼 + 网格公园</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="assets/narkomfin.jpg" alt=""></div><div class="cap"><b>Narkomfin</b><span>Ginzburg · 1928–30 · USSR<br><em>长板楼 + 公共块</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/kaufmann.jpg" alt=""></div><div class="cap"><b>Fallingwater</b><span>Wright · 1934–37 · USA<br><em>悬挑平台 + 瀑布</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/muuratsalo.jpg" alt=""></div><div class="cap"><b>Muuratsalo</b><span>Aalto · 1952–53 · Finland<br><em>方形小院 + 瓷砖</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/pampulha.jpg" alt=""></div><div class="cap"><b>Pampulha Church</b><span>Niemeyer · 1940–42 · Brazil<br><em>抛物线壳 + 蓝瓷砖</em></span></div></div>
+  </div>
+
+  <div class="box">
+    <h4>平面图最容易混的 3 对</h4>
+    <ul>
+      <li><b>Barcelona vs Tugendhat：</b>Barcelona 是“8 个点 + 几片不闭合的墙 + 水池”；Tugendhat 有更大的柱网、半圆形餐区与长条起居厅。</li>
+      <li><b>Dessau vs Haus am Horn：</b>Dessau 是风车形多翼 + 跨街桥；Haus am Horn 是一个正方形、中央天窗的住宅。</li>
+      <li><b>Viipuri vs Baker：</b>Viipuri 是三层叠在一起、带扇形礼堂的平面；Baker 是单条蛇形 + 两端锯齿。</li>
+    </ul>
+  </div>
+
+  <div class="anskey"><b>例题答案：</b>原卷 Q7 → A：Barcelona Pavilion（Mies，1929）；B/C/D 未定。<br>
+  <b>模拟 A Q7：</b>A Bauhaus Dessau · Gropius ｜ B Fallingwater · Wright ｜ C Tugendhat · Mies ｜ D Pampulha · Niemeyer。<br>
+  <b>模拟 B Q7：</b>A Barcelona · Mies ｜ B Viipuri · Aalto ｜ C La Roche · Le Corbusier ｜ D Haus am Horn · Muche。<br>
+  <b>模拟 C Q7：</b>A Baker House · Aalto ｜ B Plan Voisin · Le Corbusier ｜ C Melnikov House · Melnikov ｜ D Ronchamp · Le Corbusier。</div>
+</div></section>
+
+<!-- ================= Q8 ================= -->
+<section id="q8"><div class="wrap">
+  <div class="sec-head"><span class="no">08</span><h2>Q8–Q9 · 识图 24 分 —— 两张大图</h2><span class="en">Image Recognition · Two Large Images</span></div>
+
+  <div class="tcard"><div class="top"><span class="qno">Q8 · Q9</span><span class="kind">识图 · 每张 12 分</span><span class="pts">12 + 12 marks</span></div>
+    <div class="body">
+      <div class="cell"><div class="lab">怎么考</div>“Recognize this building (architect, name, in which state / country).” → 按 <b>Architect / Building / Country</b> 三块给分（每块 4 分），城市与年份是加分保险。原卷 Q8 = Aalto / Baker House, MIT / USA；Q9 = Gropius / Bauhaus Dessau / Germany。</div>
+      <div class="cell"><div class="lab">答题四行（照抄）</div><b>Architect:</b> …　<b>Building:</b> …　<b>Country / city:</b> …　<b>Year:</b> …<br><span class="small">先写这三行，再补一句特征（serpentine + saw-tooth / pinwheel + bridge）。</span></div>
+    </div>
+  </div>
+
+  <h3><span class="n">1.</span>12 栋大图（照片 + 人 / 国 / 年 / 钩子）</h3>
+  <div class="gal">
+    <div class="gcard"><div class="im"><img src="mock_assets/ronchamp.jpg" alt=""></div><div class="cap"><b>Ronchamp</b><span>Le Corbusier · France · 1950–55<br><em>厚曲墙 + 深窗 + 雕塑屋顶</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/saynatsalo.jpg" alt=""></div><div class="cap"><b>Säynätsalo Town Hall</b><span>Aalto · Finland · 1948–52<br><em>抬高内院 + 红砖</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/melnikov_house.jpg" alt=""></div><div class="cap"><b>Melnikov House</b><span>Melnikov · USSR · 1927–29<br><em>双圆柱 + 六边形窗</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/rusakov.jpg" alt=""></div><div class="cap"><b>Rusakov Club</b><span>Melnikov · USSR · 1927–28<br><em>三个扇形观众厅</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/seagram.jpg" alt=""></div><div class="cap"><b>Seagram Building</b><span>Mies · USA · 1958<br><em>38 层 + 古铜幕墙 + 广场</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/palazzo_lavoro.jpg" alt=""></div><div class="cap"><b>Palazzo del Lavoro</b><span>Nervi · Italy · 1959–61<br><em>16 根蘑菇柱</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/cathedral.jpg" alt=""></div><div class="cap"><b>Cathedral of Brasília</b><span>Niemeyer · Brazil · 1958–70<br><em>16 根曲肋向心</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/farnsworth.jpg" alt=""></div><div class="cap"><b>Farnsworth House</b><span>Mies · USA · 1946–51<br><em>8 钢柱 + 玻璃盒</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/kaufmann.jpg" alt=""></div><div class="cap"><b>Fallingwater</b><span>Wright · USA · 1934–37<br><em>悬挑在瀑布上</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/barcelona.jpg" alt=""></div><div class="cap"><b>Barcelona Pavilion</b><span>Mies · Spain · 1929<br><em>8 十字柱 + 独立墙片</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/pampulha.jpg" alt=""></div><div class="cap"><b>Pampulha Church</b><span>Niemeyer · Brazil · 1940–42<br><em>抛物线壳 + 蓝瓷砖</em></span></div></div>
+    <div class="gcard"><div class="im"><img src="mock_assets/muuratsalo.jpg" alt=""></div><div class="cap"><b>Muuratsalo</b><span>Aalto · Finland · 1952–53<br><em>方形小院 + 瓷砖</em></span></div></div>
+  </div>
+
+  <h3><span class="n">2.</span>国家—作品对照（写不出城市时，至少写对国名）</h3>
+  <div class="tw"><table class="t mini">
+    <tr><th style="width:14%">Country</th><th>作品（Q8/Q9 可能出现的）</th></tr>
+    <tr><td class="en"><b>France</b></td><td>Ronchamp · Villa Savoye · Villa La Roche · Maisons Jaoul · Sainte-Geneviève · Opéra Garnier · rue Franklin · Galerie des Machines · Tour Eiffel · Saltworks</td></tr>
+    <tr><td class="en"><b>Germany</b></td><td>Bauhaus Dessau · Haus am Horn · Hufeisensiedlung Britz · Frankfurt Kitchen · Neue Nationalgalerie · Free University Berlin</td></tr>
+    <tr><td class="en"><b>USA</b></td><td>Robie House · Unity Temple · Fallingwater · Johnson Wax · CPS · Reliance · Farnsworth · Crown Hall · Seagram · Baker House</td></tr>
+    <tr><td class="en"><b>Finland</b></td><td>Paimio Sanatorium · Viipuri Library · Villa Mairea · Säynätsalo Town Hall · Muuratsalo</td></tr>
+    <tr><td class="en"><b>Italy</b></td><td>Casa del Fascio · Palazzetto dello Sport · Palazzo del Lavoro · Palazzo della Civiltà Italiana</td></tr>
+    <tr><td class="en"><b>Brazil</b></td><td>Pampulha Church · Alvorada Palace · National Congress · Cathedral of Brasília · Plano Piloto</td></tr>
+    <tr><td class="en"><b>USSR</b></td><td>Melnikov House · Rusakov Club · Narkomfin · Palace of Soviets · Mayakovskaya Metro · Lomonosov University</td></tr>
+    <tr><td class="en"><b>Spain / Czechoslovakia / UK</b></td><td>Barcelona Pavilion (Spain) · Tugendhat House (Brno, Czechoslovakia) · Crystal Palace (London, UK)</td></tr>
+  </table></div>
+
+  <div class="trap"><b>大图最常见的 4 个误判：</b>① 把 <b>Säynätsalo</b>（红砖 + 抬高内院）当成 Baker（蛇形砖楼）；② 把 <b>Palazzo del Lavoro</b>（方形大厅 + 16 蘑菇柱）当成 Palazzetto（圆形肋壳）；③ 把 <b>Rusakov</b>（扇形悬挑）当成 Melnikov House（双圆柱）；④ 把 <b>Ronchamp</b>（曲墙 + 深窗）写成 “Villa Savoye 战后版”——它是战后，但不是五要点。</div>
+
+  <div class="anskey"><b>例题答案：</b>原卷 Q8 = Alvar Aalto · Baker House, MIT · United States（1946–49）；Q9 = Walter Gropius · Bauhaus Building, Dessau · Germany（1925–26）。<br>
+  <b>模拟 A：</b>Q8 Ronchamp（Le Corbusier · France）｜ Q9 Säynätsalo Town Hall（Aalto · Finland）。<br>
+  <b>模拟 B：</b>Q8 Rusakov Club（Melnikov · USSR）｜ Q9 Seagram Building（Mies · USA）。<br>
+  <b>模拟 C：</b>Q8 Palazzo del Lavoro（Nervi · Italy）｜ Q9 Cathedral of Brasília（Niemeyer · Brazil）。</div>
+</div></section>
+
+<!-- ================= Q10 ================= -->
+<section id="q10"><div class="wrap">
+  <div class="sec-head"><span class="no">09</span><h2>Q10 · 排序 + 标注 12 分</h2><span class="en">Order &amp; Label · Plan Analysis</span></div>
+
+  <div class="tcard"><div class="top"><span class="qno">Q10</span><span class="kind">排序 + 在平面图上标注</span><span class="pts">12 marks</span></div>
+    <div class="body">
+      <div class="cell"><div class="lab">怎么考（原卷）</div>“Order the planimetries of Villa Savoye from first to third floor, and mark E (entrance), T (terrace), L (living room), R (ramp), S (solarium), G (garage).” → 顺序 <b>B → A → C</b>。</div>
+      <div class="cell"><div class="lab">模拟变体</div>模拟 B/C 改成“四件作品排年代 + 写名称 / 人 / 年”；本质是同一能力：<b>看平面判年代，看年代排顺序</b>。</div>
+    </div>
+  </div>
+
+  <h3><span class="n">1.</span>Villa Savoye 三层平面（原卷图 + 判层口诀）</h3>
+  <div class="gal" style="grid-template-columns:repeat(3,1fr)">
+    <div class="gcard"><div class="im" style="height:230px"><img src="mock_assets/sav_A.png" style="max-height:218px" alt=""></div><div class="cap"><b>A · First floor（piano nobile）</b><span>起居层：客厅 L + 方格屋顶花园 T + 中轴坡道 R</span></div></div>
+    <div class="gcard"><div class="im" style="height:230px"><img src="mock_assets/sav_B.png" style="max-height:218px" alt=""></div><div class="cap"><b>B · Ground floor</b><span>底层：弧形玻璃门厅 E + 车库 G + 坡道起点 R</span></div></div>
+    <div class="gcard"><div class="im" style="height:230px"><img src="mock_assets/sav_C.png" style="max-height:218px" alt=""></div><div class="cap"><b>C · Roof / solarium</b><span>屋顶：弧形墙围合的日光浴室 S + 坡道终点 R</span></div></div>
+  </div>
+
+  <div class="rule"><b>判层口诀：</b><b>底层 B</b> = 弧形玻璃门厅 + 车库 + 坡道起点（房间最少）；<b>二层 A</b> = 房间最多 + 大片方格露台（hanging garden）+ 长条客厅；<b>屋顶 C</b> = 面积最小 + 半圆弧墙（solarium）+ 开敞平台。<b>坡道 R 在三层中轴线上都有，所以三层都能标。</b></div>
+
+  <div class="tw"><table class="t">
+    <tr><th>Space</th><th>Floor</th><th>Where on the plan</th></tr>
+    <tr><td class="en"><b>E</b> Entrance hall</td><td class="c"><b>B</b></td><td>弧形玻璃门厅：平面底部的深色门垫 / 弧墙围合处</td></tr>
+    <tr><td class="en"><b>G</b> Garage</td><td class="c"><b>B</b></td><td>右侧弧墙围出的空间（车可从柱间驶入）</td></tr>
+    <tr><td class="en"><b>L</b> Living room</td><td class="c"><b>A</b></td><td>二层底部（南侧）长房间，面向露台</td></tr>
+    <tr><td class="en"><b>T</b> Roof garden / terrace</td><td class="c"><b>A</b></td><td>二层右侧大片方格铺地（hanging garden）</td></tr>
+    <tr><td class="en"><b>R</b> Ramp</td><td class="c"><b>A / B / C</b></td><td>三层中轴线上同一条斜向条带（promenade）</td></tr>
+    <tr><td class="en"><b>S</b> Solarium</td><td class="c"><b>C</b></td><td>屋顶平面左下部、被弧形墙围合的开敞空间</td></tr>
+  </table></div>
+
+  <h3><span class="n">2.</span>“排年代”变体：一条时间轴（背这条就够）</h3>
+  <div class="chrono">
+    <p><b>1774–79</b> Saltworks — Ledoux</p>
+    <p><b>1843–50</b> Sainte-Geneviève — Labrouste</p>
+    <p><b>1850–51</b> Crystal Palace — Paxton</p>
+    <p><b>1861–75</b> Opéra Garnier — Garnier</p>
+    <p><b>1889</b> Galerie des Machines / Tour Eiffel</p>
+    <p><b>1890–94</b> Reliance — Burnham &amp; Root</p>
+    <p><b>1899–1904</b> CPS — Sullivan</p>
+    <p><b>1903–04</b> rue Franklin — Perret</p>
+    <p><b>1905–08</b> Unity Temple — Wright</p>
+    <p><b>1908–10</b> Robie House — Wright</p>
+    <p><b>1923</b> Haus am Horn — Muche / La Roche — LC</p>
+    <p><b>1925</b> Plan Voisin — LC</p>
+    <p><b>1925–26</b> Bauhaus Dessau — Gropius</p>
+    <p><b>1925–30</b> Britz — Taut</p>
+    <p><b>1926</b> Frankfurt Kitchen — Schütte-Lihotzky</p>
+    <p><b>1927–28</b> Rusakov — Melnikov</p>
+    <p><b>1927–29</b> Melnikov House</p>
+    <p><b>1927–35</b> Viipuri — Aalto</p>
+    <p><b>1928–29</b> Barcelona Pavilion — Mies</p>
+    <p><b>1928–30</b> Narkomfin — Ginzburg / Tugendhat — Mies</p>
+    <p><b>1928–31</b> Villa Savoye — LC</p>
+    <p><b>1929–33</b> Paimio — Aalto</p>
+    <p><b>1932–36</b> Casa del Fascio — Terragni</p>
+    <p><b>1934–37</b> Fallingwater — Wright</p>
+    <p><b>1936–39</b> Johnson Wax — Wright</p>
+    <p><b>1938–39</b> Villa Mairea — Aalto</p>
+    <p><b>1940–42</b> Pampulha — Niemeyer</p>
+    <p><b>1946–49</b> Baker House — Aalto</p>
+    <p><b>1946–51</b> Farnsworth — Mies</p>
+    <p><b>1948–52</b> Säynätsalo — Aalto</p>
+    <p><b>1950–55</b> Ronchamp — LC</p>
+    <p><b>1950–56</b> Crown Hall — Mies</p>
+    <p><b>1952–53</b> Muuratsalo — Aalto</p>
+    <p><b>1954–56</b> Maisons Jaoul — LC</p>
+    <p><b>1957</b> Plano Piloto (Costa) / Alvorada (Niemeyer)</p>
+    <p><b>1958</b> Seagram — Mies / National Congress — Niemeyer</p>
+    <p><b>1958–60</b> Palazzetto — Nervi</p>
+    <p><b>1958–70</b> Cathedral of Brasília — Niemeyer</p>
+    <p><b>1959–61</b> Palazzo del Lavoro — Nervi</p>
+    <p><b>1964–73</b> Free University Berlin — Team X</p>
+    <p><b>1968</b> Neue Nationalgalerie — Mies</p>
+  </div>
+
+  <div class="tip"><b>年代题的偷懒法：</b>记住三条“大师线”的相对顺序——<br>
+  <b>Le Corbusier：</b>La Roche 1923 → Savoye 1928–31 → Ronchamp 1950–55 → Jaoul 1954–56；<br>
+  <b>Mies：</b>Barcelona 1929 → Tugendhat 1930 → Farnsworth 1946–51 → Crown Hall 1950–56 → Seagram 1958 → Neue Nationalgalerie 1968；<br>
+  <b>Aalto：</b>Viipuri 1927–35 → Paimio 1929–33 → Villa Mairea 1938–39 → Baker 1946–49 → Säynätsalo 1948–52 → Muuratsalo 1952–53。<br>
+  四件排序题只要把每件作品归到某位大师线的位置上，顺序就出来了。</div>
+
+  <div class="anskey"><b>例题答案：</b>原卷 Q10 → <b>B → A → C</b>；E、G 在 B；L、T 在 A；R 三层都有；S 在 C。<br>
+  <b>模拟 B Q10：</b>C → A → B → D（Ste-Geneviève 1843–50 → Galerie des Machines 1889 → Robie 1908–10 → Muuratsalo 1952–53）。<br>
+  <b>模拟 C Q10：</b>C → D → B → A（Robie 1908–10 → Barcelona 1929 → Farnsworth 1946–51 → Alvorada 1957）。</div>
+</div></section>
+
+<!-- ================= FINAL ================= -->
+<section id="final"><div class="wrap">
+  <div class="sec-head"><span class="no">10</span><h2>考前 10 分钟自检</h2><span class="en">Final Check</span></div>
+
+  <div class="check">
+    <p>能默写 Five Points 五个英文词 + 一句解释</p>
+    <p>能说出 Barcelona：8 根十字柱、独立墙片、2 个水池</p>
+    <p>能说出原卷 Q1 的答案 C 与 “polysignificant”</p>
+    <p>能说出 Melnikov House = bricks + timber；Farnsworth = steel + glass + travertine</p>
+    <p>能写出 Baker House = Aalto / USA / 1946–49</p>
+    <p>能写出 Bauhaus Dessau = Gropius / Germany / 1925–26</p>
+    <p>能说出 Savoye 顺序 B → A → C，且 E/G/L/T/R/S 各在哪</p>
+    <p>能说出 6 条原卷 Q5 主题对应（Piranesi / Ledoux / Sullivan / Terragni / LC / Brasília）</p>
+    <p>能区分 Casa del Fascio / Palazzo del Lavoro / Palazzo della Civiltà</p>
+    <p>能区分 Rusakov / Melnikov House / Narkomfin</p>
+    <p>能写出 Säynätsalo 在 Finland（不是 Sweden / Norway）</p>
+    <p>能写出 Ronchamp 1950–55、Farnsworth 1946–51、Seagram 1958</p>
+  </div>
+
+  <h3><span class="n">1.</span>拼写雷区（写错就丢分，宁可写短）</h3>
+  <div class="box"><p style="margin:0;column-count:2;column-gap:28px;font-size:12.8px;line-height:1.9">
+    Piranesi · Ledoux · Haussmann · Garnier · Labrouste · Perret · Paxton · Eiffel · Roebling · Jenney · Bötticher · Sullivan · Wright · Gropius · Meyer · Muche · Schütte-Lihotzky · Taut · Hilberseimer · Mies van der Rohe · Lilly Reich · Tugendhat · Hufeisensiedlung · Narkomfin · Melnikov · Ginzburg · Milinis · Lissitzky · Tatlin · Terragni · Iofan · Nervi · Aalto · Paimio · Viipuri · Säynätsalo · Muuratsalo · Mairea · Niemeyer · Kubitschek · Burle Marx · Lúcio Costa · Candilis · Josic · Shadrach Woods<br>
+    <span class="small">（最后一项不用背；重点是 <b>Säynätsalo、Muuratsalo、Hufeisensiedlung、Schütte-Lihotzky、Bötticher、Tugendhat</b>。）</span>
+  </p></div>
+
+  <h3><span class="n">2.</span>进考场前的三句话</h3>
+  <div class="rule">
+    ① <b>先写人 / 楼 / 国</b>：识图题先落三行，再补特征；<br>
+    ② <b>配对题先划名词</b>：building 题先找“唯一钩子”，theme 题先划主题名词；<br>
+    ③ <b>Q10 先判层 / 判年代，再落笔</b>：Savoye 记 B→A→C，四件排序用三条大师线。
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  外国建筑史 2 · 按题型复习清单　|　与《两天冲刺复习手册》《模拟试卷三套》配套使用。所有配图取自课堂 PPT（已裁去图注 / 答案）。<br>
+  答案依据：2025–26 原卷（Q1–Q10）与模拟卷 A/B/C；年代按课堂 PPT 统一。
+</div></footer>
+</body>
+</html>

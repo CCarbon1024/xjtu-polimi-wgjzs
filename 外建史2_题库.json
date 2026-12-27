@@ -1,0 +1,3877 @@
+{
+ "categories": [
+  {
+   "key": "stance",
+   "no": "Q1",
+   "kind": "单选",
+   "name": "课程立场",
+   "en": "Course position",
+   "desc": "polysignificant modernism、五个主题、Piranesi 的先驱线；识别“唯一起点 / 单一风格”干扰项"
+  },
+  {
+   "key": "list",
+   "no": "Q2",
+   "kind": "填空",
+   "name": "Five Points 与列举",
+   "en": "List / recall",
+   "desc": "五要点英文 + 法文、Chicago 四条件、包豪斯三城、Sullivan 三元素"
+  },
+  {
+   "key": "two",
+   "no": "Q3",
+   "kind": "双选",
+   "name": "数字与事实双选",
+   "en": "Choose TWO",
+   "desc": "8 柱 / 16 柱 / 16 肋、Mies、Aalto、Nervi、苏联先锋派、芝加哥"
+  },
+  {
+   "key": "who",
+   "no": "Q4",
+   "kind": "配对",
+   "name": "建筑 ↔ 建筑师",
+   "en": "Who designed it",
+   "desc": "6 组配对齐过 30 栋 + 6 道易混单选；重点 Gropius / Muche / Schütte-Lihotzky / Iofan"
+  },
+  {
+   "key": "theme",
+   "no": "Q5",
+   "kind": "配对",
+   "name": "主题 ↔ 作品",
+   "en": "Theme ↔ work",
+   "desc": "17 条主题句配作品；看到 movement / skeleton / objectivity / mat-building 就选它"
+  },
+  {
+   "key": "material",
+   "no": "Q6",
+   "kind": "单选",
+   "name": "材料与结构",
+   "en": "Material & structure",
+   "desc": "砖木、钢、玻璃、钢筋混凝土、肋壳、蘑菇柱、古铜幕墙、béton brut"
+  },
+  {
+   "key": "image",
+   "no": "Q7",
+   "kind": "识图",
+   "name": "小图与平面辨认",
+   "en": "Plan & image ID",
+   "desc": "12 张必认平面 / 图像：Barcelona、Dessau、Tugendhat、Viipuri、Baker、La Roche、Savoye…"
+  },
+  {
+   "key": "bigid",
+   "no": "Q8–9",
+   "kind": "识图",
+   "name": "大图三连",
+   "en": "Building · Architect · Country",
+   "desc": "12 张照片，每张连问 建筑 / 建筑师 / 国家 —— 对应原卷 Q8、Q9"
+  },
+  {
+   "key": "plan",
+   "no": "Q10",
+   "kind": "排序",
+   "name": "判层与年代排序",
+   "en": "Order",
+   "desc": "Savoye 三层平面 B → A → C，另有 6 组年代排序（排年代变体）"
+  },
+  {
+   "key": "short",
+   "no": "简答",
+   "kind": "自评",
+   "name": "简答与论述",
+   "en": "Short answer",
+   "desc": "11 个必背定义 + 21 道简答 / 论述：先自己说英文，再看参考答案"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "title": "When does modernity in architecture begin?",
+   "sub": "上届原卷 Q1 同款。凡给出<b>单一日期</b>或<b>单一风格</b>的选项，基本都错。",
+   "opts": [
+    "In 1945, with the reconstruction of postwar Europe.",
+    "At different historical moments, depending on the themes we observe.",
+    "In 1890, with the first steel-frame skyscrapers in Chicago.",
+    "In 1923, with Le Corbusier's Vers une architecture."
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Modernity is polysignificant: it has no single origin, date or style. Depending on the theme we observe, the beginning moves — perception (Piranesi, c. 1750), technique (Crystal Palace, 1851), the city (Haussmann, from 1853), space (Le Corbusier, 1923–29) or society (Bauhaus, Soviet avant-garde). Any option that offers one date, one style or one material is a trap.",
+    "zh": "课程立场是 <b>polysignificant modernism</b>：现代性没有唯一起点。按主题看，起点各不相同 —— 感知：Piranesi 的 Carceri（约 1750）；技术：Paxton 的水晶宫（1851）；城市：Haussmann 的巴黎（1853 起）；空间：Le Corbusier（1923–29）；社会：包豪斯与苏联先锋派（1919–30s）。"
+   },
+   "img": null,
+   "id": "stance-01",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Which statement best describes the course's understanding of modernism?",
+   "sub": "把“现代性”理解成<b>对危机的回答集合</b>，而不是风格清单。",
+   "opts": [
+    "A movement defined only by new materials: iron, glass and concrete.",
+    "A single style that spread from Europe to the rest of the world after 1923.",
+    "A set of responses to crises, read through different themes such as language, technique, space and programme.",
+    "A purely aesthetic revolution led by a few individual geniuses."
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "The course treats modernism as a set of responses to crises, read through themes such as language, technique, space, programme and tectonics. It is not a single style, not a single material, and not a history of individual genius.",
+    "zh": "课程把 modernism 当作 <b>a set of responses to crises</b>，通过 language / technique / space / function & programme / tectonics / urban & social 等主题来观察；不是“单一材料决定论”，也不是大师传记史。"
+   },
+   "img": null,
+   "id": "stance-02",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Why does the course use the Barcelona Pavilion (1929) both at the beginning and at the end?",
+   "sub": "同一栋亭子，为什么既是“开端”又是“结论”？",
+   "opts": [
+    "It is the only building Mies van der Rohe ever completed.",
+    "It was the first building in history to use reinforced concrete.",
+    "It can be read either as the beginning of modernism or as the conclusion of the classical tradition, depending on the theme.",
+    "It is the only building from the 1929 International Exposition that still stands."
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "Read through space and the free plan, the Barcelona Pavilion (1929) looks like the beginning of modernism; read through classical proportion, materials and the ordering of walls, it looks like the conclusion of the classical tradition. The same building carries two dates because the theme changes.",
+    "zh": "按“空间 / 自由平面 / 流动空间”读，它是现代主义的<b>开端</b>；按“古典比例、材料、纪念性、墙与平面的秩序”读，它是古典传统的<b>结论</b>。这正是 polysignificant 的示范：<b>用什么主题看，就得到什么起点</b>。"
+   },
+   "img": null,
+   "id": "stance-03",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "In Emil Kaufmann's reading (1933), which architect is treated as a forerunner of modern architecture?",
+   "sub": "Kaufmann 1933 年把谁“追认”为现代主义先驱？",
+   "opts": [
+    "Giovanni Battista Piranesi",
+    "Henri Labrouste",
+    "Joseph Paxton",
+    "Claude-Nicolas Ledoux"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Emil Kaufmann (1933) read Piranesi's Carceri as a forerunner of modern architecture: movement, sensory experience and the loss of centre. Ledoux belongs to the other line — 'the end of classicism'.",
+    "zh": "Kaufmann 把 Piranesi 的 <b>Carceri</b> 读成“运动、感知体验、中心丧失、空间失序”，视其为现代主义先驱（<b>感知线</b>）。Ledoux 属于另一条线——“the end of classicism”，别混。"
+   },
+   "img": null,
+   "id": "stance-04",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Which of the following is NOT one of the themes through which the course observes modernity?",
+   "sub": "课程是“主题史”，不是“大师传记史”。",
+   "opts": [
+    "Language / form",
+    "Technique / construction",
+    "Space",
+    "The biography of individual genius"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "The course observes modernity through language, technique, space, function/programme, tectonics and the urban/social dimension. The biography of individual genius is deliberately not one of its themes.",
+    "zh": "课程的主题包括 language、technique、space、function / programme、tectonics，以及 urban & social；<b>个人天才传记</b>不在其中。"
+   },
+   "img": null,
+   "id": "stance-05",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Which statement would be LEAST likely to appear as a correct answer in this course?",
+   "sub": "经典干扰项三件套：single date / single style / single material。",
+   "opts": [
+    "Modernity is polysignificant: it has no single origin, style or date.",
+    "The Barcelona Pavilion can be read as both a beginning and a conclusion.",
+    "Modern architecture is a single International Style that began in 1923.",
+    "Modernity can be read as a set of responses to crises."
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "The classic trap is 'a single style with a single date' — here 'one International Style that began in 1923'. It denies both polysignificance and the fact that different themes produce different beginnings.",
+    "zh": "“单一风格 + 唯一起点”是最典型的错误选项：既忽略多义性（polysignificant），也忽略不同主题对应不同时间。"
+   },
+   "img": null,
+   "id": "stance-06",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Which pair best shows that modernity can be dated differently depending on the theme?",
+   "sub": "找一个把“起点”拉得很开的组合。",
+   "opts": [
+    "Piranesi's Carceri (c. 1750) and Paxton's Crystal Palace (1851)",
+    "Villa Savoye (1928–31) and Villa La Roche (1923–25)",
+    "Barcelona Pavilion (1929) and Tugendhat House (1928–30)",
+    "Seagram Building (1958) and Crown Hall (1950–56)"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Perception can be traced back to Piranesi's Carceri (c. 1750), while technique points to Paxton's Crystal Palace (1851) — a gap of a century. The other pairs all sit within the 1920s–50s.",
+    "zh": "感知线可以上溯到 Piranesi 的 Carceri（约 1750），技术线到 1851 年的水晶宫 —— 相差整整一百年。其余三组都落在 1920s–50s 的同一小段。"
+   },
+   "img": null,
+   "id": "stance-07",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Which work best represents the theme “the end of classicism”?",
+   "sub": "“走出古典”的两条路：一个从内部瓦解，一个重新奠基。",
+   "opts": [
+    "Bauhaus Building, Dessau — Walter Gropius",
+    "Crystal Palace — Joseph Paxton",
+    "Carson, Pirie, Scott Building — Louis Sullivan",
+    "Royal Saltworks at Arc-et-Senans — Claude-Nicolas Ledoux"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Ledoux's Royal Saltworks (1774–79) leaves classical types through pure geometry, symbol and form = function: 'the end of classicism'. Piranesi dissolves classicism from within; Paxton belongs to the technical line.",
+    "zh": "Ledoux 的盐场（1774–79）用纯几何、象征与 form = function 从古典类型中走出，是“the end of classicism”。Piranesi 是从古典内部瓦解它；Paxton 属技术线。"
+   },
+   "img": null,
+   "id": "stance-08",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "What is the main reason the course rejects the claim that 'modern architecture began in 1923'?",
+   "sub": "原卷 Q1 的“为什么”。注意：用另一个唯一起点去反驳，是同类错误。",
+   "opts": [
+    "Because 1923 is the year of the Barcelona Pavilion.",
+    "Because modernity is polysignificant: different themes give different beginnings, so no single date can contain it.",
+    "Because modern architecture really began in 1851 with the Crystal Palace.",
+    "Because the Bauhaus was founded in 1919."
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "A single date contradicts polysignificance: perception points to Piranesi (c. 1750), technique to 1851, the city to Haussmann (1853), space to Le Corbusier (1923–29) and society to the Bauhaus and the Soviet avant-garde. Replacing one date with another would repeat the same mistake.",
+    "zh": "不能用一个日期代替另一个日期（如 1851）——错在“唯一日期”本身。现代性按主题各有起点：感知约 1750、技术 1851、城市 1853、空间 1923–29、社会 1919 起。"
+   },
+   "img": null,
+   "id": "stance-09",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Which subject is central to the course's account of the 1920s avant-garde?",
+   "sub": "问的是“先锋派”的核心议题，而不是形式风格。",
+   "opts": [
+    "The revival of the classical orders.",
+    "The social condenser and the programme of collective life.",
+    "The invention of the flying buttress.",
+    "The garden suburb as a commercial product."
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "The 1920s avant-garde — above all in the USSR and at the Bauhaus — is read through the programme of collective life: workers' clubs, communal houses and factory kitchens act as 'social condensers' that reshape everyday life. Classical revival, the flying buttress and the garden suburb belong to other themes.",
+    "zh": "1920s 先锋派（苏联、包豪斯）的核心不是风格而是纲领：工人俱乐部、公社住宅、工厂厨房都是“社会冷凝器”，用建筑改造日常生活。"
+   },
+   "img": null,
+   "id": "stance-10",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "What does the course mean by describing architecture as a 'response to crises'?",
+   "sub": "“危机—回答”是课程的总框架。",
+   "opts": [
+    "Modern architecture was caused by the two world wars alone.",
+    "Architects should design only for emergencies.",
+    "Crises destroy architecture, so only ruins are worth studying.",
+    "Each architecture answers a specific problem — of perception, technique, city, space or society — rather than decorating a period style."
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Modernity is presented as a set of answers to crises: Piranesi and Ledoux answer a crisis of classical order; Paxton and Eiffel a crisis of technique and programme; Haussmann and Chicago a crisis of the city; Le Corbusier and Mies a crisis of space; the Bauhaus and the Soviet avant-garde a crisis of society. The wars are part of the story, not the whole explanation.",
+    "zh": "把现代性理解成对具体问题的回应：古典秩序、技术、城市、空间、社会五条线各有危机与回答；不能简化成“两次大战的结果”。"
+   },
+   "img": null,
+   "id": "stance-11",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Which reading of the Barcelona Pavilion fits the idea of polysignificant modernism?",
+   "sub": "同一栋建筑，换主题就换“历史位置”。",
+   "opts": [
+    "It matters only because it was rebuilt after 1986.",
+    "Different themes — space, material, classical proportion — give different historical placements.",
+    "It belongs to nineteenth-century historicism.",
+    "It has one meaning only: the start of the International Style."
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "The same pavilion can be read as the birth of flowing space and as the last refinement of classical proportion and stone. The course uses it to show that the theme of observation decides the historical date, not the object alone.",
+    "zh": "同一座亭子，按“流动空间”读是现代主义开端，按“古典比例 / 材料 / 墙的秩序”读是古典传统的收尾——结论随观察主题而变。"
+   },
+   "img": null,
+   "id": "stance-12",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Which argument legitimately places the beginning of modernity with Piranesi?",
+   "sub": "Piranesi 属于哪条线？",
+   "opts": [
+    "He was a pupil of Le Corbusier.",
+    "His Carceri turn space into movement, sensory experience and instability rather than ideal balance.",
+    "He designed the first railway station.",
+    "He used reinforced concrete in the Carceri."
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Kaufmann's reading of the Carceri (c. 1750) finds modern traits already present: movement instead of a fixed viewpoint, sensory shock, loss of centre. That is the 'perception' theme, not a claim about materials or technology.",
+    "zh": "Kaufmann 读 Carceri（约 1750）：运动取代固定视点、感官冲击、中心丧失 → “感知”主题的现代性起点；与材料、技术无关。"
+   },
+   "img": null,
+   "id": "stance-13",
+   "cat": "stance"
+  },
+  {
+   "type": "single",
+   "title": "Why does the course treat style labels such as 'International Style' with suspicion?",
+   "sub": "“风格”会掩盖什么？",
+   "opts": [
+    "Because the label describes a single date shared by all buildings.",
+    "Because style names unify very different projects and hide the problems, techniques and programmes each building answers.",
+    "Because the International Style was invented after 2000.",
+    "Because no modern building has a style."
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Style labels group buildings that may share nothing but a look; the 1932 'International Style' label flattens Gropius, Mies, Oud and Aalto into one image. The course prefers to ask what problem each building answers, in language, technique, space or programme.",
+    "zh": "“风格”标签会把问题、技术与纲领完全不同的建筑压成一张外观；课程宁可追问每栋楼回答了哪个问题（语言 / 技术 / 空间 / 纲领）。"
+   },
+   "img": null,
+   "id": "stance-14",
+   "cat": "stance"
+  },
+  {
+   "type": "fill",
+   "title": "List Le Corbusier's Five Points of a New Architecture (English terms).",
+   "sub": "上届原卷 Q2 原题（10 分）。写五个英文术语 + 各一句解释；这里只查术语。大小写、连字符不计。",
+   "blanks": [
+    {
+     "label": "1",
+     "ph": "Point 1",
+     "ans": [
+      "pilotis",
+      "the pilotis",
+      "pilotis columns"
+     ]
+    },
+    {
+     "label": "2",
+     "ph": "Point 2",
+     "ans": [
+      "roof garden",
+      "the roof garden",
+      "roof-garden",
+      "roofgarden",
+      "roof garden / toit-jardin"
+     ]
+    },
+    {
+     "label": "3",
+     "ph": "Point 3",
+     "ans": [
+      "free plan",
+      "the free plan",
+      "free-plan",
+      "freeplan",
+      "plan libre"
+     ]
+    },
+    {
+     "label": "4",
+     "ph": "Point 4",
+     "ans": [
+      "ribbon window",
+      "horizontal ribbon window",
+      "the ribbon window",
+      "ribbon windows",
+      "long horizontal ribbon window",
+      "horizontal window",
+      "ribbon window (horizontal)"
+     ]
+    },
+    {
+     "label": "5",
+     "ph": "Point 5",
+     "ans": [
+      "free facade",
+      "the free facade",
+      "free-facade",
+      "freefacade"
+     ]
+    }
+   ],
+   "explain": {
+    "en": "The five terms are pilotis, roof garden, free plan, ribbon window (horizontal) and free façade. In the exam, give each term with one sentence of explanation, then add: 'Villa Savoye (1928–31) realises all five.'",
+    "zh": "标准答案：<b>pilotis / roof garden / free plan / ribbon window / free façade</b>。每点 2 分；最后加一句 <i>Villa Savoye (1928–31) realises all five.</i>"
+   },
+   "id": "list-01",
+   "cat": "list"
+  },
+  {
+   "type": "fill",
+   "title": "Write the five French terms of Le Corbusier's Five Points.",
+   "sub": "法文原词（重音符号可省略）：toit-jardin / plan libre / fenêtre en longueur / façade libre。",
+   "blanks": [
+    {
+     "label": "1",
+     "ph": "point 1",
+     "ans": [
+      "pilotis",
+      "les pilotis"
+     ]
+    },
+    {
+     "label": "2",
+     "ph": "point 2",
+     "ans": [
+      "toit-jardin",
+      "toit jardin",
+      "le toit-jardin"
+     ]
+    },
+    {
+     "label": "3",
+     "ph": "point 3",
+     "ans": [
+      "plan libre",
+      "le plan libre"
+     ]
+    },
+    {
+     "label": "4",
+     "ph": "point 4",
+     "ans": [
+      "fenetre en longueur",
+      "la fenetre en longueur",
+      "fenetre-en-longueur"
+     ]
+    },
+    {
+     "label": "5",
+     "ph": "point 5",
+     "ans": [
+      "facade libre",
+      "la facade libre"
+     ]
+    }
+   ],
+   "explain": {
+    "en": "The French originals are pilotis, toit-jardin, plan libre, fenêtre en longueur and façade libre. Accents may be dropped if you are unsure: fenetre en longueur / facade libre.",
+    "zh": "法文对照：pilotis · <b>toit-jardin</b> · <b>plan libre</b> · <b>fenêtre en longueur</b> · <b>façade libre</b>。写不出长音符时，不带重音的拼写也算对。"
+   },
+   "id": "list-02",
+   "cat": "list"
+  },
+  {
+   "type": "fill",
+   "title": "What made the Chicago skyscraper possible? Give FOUR conditions.",
+   "sub": "备用清单 A：Chicago 四条件（若 Q2 换成“芝加哥摩天楼为什么可能”）。",
+   "blanks": [
+    {
+     "label": "1",
+     "ph": "structure",
+     "ans": [
+      "steel skeleton frame",
+      "steel frame",
+      "skeleton frame",
+      "steel skeleton",
+      "steel skeleton frame (jenney)"
+     ]
+    },
+    {
+     "label": "2",
+     "ph": "vertical transport",
+     "ans": [
+      "safe passenger elevator",
+      "passenger elevator",
+      "safety elevator",
+      "safe elevator",
+      "elevator",
+      "elevators"
+     ]
+    },
+    {
+     "label": "3",
+     "ph": "fire",
+     "ans": [
+      "fireproof construction",
+      "fireproof",
+      "fire-proof construction",
+      "fireproofing",
+      "fire proof construction"
+     ]
+    },
+    {
+     "label": "4",
+     "ph": "light / glass",
+     "ans": [
+      "electric lighting",
+      "large plate glass",
+      "plate glass",
+      "electric light",
+      "electric lighting and large plate glass",
+      "electric lighting + large plate glass",
+      "large glass",
+      "electric lighting & large plate glass"
+     ]
+    }
+   ],
+   "explain": {
+    "en": "Four conditions: a steel skeleton frame (first fully developed by W. L. B. Jenney, Home Insurance Building, 1884–85), the safe passenger elevator, fireproof construction, and electric lighting with large plate glass. Raft foundations and the grid/speculative office market can be added.",
+    "zh": "标准四条件：<b>steel skeleton frame</b>（Jenney, Home Insurance Building, 1884–85）· <b>safe passenger elevator</b> · <b>fireproof construction</b>（hollow-tile / terracotta cladding）· <b>electric lighting + large plate glass</b>。可加：raft foundations、grid plan 与投机式办公楼市场。"
+   },
+   "id": "list-03",
+   "cat": "list"
+  },
+  {
+   "type": "fill",
+   "title": "In which three cities was the Bauhaus based, in order?",
+   "sub": "备用清单 B：包豪斯三个阶段（城市），按时间顺序。",
+   "blanks": [
+    {
+     "label": "1",
+     "ph": "1919–25",
+     "ans": [
+      "weimar"
+     ]
+    },
+    {
+     "label": "2",
+     "ph": "1925–32",
+     "ans": [
+      "dessau"
+     ]
+    },
+    {
+     "label": "3",
+     "ph": "1932–33",
+     "ans": [
+      "berlin"
+     ]
+    }
+   ],
+   "explain": {
+    "en": "Weimar 1919–25 → Dessau 1925–32 → Berlin 1932–33; the school closed in 1933. Its three directors were Gropius (1919–28), Hannes Meyer (1928–30) and Mies van der Rohe (1930–33).",
+    "zh": "<b>Weimar 1919–25 → Dessau 1925–32 → Berlin 1932–33</b>；1933 年关闭。三位校长：Gropius 1919–28 → Hannes Meyer 1928–30 → Mies van der Rohe 1930–33。"
+   },
+   "id": "list-04",
+   "cat": "list"
+  },
+  {
+   "type": "fill",
+   "title": "Sullivan's commercial architecture: name THREE elements of his language.",
+   "sub": "备用清单 C：Sullivan 给商业建筑的三件语言。",
+   "blanks": [
+    {
+     "label": "1",
+     "ph": "overall composition",
+     "ans": [
+      "tripartite composition",
+      "tripartite",
+      "tripartite composition (base-shaft-cornice)",
+      "three-part composition",
+      "base shaft cornice"
+     ]
+    },
+    {
+     "label": "2",
+     "ph": "window",
+     "ans": [
+      "chicago window",
+      "the chicago window"
+     ]
+    },
+    {
+     "label": "3",
+     "ph": "ornament",
+     "ans": [
+      "organic ornament",
+      "organic ornamentation",
+      "ornament",
+      "iron ornament",
+      "ornamental ironwork",
+      "organic ornamentation"
+     ]
+    }
+   ],
+   "explain": {
+    "en": "Sullivan's commercial language has three elements: the tripartite composition (base–shaft–cornice), the Chicago window, and organic ornament growing out of the material. Carson, Pirie, Scott (1899–1904) is the model.",
+    "zh": "<b>tripartite composition</b>（base–shaft–cornice）· <b>Chicago window</b>（中间大玻璃 + 两侧窄窗）· <b>organic ornament</b>（铸铁花饰，从材料里长出来）。代表：Carson, Pirie, Scott（1899–1904）。"
+   },
+   "id": "list-05",
+   "cat": "list"
+  },
+  {
+   "type": "fill",
+   "title": "Team X criticised CIAM's tower-in-the-park. Give FOUR of their alternative concepts.",
+   "sub": "备用清单：Team X 对 CIAM 的批判（cluster · pedestrian deck · mat-building · growth）。",
+   "blanks": [
+    {
+     "label": "1",
+     "ph": "cluster",
+     "ans": [
+      "cluster",
+      "clusters",
+      "clustering"
+     ]
+    },
+    {
+     "label": "2",
+     "ph": "deck",
+     "ans": [
+      "pedestrian deck",
+      "deck",
+      "street in the air",
+      "streets in the air",
+      "streets in the sky",
+      "street deck",
+      "pedestrian deck / street in the air"
+     ]
+    },
+    {
+     "label": "3",
+     "ph": "mat",
+     "ans": [
+      "mat-building",
+      "mat building",
+      "mat",
+      "mat-buildings"
+     ]
+    },
+    {
+     "label": "4",
+     "ph": "growth",
+     "ans": [
+      "growth",
+      "open-ended growth",
+      "incremental growth",
+      "grow",
+      "growth and change"
+     ]
+    }
+   ],
+   "explain": {
+    "en": "Team X replaced CIAM zoning and the tower in the park with the cluster, the pedestrian deck (street in the air), the mat-building and open-ended growth. Free University Berlin (1964–73) is the built example.",
+    "zh": "Team X 的四件替代品：cluster（簇群）、pedestrian deck（空中步行平台）、mat-building（织物式建筑）、growth（可生长）。建成例：柏林自由大学（1964–73）。"
+   },
+   "id": "list-06",
+   "cat": "list"
+  },
+  {
+   "type": "fill",
+   "title": "Who directed the Bauhaus, in order? (three names)",
+   "sub": "备用清单：包豪斯三位校长（按时间顺序）。",
+   "blanks": [
+    {
+     "label": "1",
+     "ph": "1919–28",
+     "ans": [
+      "walter gropius",
+      "gropius",
+      "walter adolf gropius"
+     ]
+    },
+    {
+     "label": "2",
+     "ph": "1928–30",
+     "ans": [
+      "hannes meyer",
+      "hannes",
+      "meyer"
+     ]
+    },
+    {
+     "label": "3",
+     "ph": "1930–33",
+     "ans": [
+      "mies van der rohe",
+      "mies",
+      "ludwig mies van der rohe"
+     ]
+    }
+   ],
+   "explain": {
+    "en": "Gropius 1919–28 → Hannes Meyer 1928–30 → Mies van der Rohe 1930–33. Hannes Meyer is the one most often forgotten; Mies closed the school in Berlin in 1933.",
+    "zh": "Gropius（1919–28）→ Hannes Meyer（1928–30）→ Mies van der Rohe（1930–33）；1933 年在柏林关闭。最易漏的是 Hannes Meyer。"
+   },
+   "id": "list-07",
+   "cat": "list"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO statements about the Barcelona Pavilion (1929) are correct?",
+   "sub": "双选：从 8 根柱 → 自由平面 → 独立墙片这条逻辑想。",
+   "opts": [
+    "It is organised around a central dome.",
+    "It stands on pilotis above a garden.",
+    "Eight cruciform steel columns carry the roof.",
+    "Its walls are load-bearing brick, so the plan is fixed.",
+    "Onyx, marble and glass walls act as independent planes beside two pools."
+   ],
+   "ans": [
+    2,
+    4
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Eight cruciform steel columns carry the roof; because the walls do not bear load, the onyx, marble and glass walls become independent planes beside two pools. There is no dome, and the pavilion does not stand on pilotis.",
+    "zh": "Barcelona Pavilion：<b>8 根十字形钢柱</b>承重，墙不承重，所以 onyx / marble / glass 墙成为<b>独立墙片</b>，配两片水面。没有穹顶，也没有 pilotis。"
+   },
+   "id": "two-01",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO belong to Le Corbusier's Five Points?",
+   "sub": "双选：五要点里挑两个。注意“转角窗”不是五要点之一。",
+   "opts": [
+    "The pitched roof",
+    "Roof garden",
+    "Pilotis",
+    "The corner window",
+    "The load-bearing façade"
+   ],
+   "ans": [
+    1,
+    2
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "The Five Points are pilotis, roof garden, free plan, ribbon window and free façade. The corner window is not one of them, and a load-bearing façade or a pitched roof is exactly what the system opposes.",
+    "zh": "五要点：<b>pilotis · roof garden · free plan · ribbon window · free façade</b>。承重外墙和坡屋顶恰好是它反对的。"
+   },
+   "id": "two-02",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO buildings are by Mies van der Rohe?",
+   "sub": "双选：Mies 的“少就是多”。",
+   "opts": [
+    "Baker House, MIT",
+    "Villa Mairea",
+    "Palazzo del Lavoro",
+    "Crown Hall, IIT",
+    "Farnsworth House"
+   ],
+   "ans": [
+    3,
+    4
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Farnsworth House and Crown Hall are both by Mies van der Rohe, as are the Barcelona Pavilion, Tugendhat, Seagram and the Neue Nationalgalerie. Baker House and Villa Mairea are by Aalto; the Palazzo del Lavoro is by Nervi.",
+    "zh": "Mies：Farnsworth（1946–51）、Crown Hall（1950–56）、Seagram（1958）、Barcelona（1929）、Tugendhat（1928–30）、Neue Nationalgalerie（1968）。Baker House / Villa Mairea 是 Aalto；Palazzo del Lavoro 是 Nervi。"
+   },
+   "id": "two-03",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO buildings are by Alvar Aalto?",
+   "sub": "双选：Aalto 的“有机”一条线。",
+   "opts": [
+    "Säynätsalo Town Hall",
+    "Haus am Horn",
+    "Palace of Soviets",
+    "Viipuri Municipal Library",
+    "Narkomfin Communal House"
+   ],
+   "ans": [
+    0,
+    3
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Viipuri Library and Säynätsalo Town Hall are by Aalto, like Paimio, Villa Mairea, Baker House and Muuratsalo. Narkomfin is Ginzburg's, the Palace of Soviets is Iofan's, and Haus am Horn is by Georg Muche.",
+    "zh": "Aalto：Viipuri（1927–35）、Paimio（1929–33）、Villa Mairea（1938–39）、Baker House（1946–49）、Säynätsalo（1948–52）、Muuratsalo（1952–53）。Narkomfin 是 Ginzburg；Palace of Soviets 是 Iofan；Haus am Horn 是 Georg Muche。"
+   },
+   "id": "two-04",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO statements about Pier Luigi Nervi are correct?",
+   "sub": "双选：Nervi 的关键词是 form-resistance（形态抗力）。",
+   "opts": [
+    "The Palazzetto dello Sport is roofed by prefabricated reinforced-concrete ribs and ferrocemento.",
+    "He worked mainly in brick and timber.",
+    "He designed the Cathedral of Brasília.",
+    "His Palazzo del Lavoro stands in Barcelona.",
+    "The hall of the Palazzo del Lavoro is carried by 16 mushroom-shaped concrete columns."
+   ],
+   "ans": [
+    0,
+    4
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Nervi roofed the Palazzetto dello Sport (1958–60) with prefabricated reinforced-concrete ribs and ferrocemento, and carried the Palazzo del Lavoro (1959–61) on 16 mushroom columns. He worked in reinforced concrete, mainly in Rome and Turin — not in Barcelona, and not on Brasília.",
+    "zh": "Nervi：Palazzetto dello Sport（罗马，1958–60）用预制钢筋混凝土肋 + ferrocemento；Palazzo del Lavoro（都灵，1959–61）16 根蘑菇柱撑起大厅。他主要用<b>钢筋混凝土</b>，不在 Barcelona，也没设计巴西利亚大教堂。"
+   },
+   "id": "two-05",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO are Soviet avant-garde projects?",
+   "sub": "双选：苏联先锋派 = 社会冷凝器一线。",
+   "opts": [
+    "Narkomfin Communal House",
+    "Rusakov Workers' Club",
+    "Plan Voisin",
+    "Casa del Fascio",
+    "Hufeisensiedlung Britz"
+   ],
+   "ans": [
+    0,
+    1
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Rusakov Workers' Club (Melnikov, 1927–28) and Narkomfin (Ginzburg & Milinis, 1928–30) are Soviet avant-garde works. Casa del Fascio is Italian, Plan Voisin is Le Corbusier's Paris proposal, Britz is German.",
+    "zh": "Rusakov（Melnikov, 1927–28）与 Narkomfin（Ginzburg & Milinis, 1928–30）是苏联先锋派 / social condenser 的代表。Casa del Fascio 是意大利 Terragni；Plan Voisin 是柯布的巴黎方案；Britz 是德国 Taut。"
+   },
+   "id": "two-06",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO works have “16” as a key count?",
+   "sub": "双选：把“16”和“8”分清。",
+   "opts": [
+    "Barcelona Pavilion (cruciform columns)",
+    "Cathedral of Brasília (concrete ribs)",
+    "Crown Hall (steel plate girders)",
+    "Palazzo del Lavoro (mushroom columns)",
+    "Farnsworth House (steel columns)"
+   ],
+   "ans": [
+    1,
+    3
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "16: the 16 mushroom columns of the Palazzo del Lavoro and the 16 ribs of the Cathedral of Brasília. 8: Barcelona (cruciform columns), Farnsworth (steel columns) and the Neue Nationalgalerie.",
+    "zh": "16：Palazzo del Lavoro（16 根蘑菇柱）、Cathedral of Brasília（16 根曲肋向心）。8：Barcelona（8 十字柱）、Farnsworth（8 钢柱）、Neue Nationalgalerie（8 柱）。"
+   },
+   "id": "two-07",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO statements about Chicago architecture are correct?",
+   "sub": "双选：题干问 Chicago，别把 Wright 的住宅和伦敦的水晶宫算进来。",
+   "opts": [
+    "Crystal Palace — prefabricated cast iron and glass.",
+    "Unity Temple — a poured-in-place concrete building with top lighting.",
+    "Robie House — a prairie house with low hipped roofs.",
+    "Carson, Pirie, Scott — tripartite composition, Chicago window and iron ornament.",
+    "Reliance Building — an early all-glass curtain-wall scheme."
+   ],
+   "ans": [
+    3,
+    4
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Reliance (Burnham & Root, 1890–94) pioneered the all-glass curtain-wall scheme; Carson, Pirie, Scott (Sullivan, 1899–1904) gave the tripartite composition, the Chicago window and iron ornament. Unity Temple and Robie House are Wright's; the Crystal Palace is in London.",
+    "zh": "Chicago School 两件：Reliance（Burnham & Root, 1890–94，全玻璃幕墙先声）、CPS（Sullivan, 1899–1904，三段式 + Chicago window + 铸铁花饰）。Unity Temple / Robie 是 Wright 的住宅线（虽也在芝加哥），Crystal Palace 在伦敦。"
+   },
+   "id": "two-08",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO are true of Alvar Aalto's organic architecture?",
+   "sub": "双选：Aalto 的“有机”到底是什么？",
+   "opts": [
+    "It grows like a biological cell from the Karelian farmhouse model.",
+    "It depends on symmetrical classical composition.",
+    "It copies natural forms literally.",
+    "It responds to site, climate, light and the human body.",
+    "It rejects timber and brick as old-fashioned."
+   ],
+   "ans": [
+    0,
+    3
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "For Aalto, organic architecture is not literalism: form and construction grow from site, climate, local materials and the body. His ideal is the Karelian farmhouse — a cell that grows — seen in Paimio, Viipuri, Villa Mairea, Baker House and Säynätsalo.",
+    "zh": "Aalto 的“有机”= 场地、气候、光、人体与材料，不是照抄自然形状；原型是“像细胞一样生长”的卡累利阿农舍。"
+   },
+   "id": "two-09",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO projects are described in the course as mat-buildings?",
+   "sub": "双选：mat = 织物式、低密、可生长。",
+   "opts": [
+    "Le Corbusier's Venice Hospital",
+    "Narkomfin Communal House (Ginzburg)",
+    "Seagram Building (Mies van der Rohe)",
+    "Free University Berlin (Candilis, Josic & Woods)",
+    "Crystal Palace (Paxton)"
+   ],
+   "ans": [
+    0,
+    3
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "The mat-building is a low, dense, open matrix of repeated cells, patios and pedestrian routes that can grow over time. Free University Berlin (1964–73) and Le Corbusier's Venice Hospital are the two examples given; Seagram is a tower, Narkomfin a linear slab, the Crystal Palace a single glass hall.",
+    "zh": "mat-building = 低而密、开放网格、可生长的“织物”；例子是柏林自由大学与柯布的威尼斯医院。Seagram 是塔楼，Narkomfin 是板楼，水晶宫是单一玻璃大厅。"
+   },
+   "id": "two-10",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO statements about architecture in Fascist Italy are correct?",
+   "sub": "双选：极权国家的建筑不是单一风格 —— heterogeneity。",
+   "opts": [
+    "It banned reinforced concrete as un-Italian.",
+    "It was directed by Le Corbusier from Paris.",
+    "It was completely homogeneous, with one official style.",
+    "Rationalists such as Terragni and Gardella built in steel, glass and concrete within the regime.",
+    "It produced an imperial classicism — Via dell'Impero, Littoria, EUR and the Palazzo della Civiltà Italiana."
+   ],
+   "ans": [
+    3,
+    4
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "The regime used both an imperial Roman classicism (Via dell'Impero, new towns, EUR, the square 'Colosseum') and a modern rationalism (Terragni's Casa del Fascio, Gardella's health buildings). The key word is heterogeneity: one politics, several languages.",
+    "zh": "法西斯意大利同时有“帝国古典”（Via dell'Impero、EUR、方形斗兽场）与“理性主义”（Terragni、Gardella）；关键词是 heterogeneity，不是单一风格。"
+   },
+   "id": "two-11",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO statements about Villa Savoye (1928–31) are correct?",
+   "sub": "双选：Savoye 是五要点的完整实现。",
+   "opts": [
+    "It has a central dome and load-bearing stone walls.",
+    "It stands in Germany.",
+    "It is lifted on pilotis and topped by a roof garden.",
+    "A load-bearing frame frees both the plan and the façade.",
+    "It is built of bricks and timber like Melnikov House."
+   ],
+   "ans": [
+    2,
+    3
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Villa Savoye (Poissy, France) is the complete demonstration of the Five Points: pilotis, roof garden, free plan, ribbon windows and free façade, with a ramp along the central axis. It has no dome and no brick; those belong to other buildings.",
+    "zh": "Villa Savoye（法国 Poissy）是五要点的完整示范：架空柱、屋顶花园、自由平面、横向长窗、自由立面加中轴坡道；无穹顶、非砖木、不在德国。"
+   },
+   "id": "two-12",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO projects were never built as designed?",
+   "sub": "双选：区分“方案 / 竞赛”与“建成”。",
+   "opts": [
+    "Säynätsalo Town Hall (Aalto, 1948–52)",
+    "Casa del Fascio (Terragni, 1932–36)",
+    "Farnsworth House (Mies, 1946–51)",
+    "Plan Voisin (Le Corbusier, 1925)",
+    "Palace of Soviets (Iofan, 1931 competition)"
+   ],
+   "ans": [
+    3,
+    4
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Plan Voisin (1925) was a proposal to rebuild central Paris and remained on paper; Iofan's 415 m Palace of Soviets won the 1931 competition but was never built. The other three were built.",
+    "zh": "Plan Voisin（1925，巴黎中心重建方案）与 Iofan 的苏维埃宫（1931 竞赛中标，415 m 塔）都未建成；其余三件均建成。"
+   },
+   "id": "two-13",
+   "cat": "two"
+  },
+  {
+   "type": "multi",
+   "title": "Which TWO statements about the Bauhaus Building in Dessau are correct?",
+   "sub": "双选：德绍校舍的“风车形 + 跨街桥 + 玻璃车间翼”。",
+   "opts": [
+    "It stands in Weimar.",
+    "Its workshop wing has a glass curtain wall and the name 'BAUHAUS' on the façade.",
+    "It was designed by Hannes Meyer.",
+    "It is built of load-bearing brick with no frame.",
+    "It is a pinwheel plan whose wings are joined by a bridge over a public road."
+   ],
+   "ans": [
+    1,
+    4
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Gropius's Dessau building (1925–26) is a pinwheel of wings joined by a bridge over a road, with a glazed curtain-wall workshop wing and the lettering 'BAUHAUS'. Hannes Meyer and Mies were later directors; Weimar was the first home (Haus am Horn).",
+    "zh": "Gropius 的德绍校舍（1925–26）：风车形四翼 + 跨街桥 + 玻璃幕墙车间翼 + 立面 BAUHAUS 字样；Hannes Meyer / Mies 是后来的校长，魏玛是第一阶段。"
+   },
+   "id": "two-14",
+   "cat": "two"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each building with its architect (1850–1904).",
+   "sub": "第一组：铁与玻璃、商业建筑、芝加哥。",
+   "pairs": [
+    {
+     "l": "Crystal Palace",
+     "r": "Joseph Paxton"
+    },
+    {
+     "l": "Bibliothèque Sainte-Geneviève",
+     "r": "Henri Labrouste"
+    },
+    {
+     "l": "Galerie des Machines",
+     "r": "Ferdinand Dutert & Victor Contamin"
+    },
+    {
+     "l": "Carson, Pirie, Scott Building",
+     "r": "Louis Sullivan"
+    },
+    {
+     "l": "Reliance Building",
+     "r": "Daniel Burnham & John Root"
+    }
+   ],
+   "lh": "建筑 Building",
+   "rh": "建筑师 Architect",
+   "explain": {
+    "en": "Crystal Palace — Paxton (prefabricated iron and glass); Sainte-Geneviève — Labrouste (iron arches inside stone); Galerie des Machines — Dutert & Contamin (115 m three-hinged arch); Carson, Pirie, Scott — Sullivan; Reliance — Burnham & Root.",
+    "zh": "水晶宫（1851，Paxton）→ 预制的铸铁与玻璃；圣热讷维耶芙（1843–50，Labrouste）→ 铁拱 + 石砌；机器馆（1889，Dutert & Contamin）→ 115 m 三铰拱；CPS（Sullivan）→ 商业语言；Reliance（Burnham & Root）→ 全玻璃幕墙先声。"
+   },
+   "id": "who-01",
+   "cat": "who"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each building with its architect (1903–1926).",
+   "sub": "第二组：Perret 的混凝土、Wright 的草原住宅、包豪斯样板房、柯布的巴黎方案、Taut 的马蹄。",
+   "pairs": [
+    {
+     "l": "Immeuble, rue Franklin",
+     "r": "Auguste Perret"
+    },
+    {
+     "l": "Robie House",
+     "r": "Frank Lloyd Wright"
+    },
+    {
+     "l": "Haus am Horn",
+     "r": "Georg Muche"
+    },
+    {
+     "l": "Plan Voisin",
+     "r": "Le Corbusier"
+    },
+    {
+     "l": "Hufeisensiedlung Britz",
+     "r": "Bruno Taut"
+    }
+   ],
+   "lh": "建筑 Building",
+   "rh": "建筑师 Architect",
+   "explain": {
+    "en": "rue Franklin — Perret (exposed concrete frame); Robie House — Wright (prairie house); Haus am Horn — Georg Muche (not Gropius); Plan Voisin — Le Corbusier; Britz — Bruno Taut.",
+    "zh": "rue Franklin（1903–04，Perret）→ 暴露的钢筋混凝土框架；Robie（1908–10，Wright）→ 草原住宅；Haus am Horn（1923，<b>Georg Muche</b>，不是 Gropius）；Plan Voisin（1925，LC）；Britz（1925–30，Taut）。"
+   },
+   "id": "who-02",
+   "cat": "who"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each building with its architect (1927–1930).",
+   "sub": "第三组：苏联先锋派、芬兰、密斯、意大利理性主义。",
+   "pairs": [
+    {
+     "l": "Rusakov Workers' Club",
+     "r": "Konstantin Melnikov"
+    },
+    {
+     "l": "Viipuri Municipal Library",
+     "r": "Alvar Aalto"
+    },
+    {
+     "l": "Barcelona Pavilion",
+     "r": "Mies van der Rohe"
+    },
+    {
+     "l": "Narkomfin Communal House",
+     "r": "Moisei Ginzburg"
+    },
+    {
+     "l": "Casa del Fascio",
+     "r": "Giuseppe Terragni"
+    }
+   ],
+   "lh": "建筑 Building",
+   "rh": "建筑师 Architect",
+   "explain": {
+    "en": "Rusakov — Melnikov (three fan auditoria); Viipuri Library — Aalto; Barcelona Pavilion — Mies van der Rohe (with Lilly Reich); Narkomfin — Ginzburg & Milinis; Casa del Fascio — Terragni.",
+    "zh": "Rusakov（1927–28，Melnikov）→ 三个扇形观众厅；Viipuri（1927–35，Aalto）→ 扇形礼堂 + 光；Barcelona（1929，Mies + Lilly Reich）→ 8 十字柱；Narkomfin（1928–30，Ginzburg & Milinis）→ 长板楼 + 公共块；Casa del Fascio（1932–36，Terragni）→ 33 m 立方体。"
+   },
+   "id": "who-03",
+   "cat": "who"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each building with its architect (1929–1942).",
+   "sub": "第四组：从美国草原到苏联宫殿，从芬兰疗养院到巴西小教堂。",
+   "pairs": [
+    {
+     "l": "Fallingwater (Kaufmann House)",
+     "r": "Frank Lloyd Wright"
+    },
+    {
+     "l": "Palace of Soviets (competition)",
+     "r": "Boris Iofan"
+    },
+    {
+     "l": "Paimio Sanatorium",
+     "r": "Alvar Aalto"
+    },
+    {
+     "l": "Pampulha Church",
+     "r": "Oscar Niemeyer"
+    },
+    {
+     "l": "The Frankfurt Kitchen",
+     "r": "Margarete Schütte-Lihotzky"
+    }
+   ],
+   "lh": "建筑 Building",
+   "rh": "建筑师 Architect",
+   "explain": {
+    "en": "Fallingwater — Wright; Palace of Soviets competition — Iofan (unbuilt); Paimio — Aalto; Pampulha — Niemeyer; Frankfurt Kitchen — Margarete Schütte-Lihotzky.",
+    "zh": "Fallingwater（1934–37，Wright）；Palace of Soviets（1931 竞赛，Iofan，未建）；Paimio（1929–33，Aalto）；Pampulha（1940–42，Niemeyer）；Frankfurt Kitchen（1926，<b>Schütte-Lihotzky</b>）→ 6.5 ㎡ 嵌入式厨房。"
+   },
+   "id": "who-04",
+   "cat": "who"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each building with its architect (postwar).",
+   "sub": "第五组：战后十年 —— 玻璃盒、蛇形砖楼、béton brut、肋壳穹顶、向心曲肋。",
+   "pairs": [
+    {
+     "l": "Farnsworth House",
+     "r": "Mies van der Rohe"
+    },
+    {
+     "l": "Baker House, MIT",
+     "r": "Alvar Aalto"
+    },
+    {
+     "l": "Maisons Jaoul",
+     "r": "Le Corbusier"
+    },
+    {
+     "l": "Palazzetto dello Sport",
+     "r": "Pier Luigi Nervi"
+    },
+    {
+     "l": "Cathedral of Brasília",
+     "r": "Oscar Niemeyer"
+    }
+   ],
+   "lh": "建筑 Building",
+   "rh": "建筑师 Architect",
+   "explain": {
+    "en": "Farnsworth — Mies; Baker House — Aalto; Maisons Jaoul — Le Corbusier; Palazzetto dello Sport — Nervi; Cathedral of Brasília — Niemeyer.",
+    "zh": "Farnsworth（1946–51，Mies）；Baker House（1946–49，Aalto）；Maisons Jaoul（1954–56，LC）；Palazzetto dello Sport（1958–60，Nervi）；Cathedral of Brasília（1958–70，Niemeyer）。"
+   },
+   "id": "who-05",
+   "cat": "who"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each building with its architect (late works).",
+   "sub": "第六组：1950s–60s —— 注意 Plano Piloto 是 Costa，建筑单体才是 Niemeyer。",
+   "pairs": [
+    {
+     "l": "Seagram Building",
+     "r": "Mies van der Rohe"
+    },
+    {
+     "l": "Palazzo del Lavoro",
+     "r": "Pier Luigi Nervi"
+    },
+    {
+     "l": "Plano Piloto, Brasília",
+     "r": "Lúcio Costa"
+    },
+    {
+     "l": "National Congress",
+     "r": "Oscar Niemeyer"
+    },
+    {
+     "l": "Free University Berlin",
+     "r": "Candilis, Josic & Woods"
+    }
+   ],
+   "lh": "建筑 Building",
+   "rh": "建筑师 Architect",
+   "explain": {
+    "en": "Seagram — Mies (with Philip Johnson); Palazzo del Lavoro — Nervi; Plano Piloto — Lúcio Costa (the master plan); National Congress — Niemeyer; Free University Berlin — Candilis, Josic & Woods.",
+    "zh": "Seagram（1958，Mies + Philip Johnson）；Palazzo del Lavoro（1959–61，Nervi）；Plano Piloto（1957，<b>Lúcio Costa</b> 总图）；National Congress（1958，Niemeyer）；Free University Berlin（1964–73，Candilis-Josic-Woods，mat-building）。"
+   },
+   "id": "who-06",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the Palazzetto dello Sport in Rome?",
+   "sub": "易混：意大利 1950s–60s 的“结构即形式”。",
+   "opts": [
+    "Oscar Niemeyer",
+    "Alvar Aalto",
+    "Pier Luigi Nervi",
+    "Giuseppe Terragni"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "The Palazzetto dello Sport (1958–60) is Nervi's ribbed dome in prefabricated reinforced concrete and ferrocemento. Terragni is the 1930s rationalist of the Casa del Fascio.",
+    "zh": "Palazzetto dello Sport（1958–60）是 <b>Nervi</b> 的预制肋壳穹顶。Terragni 是 1930s 的 Casa del Fascio（理性主义）。"
+   },
+   "img": null,
+   "id": "who-07",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the Cathedral of Brasília?",
+   "sub": "易混：总图是 Costa，建筑是 Niemeyer。",
+   "opts": [
+    "Oscar Niemeyer",
+    "Lúcio Costa",
+    "Pier Luigi Nervi",
+    "Alvar Aalto"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "The Cathedral of Brasília (1958–70) is by Oscar Niemeyer; Lúcio Costa designed the Plano Piloto master plan. They collaborated, but single buildings are credited to Niemeyer.",
+    "zh": "Cathedral of Brasília（1958–70）是 <b>Niemeyer</b>；Plano Piloto（1957）总图是 Lúcio Costa。两人合作，但“建筑单体”归 Niemeyer。"
+   },
+   "img": null,
+   "id": "who-08",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the Hufeisensiedlung Britz (1925–30)?",
+   "sub": "柏林-新克尔恩的马蹄形住区。",
+   "opts": [
+    "Hannes Meyer",
+    "Bruno Taut",
+    "Margarete Schütte-Lihotzky",
+    "Walter Gropius"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Britz (1925–30) is by Bruno Taut with Martin Wagner: a horseshoe around a central green, coloured façades, thresholds and layered public/semi-private/private green.",
+    "zh": "Britz 由 <b>Bruno Taut</b>（与 Martin Wagner）设计：马蹄形围合中央绿地、立面色彩、门槛与公共/半私密/私有绿地的层次。"
+   },
+   "img": null,
+   "id": "who-09",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the winning Palace of Soviets competition entry (1931)?",
+   "sub": "415 m 塔 + 列宁像，最终未建。",
+   "opts": [
+    "Boris Iofan",
+    "Vladimir Tatlin",
+    "Konstantin Melnikov",
+    "Moisei Ginzburg"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Boris Iofan won the 1931 Palace of Soviets competition with a 415 m tower topped by a Lenin statue; it was never built. Melnikov and Ginzburg were the avant-garde; Tatlin's tower is earlier.",
+    "zh": "1931 年竞赛：<b>Boris Iofan</b> 的 415 m 塔楼顶上立列宁像（未建）。Melnikov / Ginzburg 属先锋派；Tatlin 是更早的第三国际纪念塔。"
+   },
+   "img": null,
+   "id": "who-10",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed Haus am Horn (1923)?",
+   "sub": "1923 年包豪斯展的样板房 —— 极易误记成 Gropius。",
+   "opts": [
+    "Hannes Meyer",
+    "Georg Muche",
+    "Walter Gropius",
+    "Mies van der Rohe"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Haus am Horn (Weimar, 1923) was designed by Georg Muche, with the kitchen by Benita Koch-Otte. Gropius was the Bauhaus director, but not the designer of the sample house.",
+    "zh": "Haus am Horn（魏玛，1923）由 <b>Georg Muche</b> 设计（厨房由 Benita Koch-Otte 设计）。Gropius 是包豪斯校长，但样板房不是他。"
+   },
+   "img": null,
+   "id": "who-11",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the Frankfurt Kitchen (1926)?",
+   "sub": "6.5 ㎡ 的“嵌入式厨房”，新客观主义的代表。",
+   "opts": [
+    "Hannes Meyer",
+    "Bruno Taut",
+    "Marcel Breuer",
+    "Margarete Schütte-Lihotzky"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "The Frankfurt Kitchen (1926) was designed by Margarete Schütte-Lihotzky: 6.5 m², standardised and organised around a work sequence — the emblem of 'objectivity' and the rationalised home.",
+    "zh": "Frankfurt Kitchen（1926）是奥地利建筑师 <b>Margarete Schütte-Lihotzky</b> 在法兰克福设计，6.5 ㎡、标准化流程 —— “objectivity / rationalised home” 的象征。"
+   },
+   "img": null,
+   "id": "who-12",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed Villa Mairea (1938–39)?",
+   "sub": "森林 + 木 / 钢 + 草顶的芬兰住宅。",
+   "opts": [
+    "Alvar Aalto",
+    "Le Corbusier",
+    "Mies van der Rohe",
+    "Oscar Niemeyer"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Villa Mairea (Noormarkku, Finland, 1938–39) is Alvar Aalto's country house for the Gullichsen family: a forest setting, timber and steel, a grass roof, courtyard and pool. Le Corbusier's houses of the period are very different in material logic.",
+    "zh": "Villa Mairea（1938–39，芬兰 Noormarkku）是 Aalto 的住宅：森林场地、木与钢、草顶、内院与水池——材料逻辑与柯布同时期住宅完全不同。"
+   },
+   "img": null,
+   "id": "who-13",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the National Congress in Brasília (1958)?",
+   "sub": "总图是 Costa，国会大厦是 Niemeyer —— 别混。",
+   "opts": [
+    "Oscar Niemeyer",
+    "Pier Luigi Nervi",
+    "Le Corbusier",
+    "Lúcio Costa"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "The National Congress (1958) — twin towers, bowl and dome — is by Oscar Niemeyer. Lúcio Costa designed the Plano Piloto master plan that placed it; Le Corbusier and Nervi were not involved.",
+    "zh": "巴西利亚国会大厦（1958，双子塔 + 碗 + 穹顶）是 Niemeyer；Lúcio Costa 负责 Plano Piloto 总图；与柯布、Nervi 无关。"
+   },
+   "img": null,
+   "id": "who-14",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the Free University Berlin (1964–73)?",
+   "sub": "mat-building 的代表作。",
+   "opts": [
+    "Le Corbusier",
+    "Alvar Aalto",
+    "Mies van der Rohe",
+    "Candilis, Josic & Woods"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Free University Berlin is by Candilis, Josic & Woods (Team X): a mat-building of repeated cells, courtyards and pedestrian routes that extends across the site. It is the built example of the critique of CIAM from inside modernism.",
+    "zh": "柏林自由大学是 Candilis, Josic & Woods（Team X）的 mat-building：重复单元 + 院落 + 步行路径的“织物”。"
+   },
+   "img": null,
+   "id": "who-15",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the Palácio da Alvorada (1957)?",
+   "sub": "巴西利亚的总统府：玻璃盒 + 白色细柱。",
+   "opts": [
+    "Oscar Niemeyer",
+    "Le Corbusier",
+    "Mies van der Rohe",
+    "Lúcio Costa"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "The Palácio da Alvorada (Brasília, 1957) is Oscar Niemeyer's presidential residence: a glass box behind thin white columns. Lúcio Costa's role in Brasília was the master plan, not the individual buildings.",
+    "zh": "Palácio da Alvorada（巴西利亚总统府，1957）是 Niemeyer：玻璃盒 + 白色细柱；Costa 的角色是总图。"
+   },
+   "img": null,
+   "id": "who-16",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed Unity Temple (1905–08)?",
+   "sub": "整体浇筑混凝土 + 顶光的教堂。",
+   "opts": [
+    "Frank Lloyd Wright",
+    "Mies van der Rohe",
+    "Louis Sullivan",
+    "Walter Gropius"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Unity Temple (Oak Park, 1905–08) is Frank Lloyd Wright's Unitarian church: poured-in-place concrete, top-lit interior and a cube form. Sullivan was Wright's teacher, but the building is Wright's.",
+    "zh": "Unity Temple（Oak Park, 1905–08）是 Wright 的唯一神教堂：整体浇筑混凝土、顶光、立方体量；Sullivan 是他的老师，但建筑是 Wright 的。"
+   },
+   "img": null,
+   "id": "who-17",
+   "cat": "who"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the Neue Nationalgalerie (1968)?",
+   "sub": "8 根十字柱托起方形大屋顶。",
+   "opts": [
+    "Le Corbusier",
+    "Alvar Aalto",
+    "Pier Luigi Nervi",
+    "Mies van der Rohe"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "The Neue Nationalgalerie (Berlin, 1968) is Mies van der Rohe's late work: eight cruciform columns carry a large square steel roof over a free glazed hall — the 'universal space' reduced to one room.",
+    "zh": "Neue Nationalgalerie（柏林，1968）是 Mies 晚期作品：8 根十字柱托起大方形钢屋顶，下面是通体玻璃大厅——把“通用空间”还原成一个房间。"
+   },
+   "img": null,
+   "id": "who-18",
+   "cat": "who"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each building with its architect (mixed review).",
+   "sub": "第七组：把最容易混的五位再对一遍。",
+   "pairs": [
+    {
+     "l": "National Congress, Brasília",
+     "r": "Oscar Niemeyer"
+    },
+    {
+     "l": "Neue Nationalgalerie",
+     "r": "Mies van der Rohe"
+    },
+    {
+     "l": "Palazzo del Lavoro",
+     "r": "Pier Luigi Nervi"
+    },
+    {
+     "l": "Villa Mairea",
+     "r": "Alvar Aalto"
+    },
+    {
+     "l": "Plan Voisin",
+     "r": "Le Corbusier"
+    }
+   ],
+   "lh": "建筑 Building",
+   "rh": "建筑师 Architect",
+   "explain": {
+    "en": "National Congress — Niemeyer; Neue Nationalgalerie — Mies; Palazzo del Lavoro — Nervi; Villa Mairea — Aalto; Plan Voisin — Le Corbusier. Note that Plano Piloto (master plan) is Lúcio Costa's, not Niemeyer's.",
+    "zh": "National Congress — Niemeyer；Neue Nationalgalerie — Mies；Palazzo del Lavoro — Nervi；Villa Mairea — Aalto；Plan Voisin — Le Corbusier。注意 Plano Piloto 总图是 Lúcio Costa。"
+   },
+   "id": "who-19",
+   "cat": "who"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each building with its country.",
+   "sub": "第八组：Q8 / Q9 的“国家”字段专练 —— 写不出城市时，至少要写对国名。",
+   "pairs": [
+    {
+     "l": "Haus am Horn",
+     "r": "Germany"
+    },
+    {
+     "l": "Rusakov Workers' Club",
+     "r": "USSR"
+    },
+    {
+     "l": "Pampulha Church",
+     "r": "Brazil"
+    },
+    {
+     "l": "Ronchamp",
+     "r": "France"
+    },
+    {
+     "l": "Seagram Building",
+     "r": "USA"
+    }
+   ],
+   "lh": "建筑 Building",
+   "rh": "国家 Country",
+   "explain": {
+    "en": "Haus am Horn — Weimar, Germany; Rusakov — Moscow, USSR; Pampulha — Belo Horizonte, Brazil; Ronchamp — France; Seagram — New York, USA.",
+    "zh": "Haus am Horn — 德国魏玛；Rusakov — 苏联莫斯科；Pampulha — 巴西贝洛奥里藏特；Ronchamp — 法国；Seagram — 美国纽约。"
+   },
+   "id": "who-20",
+   "cat": "who"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each theme to the work it describes (1).",
+   "sub": "看到 movement / end of classicism / skeleton / space，就直接连。",
+   "pairs": [
+    {
+     "l": "Architecture of movement and sensory experience",
+     "r": "Le Carceri d'invenzione — Piranesi"
+    },
+    {
+     "l": "The end of classicism",
+     "r": "Royal Saltworks — Ledoux"
+    },
+    {
+     "l": "Iron and glass as a new prefabricated system",
+     "r": "Crystal Palace — Paxton"
+    },
+    {
+     "l": "The language of commercial architecture",
+     "r": "Carson, Pirie, Scott — Sullivan"
+    },
+    {
+     "l": "Giving a language to the skeleton structure",
+     "r": "Casa del Fascio — Terragni"
+    },
+    {
+     "l": "A new concept of architectural space",
+     "r": "Villa La Roche — Le Corbusier"
+    }
+   ],
+   "lh": "Theme（卷面英文）",
+   "rh": "作品 — 建筑师",
+   "explain": {
+    "en": "movement/sensory → Piranesi's Carceri; end of classicism → Ledoux's Saltworks; prefabricated iron and glass → Paxton's Crystal Palace; commercial language → Sullivan's Carson, Pirie, Scott; language for the skeleton → Terragni's Casa del Fascio; new concept of space → Le Corbusier's Villa La Roche.",
+    "zh": "movement & sensory → Piranesi 的 Carceri；end of classicism → Ledoux 盐场；prefabricated iron & glass → Paxton 水晶宫；commercial → Sullivan 的 CPS；language to the skeleton → Terragni 的 Casa del Fascio；new space → LC 的 La Roche。"
+   },
+   "id": "theme-01",
+   "cat": "theme"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each theme to the work it describes (2).",
+   "sub": "第二组：社会冷凝器、形态抗力、通用空间、色彩与门槛、客体性、田园城市。",
+   "pairs": [
+    {
+     "l": "The “social condenser”",
+     "r": "Rusakov Club — Melnikov"
+    },
+    {
+     "l": "Form-resistance (structure becomes form)",
+     "r": "Palazzo del Lavoro — Nervi"
+    },
+    {
+     "l": "Universal space",
+     "r": "Crown Hall — Mies van der Rohe"
+    },
+    {
+     "l": "Colour and threshold in the Weimar housing estate",
+     "r": "Hufeisensiedlung Britz — Taut"
+    },
+    {
+     "l": "“Objectivity”: the fitted kitchen, rationalised home",
+     "r": "Frankfurt Kitchen — Schütte-Lihotzky"
+    },
+    {
+     "l": "The garden city as a social and economic diagram",
+     "r": "Garden Cities of To-morrow — Howard"
+    }
+   ],
+   "lh": "Theme（卷面英文）",
+   "rh": "作品 — 建筑师",
+   "explain": {
+    "en": "social condenser → Rusakov (Melnikov); form-resistance → Palazzo del Lavoro (Nervi); universal space → Crown Hall (Mies); colour and threshold → Britz (Taut); objectivity / fitted kitchen → Frankfurt Kitchen (Schütte-Lihotzky); garden city → Howard's Garden Cities of To-morrow.",
+    "zh": "social condenser → Rusakov（Melnikov）；form-resistance → Palazzo del Lavoro（Nervi）；universal space → Crown Hall（Mies）；colour & threshold → Britz（Taut）；objectivity → Frankfurt Kitchen（Schütte-Lihotzky）；garden city → Howard《Garden Cities of To-morrow》。"
+   },
+   "id": "theme-02",
+   "cat": "theme"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each theme to the work it describes (3).",
+   "sub": "第三组：Team X、战后柯布、Aalto、巴西利亚、béton brut。",
+   "pairs": [
+    {
+     "l": "The mat-building: critique of CIAM from inside modernism",
+     "r": "Free University Berlin — Candilis, Josic & Woods"
+    },
+    {
+     "l": "Sculptural light (postwar)",
+     "r": "Ronchamp — Le Corbusier"
+    },
+    {
+     "l": "The organic answer to the machine",
+     "r": "Säynätsalo Town Hall — Aalto"
+    },
+    {
+     "l": "Modernity becomes a global phenomenon",
+     "r": "Plano Piloto, Brasília — Costa & Niemeyer"
+    },
+    {
+     "l": "Béton brut and the return of material",
+     "r": "Maisons Jaoul — Le Corbusier"
+    }
+   ],
+   "lh": "Theme（卷面英文）",
+   "rh": "作品 — 建筑师",
+   "explain": {
+    "en": "mat-building → Free University Berlin (Candilis, Josic & Woods); sculptural light → Ronchamp (Le Corbusier); organic answer → Säynätsalo (Aalto); global phenomenon → Plano Piloto (Costa & Niemeyer); béton brut → Maisons Jaoul (Le Corbusier).",
+    "zh": "mat-building → Free University Berlin（Candilis-Josic-Woods）；sculptural light → Ronchamp（LC）；organic → Säynätsalo（Aalto）；global phenomenon → Plano Piloto（Costa & Niemeyer）；béton brut → Maisons Jaoul（LC）。"
+   },
+   "id": "theme-03",
+   "cat": "theme"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each theme to the work it describes (4).",
+   "sub": "第四组：把“主题词”直接连到最经典的作品。",
+   "pairs": [
+    {
+     "l": "The Bauhaus as a school of craft and industry",
+     "r": "Bauhaus Building, Dessau — Gropius"
+    },
+    {
+     "l": "The prairie house: low roof, hearth, open plan",
+     "r": "Robie House — Wright"
+    },
+    {
+     "l": "The machine aesthetic: the house as a machine for living",
+     "r": "Villa Savoye — Le Corbusier"
+    },
+    {
+     "l": "Modernism as a national image in the tropics",
+     "r": "Pampulha Church — Niemeyer"
+    },
+    {
+     "l": "Housing as public policy",
+     "r": "Hufeisensiedlung Britz — Taut"
+    },
+    {
+     "l": "Less is more: skin, proportion and the plaza",
+     "r": "Seagram Building — Mies van der Rohe"
+    }
+   ],
+   "lh": "Theme（卷面英文）",
+   "rh": "作品 — 建筑师",
+   "explain": {
+    "en": "Bauhaus school → Dessau building (Gropius); prairie house → Robie House (Wright); machine for living → Villa Savoye (Le Corbusier); national image → Pampulha (Niemeyer); housing policy → Britz (Taut); less is more → Seagram (Mies).",
+    "zh": "包豪斯学校 → 德绍校舍（Gropius）；草原住宅 → Robie House（Wright）；居住机器 → Villa Savoye（柯布）；国家形象 → Pampulha（Niemeyer）；住宅政策 → Britz（Taut）；少就是多 → Seagram（Mies）。"
+   },
+   "id": "theme-04",
+   "cat": "theme"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each theme to the work it describes (5).",
+   "sub": "第五组：国家 / 政治线 + 铁拱前史。",
+   "pairs": [
+    {
+     "l": "Imperial classicism and the theatre of the state",
+     "r": "Palazzo della Civiltà Italiana — EUR"
+    },
+    {
+     "l": "Socialist Realism: the state in stone",
+     "r": "Lomonosov University — Moscow"
+    },
+    {
+     "l": "Housing as social condenser",
+     "r": "Narkomfin — Ginzburg"
+    },
+    {
+     "l": "A new capital for a new nation",
+     "r": "National Congress — Niemeyer"
+    },
+    {
+     "l": "Iron inside stone: the first skeleton language",
+     "r": "Bibliothèque Sainte-Geneviève — Labrouste"
+    }
+   ],
+   "lh": "Theme（卷面英文）",
+   "rh": "作品 — 建筑师",
+   "explain": {
+    "en": "Imperial classicism → Palazzo della Civiltà Italiana (EUR, Rome); Socialist Realism → Lomonosov University (Moscow, 1949–53); social condenser housing → Narkomfin (Ginzburg); new capital → National Congress (Niemeyer); iron inside stone → Sainte-Geneviève (Labrouste).",
+    "zh": "帝国古典 → 方形斗兽场（EUR）；社会主义现实主义 → 莫斯科大学（1949–53）；社会冷凝器住宅 → Narkomfin（Ginzburg）；新首都 → 国会大厦（Niemeyer）；石中的铁 → 圣热讷维耶芙（Labrouste）。"
+   },
+   "id": "theme-05",
+   "cat": "theme"
+  },
+  {
+   "type": "single",
+   "title": "What materials did Konstantin Melnikov use for his own house (1927–29)?",
+   "sub": "“混凝土时代反其道”：双圆柱 + 六边形蜂窝窗。",
+   "opts": [
+    "Reinforced concrete and glass",
+    "Bricks and timber",
+    "Steel frame and travertine",
+    "Cast iron and prefabricated glass"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Melnikov House is bricks and timber with hexagonal honeycomb windows — a deliberate return to brick and wood in the age of reinforced concrete.",
+    "zh": "Melnikov House：<b>bricks and timber</b>（砖墙 + 木楼板）+ hexagonal (honeycomb) windows。在钢筋混凝土时代刻意回到砖与木。"
+   },
+   "img": null,
+   "id": "material-01",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "The Farnsworth House (1946–51) is built of:",
+   "sub": "8 根白色钢柱，立在室内、与玻璃脱开。",
+   "opts": [
+    "Steel frame, glass and a travertine terrace",
+    "Reinforced concrete on pilotis",
+    "Prefabricated cast iron and glass",
+    "Bricks and timber with honeycomb windows"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Farnsworth is a steel frame with glass and a travertine terrace: eight white steel columns stand inside, clear of the glazing, lifting the box above the flood line.",
+    "zh": "Farnsworth：<b>steel frame, glass, travertine terrace</b>；8 根白色钢柱，玻璃围合，地面抬高于洪水线。"
+   },
+   "img": null,
+   "id": "material-02",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Which structural system carries the roof of the Barcelona Pavilion?",
+   "sub": "柱承重 → 墙自由。",
+   "opts": [
+    "Sixteen mushroom-shaped concrete columns",
+    "Load-bearing onyx and marble walls",
+    "Pilotis and a concrete frame",
+    "Eight cruciform steel columns"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Eight cruciform steel columns carry the roof; the onyx, marble and glass walls are independent planes, accompanied by two pools.",
+    "zh": "<b>8 根十字形钢柱</b>（cruciform）承重，所以 onyx / marble / glass 墙只是独立墙片；配两片水池。"
+   },
+   "img": null,
+   "id": "material-03",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "The Crystal Palace (1850–51) was constructed from:",
+   "sub": "“预制 + 模数 + 铸铁 + 玻璃”四件套。",
+   "opts": [
+    "Wrought-iron three-hinged arches",
+    "Prefabricated cast iron and glass, on a modular grid",
+    "Brick piers and timber roof",
+    "Reinforced concrete ribs"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Paxton's Crystal Palace is prefabricated cast iron and glass on a modular grid — components could be assembled quickly and taken down again.",
+    "zh": "Paxton 的水晶宫：<b>prefabricated cast iron + glass</b>，标准构件、模数网格，可快速搭建与拆除，展示工业而非古典母题能产生新建筑。"
+   },
+   "img": null,
+   "id": "material-04",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "The Galerie des Machines (1889) is best known for:",
+   "sub": "1889 巴黎世博会 —— 与埃菲尔铁塔同年。",
+   "opts": [
+    "A ribbed reinforced-concrete dome",
+    "A 115 m span of iron / steel three-hinged arches",
+    "A steel skeleton frame with a glass curtain wall",
+    "Load-bearing brick walls with stone dressings"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "The Galerie des Machines (Dutert & Contamin, 1889) is a 115 m three-hinged arch in iron/steel — the path of forces made visible.",
+    "zh": "Galerie des Machines（Dutert & Contamin, 1889）：<b>115 m 三铰拱</b>，受力直接呈现。"
+   },
+   "img": null,
+   "id": "material-05",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Which of the following describes the Casa del Fascio (1932–36)?",
+   "sub": "Terragni 的“玻璃宅”。",
+   "opts": [
+    "A 415 m tower topped by a statue",
+    "A prefabricated iron and glass hall",
+    "A brick and timber house with hexagonal windows",
+    "A 33 × 33 m concrete-frame cube with a strict grid façade"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Casa del Fascio (Terragni, Como) is a concrete-frame cube of 33 × 33 m with a strict grid façade — a modern language given to the skeleton.",
+    "zh": "Casa del Fascio（Como, Terragni）：<b>concrete frame；33 × 33 m cube；strict grid façade</b> —— 给骨架一套语言。"
+   },
+   "img": null,
+   "id": "material-06",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "What is structurally distinctive about Crown Hall (1950–56)?",
+   "sub": "“universal space” —— 无柱大厅。",
+   "opts": [
+    "Sixteen mushroom columns",
+    "Column-free 36.6 × 67 m hall hung from steel plate girders",
+    "A 115 m three-hinged arch",
+    "Load-bearing brick with Catalan vaults"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Crown Hall's roof hangs from steel plate girders, leaving a column-free hall of 36.6 × 67 m — Mies's 'universal space'; services sit below.",
+    "zh": "Crown Hall：<b>steel plate girders</b> 悬挂屋顶，形成无柱的 <b>36.6 × 67 m</b> 通用空间（universal space）；服务核心在地下。"
+   },
+   "img": null,
+   "id": "material-07",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "The hall of the Palazzo del Lavoro (1959–61) is carried by:",
+   "sub": "16 根蘑菇柱 —— 别和 16 根曲肋混。",
+   "opts": [
+    "Sixteen prefabricated concrete mushroom columns",
+    "Brick piers and timber trusses",
+    "Eight cruciform steel columns",
+    "Sixteen hyperboloid concrete ribs"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "The Palazzo del Lavoro (Turin, Nervi) is carried by 16 prefabricated concrete mushroom columns. The 16 curved ribs belong to the Cathedral of Brasília, not here.",
+    "zh": "Palazzo del Lavoro（Turin, Nervi）：<b>16 根预制混凝土蘑菇柱</b>。注意：16 根 hyperboloid ribs 是 Brasília 大教堂。"
+   },
+   "img": null,
+   "id": "material-08",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "The roof of the Palazzetto dello Sport (1958–60) uses:",
+   "sub": "Nervi 的“肋壳 + 钢丝网水泥”。",
+   "opts": [
+    "Timber and brick vaults",
+    "Cast-iron three-hinged arches",
+    "Prefabricated reinforced-concrete ribs and ferrocemento",
+    "Steel plate girders and glass"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "The Palazzetto dello Sport uses prefabricated reinforced-concrete ribs with ferrocemento for a thin ribbed dome — form-resistance in built form.",
+    "zh": "Palazzetto dello Sport：<b>prefabricated reinforced-concrete ribs + ferrocemento</b>，薄壳穹顶，form-resistance。"
+   },
+   "img": null,
+   "id": "material-09",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "The Seagram Building (1958) is characterised by:",
+   "sub": "Mies 在纽约：后退形成广场，立面做“皮”。",
+   "opts": [
+    "Sixteen mushroom columns under a square roof",
+    "38 storeys, a bronze-toned steel and amber glass curtain wall, and a plaza",
+    "A 33 m concrete cube with a grid façade",
+    "A 115 m glass hall with three-hinged arches"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Seagram is 38 storeys with a bronze-toned steel and amber glass curtain wall, set back from the street to form a plaza; the structure is expressed in the rhythm of the façade.",
+    "zh": "Seagram：<b>38 层</b>，<b>bronze-toned steel + amber glass curtain wall</b>，底部后退形成 plaza，比例收分。"
+   },
+   "img": null,
+   "id": "material-10",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "The Cathedral of Brasília (1958–70) is built of:",
+   "sub": "向心收拢的曲肋。",
+   "opts": [
+    "Sixteen concrete ribs (hyperboloid) and glass",
+    "Load-bearing stone walls and a timber roof",
+    "Bricks and timber",
+    "Prefabricated cast iron and glass"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "The Cathedral of Brasília is 16 concrete ribs curving inward to a hyperboloid, with glass between them.",
+    "zh": "Cathedral of Brasília：<b>16 根混凝土曲肋</b>向心收拢成 hyperboloid，之间为玻璃。"
+   },
+   "img": null,
+   "id": "material-11",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Maisons Jaoul (1954–56) is a key example of:",
+   "sub": "战后柯布：回到粗糙材料。",
+   "opts": [
+    "Steel frame and travertine",
+    "Concrete ribs and ferrocemento",
+    "Béton brut, brick and Catalan vaults",
+    "Prefabricated cast iron and glass"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "Maisons Jaoul use béton brut, brick and Catalan vaults — Le Corbusier's postwar return to rough, tactile, hand-made material.",
+    "zh": "Maisons Jaoul：<b>béton brut + brick + Catalan vaults</b>，战后柯布从“白色机器”转向粗糙、手工、雕塑性的材料。"
+   },
+   "img": null,
+   "id": "material-12",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Unity Temple (1905–08) is significant because it is:",
+   "sub": "Wright 的“混凝土盒子”。",
+   "opts": [
+    "A poured-in-place concrete building with top lighting",
+    "A prefabricated iron and glass hall",
+    "A 38-storey bronze-curtain-wall tower",
+    "A masonry building with flying buttresses"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Unity Temple (Wright, Oak Park) is an early major use of poured-in-place concrete, with top lighting shaping the interior.",
+    "zh": "Unity Temple（Oak Park, Wright）：<b>poured-in-place concrete</b> 的大胆使用，室内以顶光（top lighting）塑造空间。"
+   },
+   "img": null,
+   "id": "material-13",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "The Barcelona Pavilion’s wall surfaces are chiefly:",
+   "sub": "柱 + 石 + 水。",
+   "opts": [
+    "Cast iron panels",
+    "Onyx, marble and glass",
+    "Rough concrete and timber",
+    "Red brick"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "The pavilion is defined by onyx, marble and glass surfaces, with eight cruciform steel columns and two pools that double everything through reflection.",
+    "zh": "<b>8 根十字柱（steel）+ onyx、marble、glass + 两片水池</b>，材料与倒影互为表里。"
+   },
+   "img": null,
+   "id": "material-14",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Which materials define the living floor of Villa Tugendhat (1928–30)?",
+   "sub": "同一套“柱 + 石 + 玻璃”，但这次是住宅。",
+   "opts": [
+    "Steel columns, an onyx wall and large plate glass",
+    "Sixteen concrete ribs and glass",
+    "Prefabricated cast iron and glass on a modular grid",
+    "Bricks, timber and hexagonal windows"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Tugendhat combines steel columns, a polished onyx wall and floor-to-ceiling plate glass — the same material vocabulary as the Barcelona Pavilion, but inside a house. Brick and timber is Melnikov; cast iron and glass is the Crystal Palace; 16 ribs are Brasília.",
+    "zh": "Tugendhat 的起居层：钢柱 + onyx 石墙 + 大面积平板玻璃——与巴塞罗那德国馆同一套材料语汇，但用于住宅。砖木是 Melnikov，铸铁玻璃是水晶宫，16 肋是巴西利亚。"
+   },
+   "img": null,
+   "id": "material-15",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Muuratsalo Experimental House (1952–53) is chiefly known for:",
+   "sub": "Aalto 的材料实验小院。",
+   "opts": [
+    "A 33 m concrete cube with a grid façade",
+    "Brick walls incorporating a collage of ceramic tiles around a square courtyard",
+    "A 115 m three-hinged arch",
+    "A steel frame with a travertine terrace"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Aalto's experimental house at Muuratsalo is a square courtyard enclosed by brick walls that carry a collage of tiles from many manufacturers — a material experiment rather than a style statement.",
+    "zh": "Muuratsalo 实验住宅：方形内院 + 砖墙，墙面嵌入各种瓷砖拼贴——一次材料实验，不是风格宣言。"
+   },
+   "img": null,
+   "id": "material-16",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "What is the 'Chicago window'?",
+   "sub": "沙利文商业语言的三件套之一。",
+   "opts": [
+    "A rose window in stained glass",
+    "A corner window wrapping the façade",
+    "A large fixed central pane flanked by two narrow operable sashes",
+    "A semicircular bay window"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "The Chicago window is a wide fixed centre pane with narrow sash windows on both sides — maximum light and shop display with minimum structure. It belongs to the commercial language of Sullivan and the Chicago School.",
+    "zh": "Chicago window：中间一整块大玻璃 + 两侧窄窗——采光最大、结构最省，是沙利文与芝加哥学派的商业建筑语汇。"
+   },
+   "img": null,
+   "id": "material-17",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Why is the safe passenger elevator essential to the Chicago skyscraper?",
+   "sub": "技术条件之一，但不是结构。",
+   "opts": [
+    "It made upper floors usable and rentable, so buildings could grow upward",
+    "It replaced the steel frame as the main structure",
+    "It provided fireproof cladding for the façade",
+    "It carried structural loads down to raft foundations"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Without a safe, fast elevator, floors above five or six storeys were not usable; with it, the steel-frame office tower could become a profitable vertical market. Structure, fireproofing and lighting are separate conditions.",
+    "zh": "安全电梯让高层可租可用，与钢框架、防火、电灯共同构成摩天楼前提；电梯不承重、也不是外墙材料。"
+   },
+   "img": null,
+   "id": "material-18",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Which building is the clearest example of a reinforced-concrete frame freeing the plan from load-bearing walls?",
+   "sub": "框架 vs 砌体 vs 铸铁。",
+   "opts": [
+    "Royal Saltworks (1774–79)",
+    "Crystal Palace (1850–51)",
+    "Villa Savoye (Le Corbusier, 1928–31)",
+    "Melnikov House (1927–29)"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "Villa Savoye uses a reinforced-concrete frame on pilotis, so interior partitions and the façade are free. Melnikov House is brick and timber; the Crystal Palace is cast iron and glass; the Saltworks is masonry.",
+    "zh": "Villa Savoye 用钢筋混凝土框架架空，隔墙与立面都脱离承重；Melnikov 是砖木，水晶宫是铸铁玻璃，盐场是砌体。"
+   },
+   "img": null,
+   "id": "material-19",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Which building first expressed an exposed reinforced-concrete frame on a Paris street façade?",
+   "sub": "Perret 的公寓：框架第一次成为立面秩序。",
+   "opts": [
+    "Villa La Roche (Le Corbusier, 1923–25)",
+    "Casa del Fascio (Terragni, 1932–36)",
+    "Seagram Building (Mies, 1958)",
+    "Immeuble, rue Franklin (Auguste Perret, 1903–04)"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Perret's rue Franklin flats (1903–04) leave the concrete frame visible and fill the bays with large windows — the frame becomes the order of the façade. Casa del Fascio and Seagram come later.",
+    "zh": "Perret 的 rue Franklin 公寓（1903–04）把钢筋混凝土框架露出来、柱间大开窗——框架成为立面秩序；Casa del Fascio、Seagram 都更晚。"
+   },
+   "img": null,
+   "id": "material-20",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Which Aalto building is known for wave-like ceilings, sun balconies and a patient-oriented plan?",
+   "sub": "为结核病人设计的疗养院。",
+   "opts": [
+    "Paimio Sanatorium (1929–33)",
+    "Viipuri Municipal Library (1927–35)",
+    "Muuratsalo Experimental House (1952–53)",
+    "Säynätsalo Town Hall (1948–52)"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Paimio Sanatorium is designed around the tuberculosis patient: sun balconies, bright rooms, wave-like ceiling surfaces for acoustics and atmosphere, and wood detailing. Viipuri's signature is the fan-shaped auditorium.",
+    "zh": "Paimio 疗养院以结核病人为中心：日光阳台、波浪形天花、木质细部；Viipuri 的标志是扇形报告厅。"
+   },
+   "img": null,
+   "id": "material-21",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "What is structurally distinctive about Mies's Neue Nationalgalerie (1968)?",
+   "sub": "“通用空间”的最后一个版本。",
+   "opts": [
+    "A 115 m three-hinged arch covers the space",
+    "Load-bearing brick walls with a central skylight",
+    "Eight cruciform columns carry a single square steel roof over a free glazed hall",
+    "Sixteen mushroom columns carry the hall"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "The Neue Nationalgalerie repeats Mies's universal space: eight cruciform columns carry a single large square steel roof, leaving the glazed hall below free of columns.",
+    "zh": "Neue Nationalgalerie 延续密斯的通用空间：8 根十字柱托起巨大的方形钢屋顶，下方玻璃大厅内无柱。"
+   },
+   "img": null,
+   "id": "material-22",
+   "cat": "material"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown in this plan.",
+   "sub": "看平面：规则柱网 + 独立墙片 + 水池，没有围墙封闭。",
+   "opts": [
+    "Barcelona Pavilion (Mies van der Rohe)",
+    "Villa La Roche (Le Corbusier)",
+    "Haus am Horn (Georg Muche)",
+    "Villa Tugendhat (Mies van der Rohe)"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "This is the Barcelona Pavilion (Mies, 1929): a regular grid of eight cruciform columns, independent wall planes detached from any enclosure, and pools of water. Tugendhat also has a column grid, but adds a semicircular dining area and a clearly bounded glass room.",
+    "zh": "<b>Barcelona Pavilion</b>（1929）：8 十字柱的柱网 + 脱离墙体的独立墙片 + 水池。Tugendhat 虽然也有柱网，但有半圆餐区与明显的玻璃厅边界。"
+   },
+   "img": "mock_assets/barcelona_plan.jpg",
+   "id": "image-01",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown in this plan.",
+   "sub": "风车形四翼 + 跨街桥 + 玻璃车间翼。",
+   "opts": [
+    "Haus am Horn (Georg Muche)",
+    "Bauhaus Building, Dessau (Gropius)",
+    "Narkomfin Communal House (Ginzburg)",
+    "Baker House, MIT (Aalto)"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Bauhaus Building, Dessau (Gropius, 1925–26): a pinwheel plan of four wings, with a bridge over a public road and a glazed workshop wing.",
+    "zh": "<b>Bauhaus Building, Dessau</b>（1925–26）：风车形（pinwheel）平面，四翼分开，一条跨街桥连到对面的宿舍翼，车间翼是玻璃幕墙。"
+   },
+   "img": "mock_assets/dessau_plan.jpg",
+   "id": "image-02",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown in this plan.",
+   "sub": "方形柱网 + 半圆餐区 + 大面积玻璃；它是住宅，不是展馆。",
+   "opts": [
+    "Villa Tugendhat (Mies van der Rohe)",
+    "Villa La Roche (Le Corbusier)",
+    "Haus am Horn (Georg Muche)",
+    "Barcelona Pavilion (Mies van der Rohe)"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Villa Tugendhat (Mies, Brno, 1928–30): steel columns, an onyx wall and large plates of glass, with a semicircular dining area in plan — a house, unlike the roomless flow of the Barcelona Pavilion.",
+    "zh": "<b>Villa Tugendhat</b>（Brno, 1928–30）：钢柱、onyx 墙面与大玻璃，平面里有半圆形餐区；与 Barcelona 的“无房间流动空间”不同。"
+   },
+   "img": "mock_assets/tugendhat.jpg",
+   "id": "image-03",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown in this plan.",
+   "sub": "三个选项都是 Aalto —— 只能靠平面认：三层叠置 + 扇形礼堂。",
+   "opts": [
+    "Viipuri Municipal Library (Aalto)",
+    "Paimio Sanatorium (Aalto)",
+    "Baker House, MIT (Aalto)",
+    "Säynätsalo Town Hall (Aalto)"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Viipuri Municipal Library (Aalto, 1927–35): stacked plans at several levels plus a fan-shaped auditorium and circular skylights. All four options are by Aalto — only the plan identifies it.",
+    "zh": "<b>Viipuri Municipal Library</b>（1927–35）：多层叠置的平面，扇形（fan-shaped）报告厅与圆形天窗采光。"
+   },
+   "img": "mock_assets/viipuri_plan.jpg",
+   "id": "image-04",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown in this plan.",
+   "sub": "蛇形长条 + 两端锯齿 —— 每间宿舍都有景。",
+   "opts": [
+    "Viipuri Municipal Library (Aalto)",
+    "Baker House, MIT (Alvar Aalto)",
+    "Paimio Sanatorium (Aalto)",
+    "Muuratsalo Experimental House (Aalto)"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Baker House, MIT (Aalto, 1946–49): a serpentine brick slab with saw-tooth ends; rooms are staggered and balconies angled out to gain light and river views.",
+    "zh": "<b>Baker House, MIT</b>（1946–49）：蛇形（serpentine）砖楼+两端锯齿；每间宿舍错位、阳台斜向探出，争采光与河景。"
+   },
+   "img": "mock_assets/baker_plan.jpg",
+   "id": "image-05",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown in this plan.",
+   "sub": "坡道 + 曲线墙 + 自由平面；注意没有 Savoye 的方形屋顶花园。",
+   "opts": [
+    "Villa La Roche (Le Corbusier)",
+    "Villa Savoye (Le Corbusier)",
+    "Barcelona Pavilion (Mies van der Rohe)",
+    "Haus am Horn (Georg Muche)"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Villa La Roche (Le Corbusier, 1923–25): a ramp runs through the free plan and a curved wall encloses the gallery on the upper floor. Villa Savoye instead has the square roof terrace.",
+    "zh": "<b>Villa La Roche</b>（1923–25）：坡道（promenade）穿过自由平面，一段曲线墙围出二层画廊；Villa Savoye 则有方格屋顶花园与中央坡道。"
+   },
+   "img": "mock_assets/la_roche_plan.jpg",
+   "id": "image-06",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown in this plan.",
+   "sub": "1923 包豪斯展样板房：正方平面 + 中央天窗。",
+   "opts": [
+    "Farnsworth House (Mies)",
+    "Plan Voisin (Le Corbusier)",
+    "Haus am Horn (Georg Muche)",
+    "Bauhaus Building, Dessau (Gropius)"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "Haus am Horn (Weimar, 1923, Georg Muche): a square plan lit by a central skylight — the only built sample house of the 1923 Bauhaus exhibition.",
+    "zh": "<b>Haus am Horn</b>（Weimar, 1923，Georg Muche）：方形平面、中央天窗、围绕中庭布置；包豪斯唯一建成的展样板房。"
+   },
+   "img": "mock_assets/haus_am_horn.jpg",
+   "id": "image-07",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the urban proposal shown in this plan.",
+   "sub": "十字塔楼 + 网格道路与公园，覆盖在旧巴黎之上（未建）。",
+   "opts": [
+    "Free University Berlin",
+    "Plan Voisin, Paris (Le Corbusier)",
+    "Plano Piloto, Brasília",
+    "Crystal Palace, London"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Plan Voisin (Le Corbusier, 1925): cruciform towers on a grid of roads and park, set over central Paris (unbuilt). Plano Piloto is Brasília's airplane-shaped master plan, different in scale and form.",
+    "zh": "<b>Plan Voisin</b>（1925）：在巴黎中心大面积拆除旧城，放十字形塔楼与网格公园。Plano Piloto 是巴西利亚的“飞机形”总图，尺度与形状都不同。"
+   },
+   "img": "mock_assets/plan_voisin.jpg",
+   "id": "image-08",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown in these drawings.",
+   "sub": "剖面 + 平面：低檐、壁炉、长水平线。",
+   "opts": [
+    "Unity Temple (Frank Lloyd Wright)",
+    "Farnsworth House (Mies)",
+    "Robie House (Frank Lloyd Wright)",
+    "Fallingwater (Kaufmann House)"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "Robie House (Wright, 1908–10): low, far-projecting hipped roofs, continuous horizontal window bands, a central hearth and a plan that spreads left and right.",
+    "zh": "<b>Robie House</b>（1908–10）：草原住宅的顶点 —— 低而远伸的坡屋顶、连续水平窗带、中央壁炉，平面向左右展开。"
+   },
+   "img": "mock_assets/robie.jpg",
+   "id": "image-09",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown in this plan.",
+   "sub": "面积最小、半圆弧墙、开敞平台 —— 这是哪一层？",
+   "opts": [
+    "Villa La Roche (Le Corbusier)",
+    "Muuratsalo Experimental House (Aalto)",
+    "Villa Savoye — roof / solarium level (Le Corbusier)",
+    "Villa Tugendhat (Mies van der Rohe)"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "The roof/solarium level of Villa Savoye: the smallest plan, with a semicircular curved wall enclosing the solarium S, reached by the ramp R on the central axis.",
+    "zh": "<b>Villa Savoye 屋顶层（solarium）</b>：面积最小，弧形墙围出日光浴室 S，坡道 R 在中轴线上到达。"
+   },
+   "img": "mock_assets/sav_C.png",
+   "id": "image-10",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the structure shown in these sections.",
+   "sub": "不用柱子的巨大拱 —— 看跨度。",
+   "opts": [
+    "Opéra Garnier (Garnier)",
+    "Galerie des Machines (Dutert & Contamin)",
+    "Bibliothèque Sainte-Geneviève (Labrouste)",
+    "Crystal Palace (Paxton)"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "Galerie des Machines (1889): three-hinged arches spanning 115 m, clearly legible in section. The Crystal Palace is a repetitive modular system of standard cast-iron parts.",
+    "zh": "<b>Galerie des Machines</b>（1889）：三铰拱，跨度 <b>115 m</b>，剖面中拱肋清晰。Crystal Palace 是标准铸铁构件重复的网格体系。"
+   },
+   "img": "mock_assets/galerie_machines.jpg",
+   "id": "image-11",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Identify the building shown.",
+   "sub": "石砌立面 + 铁拱室内：第一座把铁用于大型公共建筑立面的图书馆。",
+   "opts": [
+    "Crystal Palace (Joseph Paxton)",
+    "Opéra Garnier (Charles Garnier)",
+    "Royal Saltworks (Claude-Nicolas Ledoux)",
+    "Bibliothèque Sainte-Geneviève (Henri Labrouste)"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Bibliothèque Sainte-Geneviève (Labrouste, 1843–50): stone outside, iron arches inside — a library that gave the skeleton a language before steel.",
+    "zh": "<b>Bibliothèque Sainte-Geneviève</b>（Labrouste, 1843–50）：外表是石头，内部是铁拱 —— “给骨架一套语言”的前史。"
+   },
+   "img": "mock_assets/ste_genevieve.jpg",
+   "id": "image-12",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the house shown in this plan?",
+   "sub": "1923 年包豪斯展样板房 —— 设计师最容易记成 Gropius。",
+   "opts": [
+    "Georg Muche",
+    "Marcel Breuer",
+    "Hannes Meyer",
+    "Walter Gropius"
+   ],
+   "ans": 0,
+   "explain": {
+    "en": "Haus am Horn (Weimar, 1923) is by Georg Muche — the sample house of the 1923 Bauhaus exhibition, with a square plan and central skylight. Gropius, Meyer and Breuer were Bauhaus figures, but not its designers.",
+    "zh": "Haus am Horn（魏玛，1923）设计者是 Georg Muche（不是 Gropius）；方形平面 + 中央天窗，是包豪斯唯一建成的展样板房。"
+   },
+   "img": "mock_assets/haus_am_horn.jpg",
+   "id": "image-13",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "For which city was this proposal drawn?",
+   "sub": "看总图：十字塔楼 + 网格公园，覆盖在老城之上。",
+   "opts": [
+    "Brasília",
+    "Berlin",
+    "Paris",
+    "Vienna"
+   ],
+   "ans": 2,
+   "explain": {
+    "en": "Plan Voisin (1925) proposed replacing a large part of central Paris with cruciform towers in a grid of roads and park. It was never built; Brasília's Plano Piloto is a different, later project.",
+    "zh": "Plan Voisin（1925）是为巴黎中心设计的：拆除旧城，放十字塔楼 + 网格公园，未建；不要与巴西利亚混淆。"
+   },
+   "img": "mock_assets/plan_voisin.jpg",
+   "id": "image-14",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Which combination best describes the building shown in this photograph?",
+   "sub": "外表与室内是两种材料 —— 看外立面是石砌。",
+   "opts": [
+    "Prefabricated cast iron and glass on a modular grid",
+    "Brick walls with a ceramic tile collage",
+    "Reinforced-concrete ribs with ferrocemento",
+    "Stone exterior with iron arches inside"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Sainte-Geneviève (Labrouste, 1843–50) is stone outside and iron inside: the reading room's iron arches are the first great public use of iron for both structure and space. Tile collage is Muuratsalo; cast iron is the Crystal Palace; ribs and ferrocemento are Nervi.",
+    "zh": "圣热讷维耶芙（Labrouste, 1843–50）外表石砌、室内铁拱：铁第一次在大型公共建筑中同时承担结构与空间表现。瓷砖拼贴是 Muuratsalo，铸铁玻璃是水晶宫，肋壳是 Nervi。"
+   },
+   "img": "mock_assets/ste_genevieve.jpg",
+   "id": "image-15",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Which floor of Villa Savoye is shown in this plan?",
+   "sub": "看两件事：大片方格露台 + 房间数最多。",
+   "opts": [
+    "Ground floor — entrance and garage",
+    "First floor — piano nobile",
+    "Basement",
+    "Roof — solarium"
+   ],
+   "ans": 1,
+   "explain": {
+    "en": "This is the piano nobile (first floor): the largest number of rooms, the square gridded roof garden T on the right and the long living room L, with the ramp R on the axis. The ground floor has the curved entrance E and garage G; the roof has the curved solarium S.",
+    "zh": "这是二层（piano nobile）：房间最多 + 右侧方格屋顶花园 T + 长客厅 L + 中轴坡道 R。底层有弧形门厅 E 与车库 G；屋顶是半圆弧墙日光浴室 S。"
+   },
+   "img": "mock_assets/sav_A.png",
+   "id": "image-16",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Who designed the building shown in this photograph?",
+   "sub": "山丘上的白色雕塑 —— 战后柯布。",
+   "opts": [
+    "Pier Luigi Nervi",
+    "Oscar Niemeyer",
+    "Alvar Aalto",
+    "Le Corbusier"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Ronchamp (Notre-Dame du Haut, 1950–55) is Le Corbusier's postwar pilgrimage chapel: thick curved walls, deep-set windows and a sculptural roof. Aalto, Nervi and Niemeyer worked in very different materials and forms.",
+    "zh": "Ronchamp（1950–55）是柯布战后朝圣教堂：厚曲墙、深窗、雕塑屋顶——材料与形式都不同于 Aalto / Nervi / Niemeyer。"
+   },
+   "img": "mock_assets/ronchamp.jpg",
+   "id": "image-17",
+   "cat": "image"
+  },
+  {
+   "type": "single",
+   "title": "Which architect designed the building shown in this plan?",
+   "sub": "多层叠置平面 + 扇形报告厅。",
+   "opts": [
+    "Mies van der Rohe",
+    "Giuseppe Terragni",
+    "Le Corbusier",
+    "Alvar Aalto"
+   ],
+   "ans": 3,
+   "explain": {
+    "en": "Viipuri Municipal Library is by Alvar Aalto (1927–35): stacked floor plans and a fan-shaped auditorium. Mies, Le Corbusier and Terragni designed orthogonal or free plans of a different kind.",
+    "zh": "Viipuri 图书馆是 Aalto（1927–35）：多层叠置平面 + 扇形报告厅；与其他三位的正交或自由平面不同。"
+   },
+   "img": "mock_assets/viipuri_plan.jpg",
+   "id": "image-18",
+   "cat": "image"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/cathedral.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Palácio da Alvorada",
+      "Cathedral of Brasília",
+      "Pampulha Church",
+      "National Congress, Brasília"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Lúcio Costa",
+      "Oscar Niemeyer",
+      "Le Corbusier",
+      "Pier Luigi Nervi"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "In which country is it?",
+     "opts": [
+      "Brazil",
+      "Mexico",
+      "Argentina",
+      "Portugal"
+     ],
+     "ans": 0
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Cathedral of Brasília</b> · Oscar Niemeyer · Brazil · 1958–70 · 16 concrete ribs",
+   "explain": {
+    "en": "The Cathedral of Brasília (Niemeyer, Brazil, 1958–70): 16 curved concrete ribs converging to a hyperboloid, glass between them. The Plano Piloto master plan is Lúcio Costa's; the building is Niemeyer's.",
+    "zh": "16 根曲肋向心收拢成 hyperboloid，肋间为玻璃；巴西利亚的标志。总图 Plano Piloto 是 Lúcio Costa，单体是 Niemeyer。"
+   },
+   "id": "bigid-01",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/farnsworth.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Seagram Building",
+      "Villa Tugendhat",
+      "Farnsworth House",
+      "Crown Hall, IIT"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Le Corbusier",
+      "Walter Gropius",
+      "Marcel Breuer",
+      "Mies van der Rohe"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "In which country is it?",
+     "opts": [
+      "Belgium",
+      "Czechoslovakia",
+      "USA",
+      "Germany"
+     ],
+     "ans": 2
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Farnsworth House</b> · Mies van der Rohe · USA · 1946–51 · 8 steel columns + glass",
+   "explain": {
+    "en": "Farnsworth House (Mies, USA, 1946–51): eight white steel columns stand inside, clear of the glass; the floor is lifted and a travertine terrace extends the box — 'almost nothing'.",
+    "zh": "8 根白色钢柱立在室内、与玻璃脱开，玻璃盒子抬离地面，配 travertine 露台 —— “几乎什么都没有”的通用空间。"
+   },
+   "id": "bigid-02",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/kaufmann.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Johnson Wax Administration Building",
+      "Robie House",
+      "Unity Temple",
+      "Fallingwater (Kaufmann House)"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Mies van der Rohe",
+      "Alvar Aalto",
+      "Le Corbusier",
+      "Frank Lloyd Wright"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "In which country is it?",
+     "opts": [
+      "Switzerland",
+      "Canada",
+      "USA",
+      "United Kingdom"
+     ],
+     "ans": 2
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Fallingwater (Kaufmann House)</b> · Frank Lloyd Wright · USA · 1934–37 · cantilevered over the waterfall",
+   "explain": {
+    "en": "Fallingwater (Wright, USA, 1934–37): concrete terraces cantilever directly over the waterfall, with stone walls and glass — the prairie house's horizontals merged with the site.",
+    "zh": "悬挑的混凝土平台直接伸在瀑布之上，水平线 + 石墙 + 玻璃 —— Wright 把“草原住宅”的空间与自然结合推到极致。"
+   },
+   "id": "bigid-03",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/melnikov_house.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Narkomfin Communal House",
+      "Rusakov Workers' Club",
+      "Melnikov House",
+      "Casa del Fascio"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Le Corbusier",
+      "Konstantin Melnikov",
+      "Moisei Ginzburg",
+      "Boris Iofan"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "In which country was it built?",
+     "opts": [
+      "Germany",
+      "France",
+      "USSR",
+      "Poland"
+     ],
+     "ans": 2
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Melnikov House</b> · Konstantin Melnikov · USSR · 1927–29 · bricks and timber",
+   "explain": {
+    "en": "Melnikov House (Melnikov, USSR, 1927–29): two intersecting cylinders with hexagonal honeycomb windows, built in brick and timber — a deliberate 'material rebellion' against reinforced concrete.",
+    "zh": "两个相交的圆柱体（双圆柱）+ 六边形蜂窝窗；在钢筋混凝土时代刻意用<b>砖 + 木</b>，是“材料反叛”的经典例子。"
+   },
+   "id": "bigid-04",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/palazzo_lavoro.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Palazzo della Civiltà Italiana",
+      "Palazzo del Lavoro",
+      "Casa del Fascio",
+      "Palazzetto dello Sport"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Giuseppe Terragni",
+      "Pier Luigi Nervi",
+      "Le Corbusier",
+      "Oscar Niemeyer"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "In which country is it?",
+     "opts": [
+      "Brazil",
+      "Spain",
+      "Italy",
+      "France"
+     ],
+     "ans": 2
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Palazzo del Lavoro</b> · Pier Luigi Nervi · Italy · 1959–61 · 16 mushroom columns",
+   "explain": {
+    "en": "Palazzo del Lavoro (Nervi, Italy, 1959–61): 16 prefabricated concrete mushroom columns carry a large square roof — form-resistance, structure as form.",
+    "zh": "都灵的劳动宫：16 根预制混凝土蘑菇柱撑起方形大屋顶，form-resistance —— 结构本身成为建筑形式。"
+   },
+   "id": "bigid-05",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/pampulha.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Palácio da Alvorada",
+      "Pampulha Church (São Francisco de Assis)",
+      "National Congress, Brasília",
+      "Cathedral of Brasília"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Le Corbusier",
+      "Lúcio Costa",
+      "Oscar Niemeyer",
+      "Alvar Aalto"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "In which country is it?",
+     "opts": [
+      "Portugal",
+      "France",
+      "Brazil",
+      "Uruguay"
+     ],
+     "ans": 2
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Pampulha Church</b> · Oscar Niemeyer · Brazil · 1940–42 · parabolic shell + blue tiles",
+   "explain": {
+    "en": "Pampulha Church (Niemeyer, Brazil, 1940–42): parabolic shell vaults and blue tile panels — an early Niemeyer curve, a prelude to Brasília.",
+    "zh": "贝洛奥里藏特的潘普利亚教堂：抛物线拱壳 + 蓝色瓷砖壁画；Niemeyer 早期自由曲线时期，为巴西利亚埋下伏笔。"
+   },
+   "id": "bigid-06",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/ronchamp.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Maisons Jaoul",
+      "Ronchamp (Notre-Dame du Haut)",
+      "Villa La Roche",
+      "Villa Savoye"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Alvar Aalto",
+      "Mies van der Rohe",
+      "Le Corbusier",
+      "Oscar Niemeyer"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "In which country is it?",
+     "opts": [
+      "Spain",
+      "Belgium",
+      "France",
+      "Germany"
+     ],
+     "ans": 2
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Ronchamp (Notre-Dame du Haut)</b> · Le Corbusier · France · 1950–55 · thick curved walls + sculptural roof",
+   "explain": {
+    "en": "Ronchamp (Le Corbusier, France, 1950–55): thick curved walls, deep-set windows and a sculptural roof — the postwar turn from the white machine to tactile, sculptural light, with the promenade retained.",
+    "zh": "战后柯布的转向：厚曲墙、深窗、雕塑般的屋顶与光 —— 从“白色机器”到 tactile & sculptural，但 promenade 仍在。"
+   },
+   "id": "bigid-07",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/rusakov.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Rusakov Workers' Club",
+      "Narkomfin Communal House",
+      "Melnikov House",
+      "Palace of Soviets"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Le Corbusier",
+      "Konstantin Melnikov",
+      "Boris Iofan",
+      "Moisei Ginzburg"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "In which country was it built?",
+     "opts": [
+      "Germany",
+      "USSR",
+      "France",
+      "Czechoslovakia"
+     ],
+     "ans": 1
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Rusakov Workers' Club</b> · Konstantin Melnikov · USSR · 1927–28 · three fan-shaped auditoria",
+   "explain": {
+    "en": "Rusakov Workers' Club (Melnikov, USSR, 1927–28): three fan-shaped auditoria projecting from a central volume, usable together or separately — a spatial manifesto of the social condenser.",
+    "zh": "三个扇形观众厅从中央体量向外伸出，可分可合 —— social condenser 的空间宣言。"
+   },
+   "id": "bigid-08",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/saynatsalo.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Viipuri Municipal Library",
+      "Säynätsalo Town Hall",
+      "Paimio Sanatorium",
+      "Villa Mairea"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Mies van der Rohe",
+      "Le Corbusier",
+      "Alvar Aalto",
+      "Eliel Saarinen"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "In which country is it?",
+     "opts": [
+      "Finland",
+      "Denmark",
+      "Norway",
+      "Sweden"
+     ],
+     "ans": 0
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Säynätsalo Town Hall</b> · Alvar Aalto · Finland · 1948–52 · raised courtyard + red brick",
+   "explain": {
+    "en": "Säynätsalo Town Hall (Aalto, Finland, 1948–52): a raised courtyard, red brick and timber galleries. For Aalto the 'organic' is site, material, light and human scale, not merely curves.",
+    "zh": "抬高的内院、红砖、木构回廊；Aalto 的“有机”不是曲线，而是场地、材料、光线与人的尺度。"
+   },
+   "id": "bigid-09",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/seagram.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Farnsworth House",
+      "Seagram Building",
+      "Neue Nationalgalerie",
+      "Crown Hall, IIT"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Walter Gropius",
+      "Frank Lloyd Wright",
+      "Mies van der Rohe (with Philip Johnson)",
+      "Le Corbusier"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "In which country is it?",
+     "opts": [
+      "USA",
+      "United Kingdom",
+      "Germany",
+      "Canada"
+     ],
+     "ans": 0
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Seagram Building</b> · Mies van der Rohe · USA · 1958 · 38 storeys + bronze curtain wall + plaza",
+   "explain": {
+    "en": "Seagram Building (Mies, USA, 1958): 38 storeys, a bronze-toned curtain wall and a plaza set back from the street; the frame is hidden behind a skin of proportion.",
+    "zh": "纽约的西格拉姆大厦：38 层、古铜色幕墙、底部后退形成广场；Mies 把结构藏在立面之后，讲“skin”与比例。"
+   },
+   "id": "bigid-10",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this building.",
+   "sub": "",
+   "img": "mock_assets/ste_genevieve.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Crystal Palace",
+      "Royal Saltworks",
+      "Opéra Garnier",
+      "Bibliothèque Sainte-Geneviève"
+     ],
+     "ans": 3
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Claude-Nicolas Ledoux",
+      "Henri Labrouste",
+      "Joseph Paxton",
+      "Charles Garnier"
+     ],
+     "ans": 1
+    },
+    {
+     "q": "In which country is it?",
+     "opts": [
+      "Italy",
+      "Belgium",
+      "United Kingdom",
+      "France"
+     ],
+     "ans": 3
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Bibliothèque Sainte-Geneviève</b> · Henri Labrouste · France · 1843–50 · iron arches inside stone",
+   "explain": {
+    "en": "Bibliothèque Sainte-Geneviève (Labrouste, France, 1843–50): stone façade outside, iron arches inside — the first public building where iron carried both structure and spatial expression.",
+    "zh": "巴黎圣热讷维耶芙图书馆：石砌外立面 + 室内铁拱，铁第一次在大型公共建筑中承担主要结构与空间表现。"
+   },
+   "id": "bigid-11",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgseq",
+   "title": "Identify this interior.",
+   "sub": "",
+   "img": "mock_assets/barcelona.jpg",
+   "steps": [
+    {
+     "q": "Which building is this?",
+     "opts": [
+      "Farnsworth House",
+      "Villa Tugendhat",
+      "Barcelona Pavilion",
+      "Villa La Roche"
+     ],
+     "ans": 2
+    },
+    {
+     "q": "Who designed it?",
+     "opts": [
+      "Mies van der Rohe",
+      "Le Corbusier",
+      "Giuseppe Terragni",
+      "Alvar Aalto"
+     ],
+     "ans": 0
+    },
+    {
+     "q": "In which country was it built?",
+     "opts": [
+      "France",
+      "Italy",
+      "Germany",
+      "Spain"
+     ],
+     "ans": 3
+    }
+   ],
+   "stepNames": [
+    "建筑 Building",
+    "建筑师 Architect",
+    "国家 Country"
+   ],
+   "facts": "<b>Barcelona Pavilion</b> · Mies van der Rohe · Spain · 1929 · 8 cruciform columns + onyx wall",
+   "explain": {
+    "en": "Barcelona Pavilion interior (Mies, Spain, 1929): the onyx wall, glass and chrome columns; the walls are independent planes that do not enclose, so space unfolds through reflection and flow.",
+    "zh": "室内：缟玛瑙（onyx）云石墙、玻璃与镀铬柱；墙是独立墙片，不围合，空间在反射与流动中展开。"
+   },
+   "id": "bigid-12",
+   "cat": "bigid"
+  },
+  {
+   "type": "order",
+   "title": "Order the three plans of Villa Savoye from the ground floor to the roof.",
+   "sub": "按 <b>底层 → 二层（piano nobile）→ 屋顶（solarium）</b> 的顺序点击三张图。再点一次可移出。",
+   "items": [
+    {
+     "t": "B",
+     "img": "mock_assets/sav_B.png"
+    },
+    {
+     "t": "A",
+     "img": "mock_assets/sav_A.png"
+    },
+    {
+     "t": "C",
+     "img": "mock_assets/sav_C.png"
+    }
+   ],
+   "ans": [
+    0,
+    1,
+    2
+   ],
+   "explain": {
+    "en": "B → A → C. Ground floor B: curved glazed entrance hall E, garage G, ramp start, fewest rooms. First floor A: most rooms, the square gridded roof garden T, living room L. Roof C: smallest, the semicircular solarium S. The ramp R appears on all three levels along the central axis.",
+    "zh": "<b>B → A → C</b>。底层 B：弧形玻璃门厅 E + 车库 G + 坡道起点，房间最少；二层 A：房间最多 + 大片方格屋顶花园 T + 客厅 L；屋顶 C：面积最小 + 半圆弧墙围合的日光浴室 S。坡道 R 在三层中轴线上都有。"
+   },
+   "id": "plan-01",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Order these works from earliest to latest.",
+   "sub": "1774 → 1946：跨越一百七十年。",
+   "items": [
+    {
+     "t": "Crystal Palace",
+     "img": null
+    },
+    {
+     "t": "Royal Saltworks, Arc-et-Senans",
+     "img": null
+    },
+    {
+     "t": "Farnsworth House",
+     "img": null
+    },
+    {
+     "t": "Villa La Roche",
+     "img": null
+    },
+    {
+     "t": "Barcelona Pavilion",
+     "img": null
+    }
+   ],
+   "ans": [
+    1,
+    0,
+    3,
+    4,
+    2
+   ],
+   "explain": {
+    "en": "Saltworks (1774–79) → Crystal Palace (1850–51) → Villa La Roche (1923–25) → Barcelona Pavilion (1928–29) → Farnsworth House (1946–51).",
+    "zh": "Saltworks（1774–79）→ Crystal Palace（1850–51）→ Villa La Roche（1923–25）→ Barcelona Pavilion（1928–29）→ Farnsworth（1946–51）。"
+   },
+   "id": "plan-02",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Order these works from earliest to latest.",
+   "sub": "包豪斯 → 苏联 → 意大利 → 战后柯布。",
+   "items": [
+    {
+     "t": "Casa del Fascio",
+     "img": null
+    },
+    {
+     "t": "Ronchamp",
+     "img": null
+    },
+    {
+     "t": "Haus am Horn",
+     "img": null
+    },
+    {
+     "t": "Narkomfin Communal House",
+     "img": null
+    },
+    {
+     "t": "Bauhaus Building, Dessau",
+     "img": null
+    }
+   ],
+   "ans": [
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "explain": {
+    "en": "Haus am Horn (1923) → Bauhaus Dessau (1925–26) → Narkomfin (1928–30) → Casa del Fascio (1932–36) → Ronchamp (1950–55).",
+    "zh": "Haus am Horn（1923）→ Bauhaus Dessau（1925–26）→ Narkomfin（1928–30）→ Casa del Fascio（1932–36）→ Ronchamp（1950–55）。"
+   },
+   "id": "plan-03",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Order these works from earliest to latest.",
+   "sub": "芝加哥 → Wright → 柯布的巴黎。",
+   "items": [
+    {
+     "t": "Robie House",
+     "img": null
+    },
+    {
+     "t": "Plan Voisin",
+     "img": null
+    },
+    {
+     "t": "Reliance Building",
+     "img": null
+    },
+    {
+     "t": "Carson, Pirie, Scott",
+     "img": null
+    },
+    {
+     "t": "Unity Temple",
+     "img": null
+    }
+   ],
+   "ans": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "explain": {
+    "en": "Reliance (1890–94) → Carson, Pirie, Scott (1899–1904) → Unity Temple (1905–08) → Robie House (1908–10) → Plan Voisin (1925).",
+    "zh": "Reliance（1890–94）→ CPS（1899–1904）→ Unity Temple（1905–08）→ Robie House（1908–10）→ Plan Voisin（1925）。"
+   },
+   "id": "plan-04",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Order these works from earliest to latest.",
+   "sub": "1930s–40s：Aalto、Wright、Niemeyer 交织。",
+   "items": [
+    {
+     "t": "Baker House",
+     "img": null
+    },
+    {
+     "t": "Pampulha Church",
+     "img": null
+    },
+    {
+     "t": "Paimio Sanatorium",
+     "img": null
+    },
+    {
+     "t": "Villa Mairea",
+     "img": null
+    },
+    {
+     "t": "Fallingwater",
+     "img": null
+    }
+   ],
+   "ans": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "explain": {
+    "en": "Paimio (1929–33) → Fallingwater (1934–37) → Villa Mairea (1938–39) → Pampulha (1940–42) → Baker House (1946–49).",
+    "zh": "Paimio（1929–33）→ Fallingwater（1934–37）→ Villa Mairea（1938–39）→ Pampulha（1940–42）→ Baker House（1946–49）。"
+   },
+   "id": "plan-05",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Order these works from earliest to latest.",
+   "sub": "1927 → 1934：这一段最密，记“起点年”。",
+   "items": [
+    {
+     "t": "Casa del Fascio",
+     "img": null
+    },
+    {
+     "t": "Rusakov Workers' Club",
+     "img": null
+    },
+    {
+     "t": "Fallingwater",
+     "img": null
+    },
+    {
+     "t": "Barcelona Pavilion",
+     "img": null
+    },
+    {
+     "t": "Paimio Sanatorium",
+     "img": null
+    }
+   ],
+   "ans": [
+    1,
+    3,
+    4,
+    0,
+    2
+   ],
+   "explain": {
+    "en": "Rusakov (1927) → Barcelona Pavilion (1928) → Paimio (1929) → Casa del Fascio (1932) → Fallingwater (1934).",
+    "zh": "Rusakov（1927）→ Barcelona Pavilion（1928）→ Paimio（1929）→ Casa del Fascio（1932）→ Fallingwater（1934）。"
+   },
+   "id": "plan-06",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Order these works from earliest to latest.",
+   "sub": "战后：玻璃盒 → 通用空间 → 高层 → 蘑菇柱 → mat-building。",
+   "items": [
+    {
+     "t": "Seagram Building",
+     "img": null
+    },
+    {
+     "t": "Farnsworth House",
+     "img": null
+    },
+    {
+     "t": "Free University Berlin",
+     "img": null
+    },
+    {
+     "t": "Crown Hall, IIT",
+     "img": null
+    },
+    {
+     "t": "Palazzo del Lavoro",
+     "img": null
+    }
+   ],
+   "ans": [
+    1,
+    3,
+    0,
+    4,
+    2
+   ],
+   "explain": {
+    "en": "Farnsworth (1946–51) → Crown Hall (1950–56) → Seagram (1958) → Palazzo del Lavoro (1959–61) → Free University Berlin (1964–73).",
+    "zh": "Farnsworth（1946–51）→ Crown Hall（1950–56）→ Seagram（1958）→ Palazzo del Lavoro（1959–61）→ Free University Berlin（1964–73）。"
+   },
+   "id": "plan-07",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Order these works from earliest to latest.",
+   "sub": "1923 → 1950：四个年份都要能排。",
+   "items": [
+    {
+     "t": "Casa del Fascio"
+    },
+    {
+     "t": "Haus am Horn"
+    },
+    {
+     "t": "Ronchamp"
+    },
+    {
+     "t": "Plan Voisin"
+    }
+   ],
+   "ans": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "explain": {
+    "en": "Haus am Horn (1923) → Plan Voisin (1925) → Casa del Fascio (1932–36) → Ronchamp (1950–55).",
+    "zh": "Haus am Horn（1923）→ Plan Voisin（1925）→ Casa del Fascio（1932–36）→ Ronchamp（1950–55）。"
+   },
+   "id": "plan-08",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Order these works from earliest to latest.",
+   "sub": "从 1774 一路排到 1929 —— 注意 Robie 与 Haus am Horn 的先后。",
+   "items": [
+    {
+     "t": "Robie House"
+    },
+    {
+     "t": "Crystal Palace"
+    },
+    {
+     "t": "Haus am Horn"
+    },
+    {
+     "t": "Royal Saltworks, Arc-et-Senans"
+    },
+    {
+     "t": "Barcelona Pavilion"
+    }
+   ],
+   "ans": [
+    3,
+    1,
+    0,
+    2,
+    4
+   ],
+   "explain": {
+    "en": "Royal Saltworks (1774–79) → Crystal Palace (1850–51) → Robie House (1908–10) → Haus am Horn (1923) → Barcelona Pavilion (1928–29).",
+    "zh": "Royal Saltworks（1774–79）→ Crystal Palace（1850–51）→ Robie House（1908–10）→ Haus am Horn（1923）→ Barcelona Pavilion（1928–29）。"
+   },
+   "id": "plan-09",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Order these works from earliest to latest.",
+   "sub": "战后 1954–1968。",
+   "items": [
+    {
+     "t": "Maisons Jaoul"
+    },
+    {
+     "t": "Neue Nationalgalerie"
+    },
+    {
+     "t": "Seagram Building"
+    },
+    {
+     "t": "Free University Berlin"
+    },
+    {
+     "t": "Palazzo del Lavoro"
+    }
+   ],
+   "ans": [
+    0,
+    2,
+    4,
+    3,
+    1
+   ],
+   "explain": {
+    "en": "Maisons Jaoul (1954–56) → Seagram (1958) → Palazzo del Lavoro (1959–61) → Free University Berlin (1964–73) → Neue Nationalgalerie (1968).",
+    "zh": "Maisons Jaoul（1954–56）→ Seagram（1958）→ Palazzo del Lavoro（1959–61）→ Free University Berlin（1964–73）→ Neue Nationalgalerie（1968）。"
+   },
+   "id": "plan-10",
+   "cat": "plan"
+  },
+  {
+   "type": "self",
+   "title": "Define: Polysignificant modernism",
+   "sub": "必背定义 · 多义的现代主义",
+   "model": "Modernism is not a single unified movement with one origin, style or date. It is a multivalent, even contradictory category: depending on which theme we observe—language, technique, space, tectonics or function—modernity appears to begin at a different historical moment. The course therefore treats it as a set of historical issues and debates rather than an encyclopaedic survey.",
+   "zh": "原卷 Q1 的出处。答“何时开始”的任何题都先抬出这个词，再举例（Barcelona Pavilion 既可是 beginning 也可是 conclusion）。",
+   "explain": "",
+   "id": "short-01",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: The Five Points of a New Architecture",
+   "sub": "必背定义 · 新建筑五要点",
+   "model": "Pilotis lift the building on columns; the roof garden returns to the city the ground occupied by the house; the free plan is made possible by a load-bearing frame that frees the walls; the horizontal ribbon window lights the rooms evenly; the free façade is independent of structure. Together they separate skeleton from envelope and treat architecture as a set of elements.",
+   "zh": "写的时候务必跟一个建筑：Villa Savoye（最完整）、Villa Stein、Pavillon de l'Esprit Nouveau。",
+   "explain": "",
+   "id": "short-02",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: Kernform / Kunstform",
+   "sub": "必背定义 · 核心形式 / 艺术形式",
+   "model": "Introduced by Karl Bötticher (Tektonik der Hellenen, 1844–52): Kernform is the core, load-bearing form of a building; Kunstform is the art form—the envelope and ornament that expresses it. Nineteenth-century architecture is troubled by the gap between them: how can the skeleton acquire a language? The Chicago frame and Terragni's Casa del Fascio are answers.",
+   "zh": "直接对应原卷 Q5 F“giving a language to the skeleton structure”。Bötticher 拼写别错。",
+   "explain": "",
+   "id": "short-03",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: Promenade architecturale",
+   "sub": "必背定义 · 建筑漫步",
+   "model": "Le Corbusier's idea that architecture is experienced as a sequence of movements and changing views organised by the plan—ramps, stairs, bridges and changes of level—rather than as one frontal composition. The ramp of Villa Savoye and the stair/bridge sequence of Villa La Roche are the classic examples.",
+   "zh": "关键词：movement, sequence, changing views；“plan is the generator”。",
+   "explain": "",
+   "id": "short-04",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: Plan libre / free plan",
+   "sub": "必背定义 · 自由平面",
+   "model": "A plan in which the frame (columns) carries all loads, so walls no longer bear weight and can be placed freely or omitted. Space becomes a continuous field that can be opened, subdivided or linked to the outside—seen in the Barcelona Pavilion's independent planes and Villa Savoye's free interior.",
+   "zh": "不要写成“开放厨房”；要点是“墙不承重”。",
+   "explain": "",
+   "id": "short-05",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: Social condenser",
+   "sub": "必背定义 · 社会冷凝器",
+   "model": "A Soviet avant-garde concept: architecture is not a style but an instrument to reshape everyday life and produce collective subjects. Workers' clubs, communal houses and factory-kitchens concentrate previously private services into shared spaces—Melnikov's Rusakov Club and Ginzburg's Narkomfin are the clearest examples.",
+   "zh": "答题结构：定义（collectivise daily life）→ 两类建筑（club / communal house）→ 两个例子。",
+   "explain": "",
+   "id": "short-06",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: Form-resistance / resistenza per forma",
+   "sub": "必背定义 · 形态抗力",
+   "model": "Pier Luigi Nervi's principle that architectural form must emerge from the path of resisting forces instead of being applied afterwards. With reinforced concrete, prefabricated ribs and ferrocemento, structure itself becomes the image—the ribbed dome of the Palazzetto dello Sport and the sixteen mushroom pillars of the Palazzo del Lavoro.",
+   "zh": "一句英文背法：structure is not hidden or decorated; it is the form.",
+   "explain": "",
+   "id": "short-07",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: Mat-building",
+   "sub": "必背定义 · 织物式建筑",
+   "model": "A term promoted by Team X for a low, dense, open building organised as a continuous matrix of repeated elements: pedestrian routes, patios and flexible cells that can extend and change over time. It replaces the tower-in-the-park and the fixed master plan with growth and interaction—Candilis-Josic-Woods' Free University Berlin and Le Corbusier's Venice hospital.",
+   "zh": "对比记忆：CIAM = tower in the park + zoning；Team X = mat + cluster + pedestrian deck + growth。",
+   "explain": "",
+   "id": "short-08",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: Organic architecture (Aalto)",
+   "sub": "必背定义 · 有机建筑（阿尔托）",
+   "model": "For Aalto, organic architecture is not literal imitation of nature: form and construction grow out of site, climate, local materials (brick, timber, stone) and the human body. His Karelian-house model—a cell that grows—informs works as different as Paimio, Viipuri, Villa Mairea, Saynatsalo and Baker House.",
+   "zh": "强调“回应场地/材料/光”，不是曲线造型；“grows like a biological cell”。",
+   "explain": "",
+   "id": "short-09",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: Garden city",
+   "sub": "必背定义 · 田园城市",
+   "model": "Ebenezer Howard's proposal (Garden Cities of To-morrow, 1902) for a self-contained, limited-size town combining the advantages of city and country: a central garden and public buildings, a ring of housing and an agricultural belt limiting growth. It is a social and economic diagram, not just a plan; Welwyn (1920) is the built example, while Hampstead Garden Suburb is only a garden suburb.",
+   "zh": "对比：Unwin 的 Hampstead（1907）不是田园城市，只是“花园郊区”。",
+   "explain": "",
+   "id": "short-10",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Define: Neue Sachlichkeit / Neues Bauen",
+   "sub": "必背定义 · 新客观主义 / 新建筑",
+   "model": "The German turn after the Weimar crisis toward function, standardisation, economy, unornamented surfaces and industrial building methods. It links the Weimar housing estates to the Bauhaus at Dessau: Taut's Britz, Gropius's Törten, Meyer's ADGB school at Bernau and Hilberseimer's industrial housing all belong to it.",
+   "zh": "用于描述 1923 年后魏玛德国建筑的总方向；与表现主义（Taut 早期）相对。",
+   "explain": "",
+   "id": "short-11",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Why is the Crystal Palace (1851) considered a landmark of modernity?",
+   "sub": "水晶宫为什么是现代性的标志？",
+   "model": "Built by Joseph Paxton for the Great Exhibition in London, it was the first large building conceived as an assembly of prefabricated, standardised cast-iron and glass components. Its modular grid allowed a vast interior to be erected quickly and taken down again, and its transparent, continuous space organised the flow of a mass public. It showed that industry, not the classical orders, could produce a new architecture.",
+   "zh": "三个采分点：prefabricated/modular、iron+glass、new public programme（exhibition/flow）。别只写“很大的玻璃房”。",
+   "explain": "",
+   "id": "short-12",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "How does Haussmann's transformation of Paris express modernity?",
+   "sub": "奥斯曼的巴黎改造如何体现现代性？",
+   "model": "Under Napoleon III (1853–70), Baron Haussmann cut straight boulevards and avenues through the dense old city, with uniform facades, new water and sewer systems and public parks planned with Alphand. The city became legible, hygienic, circulable and spectacular—a capital for the bourgeoisie and for modern traffic. Garnier's Opéra (1861–75) gave it a monument: the grand staircase and foyer turned social life into theatre.",
+   "zh": "四词口诀：circulation / hygiene / control / spectacle；最后落到 Opéra 作为“资产阶级城市的舞台”。",
+   "explain": "",
+   "id": "short-13",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "What made the Chicago skyscraper possible, and how did Louis Sullivan give it a language?",
+   "sub": "芝加哥摩天楼的條件是什么？沙利文给了它什么语言？",
+   "model": "After the 1871 fire, Chicago rebuilt on a grid with the safety elevator and the steel skeleton frame, first fully developed by William Le Baron Jenney (Home Insurance Building, 1884–85): walls became a curtain, allowing large windows and light office floors, as in Burnham & Root's Reliance Building. Louis Sullivan gave the type expression at Carson, Pirie, Scott (1899): a clear tripartite composition, large plate-glass shop windows and ornamental ironwork, with ornament growing out of the material—“form follows function”.",
+   "zh": "技术三件套：steel frame / elevator / fireproofing；语言：tripartite + Chicago window + organic ornament。",
+   "explain": "",
+   "id": "short-14",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "What are the main features of Wright's Prairie architecture? Name one later work.",
+   "sub": "赖特草原住宅的特征？举一后期作品。",
+   "model": "Wright's Prairie houses—Robie House (1908–10) is the finest—have low, broadly projecting hipped roofs, long horizontal window bands, brick masses and a central hearth, with an open plan that frees the interior from box-rooms. He pushed the idea further in Unity Temple (poured-concrete cube, top light), Fallingwater (1934–37, cantilevered over the waterfall) and Johnson Wax (1936–39, dendriform columns).",
+   "zh": "“草原”不是风格装饰，而是 horizontal / open plan / hearth / site 的关系；原卷 Q4 D 已考 Robie。",
+   "explain": "",
+   "id": "short-15",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "How does Villa Savoye (1928–31) realise the Five Points?",
+   "sub": "萨伏伊别墅如何体现五要点？",
+   "model": "The house is lifted on pilotis; the ground lost by the footprint returns as a roof garden; the frame frees the plan and the façade; the piano nobile is wrapped in horizontal ribbon windows. A ramp rises through the centre—from the glazed entrance hall to the hanging garden and up to the curved solarium—turning the house into an architectural promenade and a “box in the air”.",
+   "zh": "这题必须能配原卷 Q10：底层 B（入口+车库）→ 二层 A（起居+露台）→ 屋顶 C（solarium）。",
+   "explain": "",
+   "id": "short-16",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "What is new in Mies's Barcelona Pavilion (1929)?",
+   "sub": "巴塞罗那德国馆新在哪里？",
+   "model": "It is a free plan: eight cruciform chrome columns carry the roof, so the onyx, marble and glass walls need not enclose—they are independent planes that guide and separate space without closing it. Water, glass and polished stone reflect one another and the site, and the interior flows out to the platform and reflecting pool. It is architecture made of space, light and material rather than a closed volume.",
+   "zh": "原卷 Q3：8 根 cruciform 柱；Q7 A：平面“小服务块+长墙+网格铺地+水池”。",
+   "explain": "",
+   "id": "short-17",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Explain the significance of the Bauhaus building at Dessau (1925–26).",
+   "sub": "德绍包豪斯校舍的意义。",
+   "model": "It is the school's second home and a manifesto in itself: a pinwheel plan of wings—glazed workshop block, north wing, dormitory wing and canteen/auditorium—joined by a bridge over a public road. Gropius uses steel, glass and reinforced concrete to make function visible, embodying the Bauhaus programme of joining art, craft and industry. The school moved to Dessau in 1925, was led by Gropius, Meyer and Mies, and closed in 1933.",
+   "zh": "原卷 Q9 的标准答案：Gropius / Bauhaus Building, Dessau / Germany；平面是 pinwheel + bridge。",
+   "explain": "",
+   "id": "short-18",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "What is a “social condenser”? Use one Soviet building to explain.",
+   "sub": "什么是“社会冷凝器”？用一座苏联建筑说明。",
+   "model": "A social condenser is a building designed to collectivise everyday life: it concentrates services previously private (dining, laundry, childcare, education) into shared space. Melnikov's Rusakov Club (1927–28) projects three fan-shaped auditoria from a central volume so different audiences can use them together or separately; Ginzburg and Milinis's Narkomfin (1928–30) separates private flats from communal kitchens, laundry and roof gardens—a “transitional house” toward collective living.",
+   "zh": "“不是风格，而是纲领”；Rusakov = 扇形礼堂，Narkomfin = 长板楼 + 公共服务块。",
+   "explain": "",
+   "id": "short-19",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Why is the Hufeisensiedlung Britz (1925–30) important?",
+   "sub": "布里茨马蹄形住宅区的重要性。",
+   "model": "Designed by Bruno Taut with Martin Wagner in Berlin-Neukölln, it uses a horseshoe plan around a central green, rows of terraced houses and apartment blocks, and carefully composed colour on façades, doors and shutters. Landscape, threshold and public/private green make a collective neighbourhood out of mass housing at the moment when the Weimar Republic made housing public policy. It became a UNESCO World Heritage site in 2008.",
+   "zh": "原卷 Q4 A：Hufeisensiedlung→Taut；与 Frankfurt Kitchen（效率）形成“色彩/社区 vs 标准化/流程”的对比。",
+   "explain": "",
+   "id": "short-20",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "How did Fascist Italy use architecture as a language of power?",
+   "sub": "法西斯意大利如何把建筑当作权力语言？",
+   "model": "The regime invented a modern imperial classicism: Rome's Via dell'Impero (1932) cut through antiquity to stage the empire; new towns such as Littoria and Sabaudia reclaimed land; EUR (1938–42) and the Palazzo della Civiltà Italiana (1938–40) abstract the Roman arch into a square “Colosseum”. Yet rationalists such as Terragni (Casa del Fascio, Como, 1932–36) and Gardella used steel, glass and concrete for party, health and sports buildings—so totalitarian architecture was heterogeneous, not one style.",
+   "zh": "必写 heterogeneity：Terragni 的理性主义 vs EUR 的帝国古典，同属一个政权。",
+   "explain": "",
+   "id": "short-21",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "How did Soviet architecture change in the 1930s?",
+   "sub": "1930 年代苏联建筑发生了什么转向？",
+   "model": "After the avant-garde experiments of Vkhutemas (1920–27), the internationalist years of the revolution gave way to “Socialism in one country”. From the Palace of Soviets competition (1931; Iofan's 415 m tower with a Lenin statue, never built) to the Moscow Metro (Mayakovskaya, 1935–38), Lomonosov University (1949–53) and VDNKh, architecture adopted historicist, classical forms—Socialist Realism—to celebrate the state in stone and scale. The shift turned the avant-garde's social mission into a monumental national language.",
+   "zh": "转折词：avant-garde → Socialist Realism；对照：Tatlin/Narkomfin/Rusakov vs Palace of Soviets/Metro/莫大。",
+   "explain": "",
+   "id": "short-22",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "What does Nervi mean by “form-resistance”, and how does it appear in his buildings?",
+   "sub": "内尔维的“形态抗力”是什么？",
+   "model": "For Nervi, form must follow the path of forces: structure is not a hidden frame but the generator of architectural shape. Prefabricated reinforced concrete and ferrocemento let him build thin, ribbed surfaces at large span—the ribbed dome of the Palazzetto dello Sport (1958–60) and the sixteen mushroom-like pillars of the Palazzo del Lavoro (1959–61) are structural, spatial and aesthetic facts at once.",
+   "zh": "一句话：structure is not hidden or decorated—it is the form；与 Mies（骨架被玻璃包起来）形成对照。",
+   "explain": "",
+   "id": "short-23",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "How does Alvar Aalto represent an “organic” alternative to the machine aesthetic?",
+   "sub": "阿尔托如何代表“有机”现代性？",
+   "model": "Aalto draws on the Karelian farmhouse—a building that grows cell by cell—rather than on a single geometric diagram. His architecture responds to site, climate, light and the body with brick, timber and stone: Paimio's sun balconies and wave ceilings, Viipuri's circular skylights, Villa Mairea's courtyard and pool, and Baker House's serpentine brick slab whose saw-tooth ends give every room a view. Modernity for him is local, material and psychological, not only technical.",
+   "zh": "原卷 Q8 的楼（Baker House）正好当例子；不要写成“模仿自然”，要写 site / climate / material / body。",
+   "explain": "",
+   "id": "short-24",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Why is Brasília described as “modernity becoming a global phenomenon”?",
+   "sub": "为什么巴西利亚是“现代性成为全球现象”的标志？",
+   "model": "Brasília, planned by Lúcio Costa (Plano Piloto, 1957) and built with Oscar Niemeyer, turns the CIAM/Le Corbusier idea of a planned capital into the image of a new nation. Its cross-shaped plan—a monumental axis of government buildings and curved residential wings of superquadras—and Niemeyer's free curves (Cathedral, Congress, Alvorada) show modernism exported, nationalised and used for development. Built in 1957–60, it became the model of modernism as a state project beyond Europe and the USA.",
+   "zh": "采分点：Costa's Plano Piloto + Niemeyer's curves + 1957–60 state project；“exported + nationalised”。",
+   "explain": "",
+   "id": "short-25",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "How does Le Corbusier's postwar work (Ronchamp, Maisons Jaoul) differ from Villa Savoye?",
+   "sub": "战后柯布（朗香、若尔住宅）与萨伏伊有何不同？",
+   "model": "After 1945 Le Corbusier turned from the machine-age white box to rough material and sculptural form: Maisons Jaoul (1954–56) use brick and béton brut with vaults, and Ronchamp (1950–55) has thick curved walls, deep-set windows and a heavy, light-sculpted roof. The pilotis, ribbon windows and free planar plan of the 1920s yield to tactile surfaces, light and the body—though the idea of a promenade remains.",
+   "zh": "对比句：from “machine aesthetic / white box” to “sculptural, tactile, light”. 可供论述题结尾用。",
+   "explain": "",
+   "id": "short-26",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "“Modernity in architecture begins with Le Corbusier.” Discuss.",
+   "sub": "“现代性从柯布开始”——请讨论（对应原卷 Q1）。",
+   "model": "This statement is too narrow. Although Le Corbusier gave the new architecture its clearest formulation in Vers une architecture (1923) and the Five Points (1927), other themes place the beginning elsewhere: Piranesi and Ledoux shift architecture from fixed proportion to perception and form-as-function; Paxton's Crystal Palace and the engineers (Eiffel, Labrouste) industrialise construction; the Chicago School invents the commercial skeleton frame; the Bauhaus and Vkhutemas make architecture a social programme. Modernity is therefore polysignificant: it appears to begin at different moments depending on whether we observe language, technique, space or society.",
+   "zh": "Outline：① 立场：too narrow → ② 承认 LC（1923/五要点 examples）→ ③ 三个“更早的起点”各一句 → ④ 结论 polysignificant / different themes, different beginnings。",
+   "explain": "",
+   "id": "short-27",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Compare Piranesi and Ledoux as two ways out of classicism.",
+   "sub": "比较皮拉内西与勒杜：走出古典主义的两种方式。",
+   "model": "Piranesi dissolves the classical order from within: in the Carceri (1750) and Campo Marzio (1762) perspective and axial centrality collapse into movement, sensation and a decomposed, endless space—experience replaces the ideal view. Ledoux rebuilds order on a new basis: the Royal Saltworks at Arc-et-Senans (1774–79) and the Paris Barrières (1785–87) derive form from function, symbol and pure geometry, using light and shadow as architectural material. One is a crisis of perception, the other a utopian rationalism; together they mark the end of classicism.",
+   "zh": "Outline：Piranesi = sensism / loss of centre / image as theory；Ledoux = form=function/symbol/geometry / Enlightenment utopia；结论：both dismantle type & proportion, but one by dissolving, one by rebuilding。",
+   "explain": "",
+   "id": "short-28",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Compare Le Corbusier's and Mies's concepts of space.",
+   "sub": "比较柯布与密斯的空间观念。",
+   "model": "Le Corbusier's space is dynamic and programmed: the free plan, pilotis, roof garden and ramp organise a promenade through light and view (Villa Savoye, La Roche), with the machine as a model of precision. Mies's space is continuous and universal: “form is result, not aim”; the skeleton and glass skin free the plan, independent walls guide rather than enclose (Barcelona Pavilion), and space becomes a single measurable field (Crown Hall, Farnsworth). If LC designs the movement through space, Mies designs the field itself.",
+   "zh": "Outline：LC = five points / promenade / programme / light；Mies = skin+skeleton / universal space / almost nothing；结论：both free the plan, but one is motion and programme, the other stillness and field。",
+   "explain": "",
+   "id": "short-29",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Compare the Bauhaus and Vkhutemas as laboratories of modernity.",
+   "sub": "比较包豪斯与呼捷玛斯：现代性的两个实验室。",
+   "model": "Both were state art schools of the 1920s that turned the foundation course into a laboratory for a new architecture: Itten's Vorkurs at Weimar and Ladovsky's “Space” course at Vkhutemas trained perception through colour, material, volume and rhythm. The Bauhaus combined craft with industry (Gropius, Meyer, Mies; Dessau building, Törten, Breuer's furniture), while Vkhutemas pursued constructivism and the social condenser (Tatlin, Lissitzky, Melnikov's Rusakov, Ginzburg's Narkomfin). Both were ended by politics—the Bauhaus closed in 1933, the Soviet avant-garde under Socialist Realism.",
+   "zh": "Outline：common = foundation course + new pedagogy + art/society；difference = craft+industry (Germany) vs space+constructivism (USSR)；ending = Nazi closure 1933 / Stalinist turn。",
+   "explain": "",
+   "id": "short-30",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "How was architecture used as an instrument of the state in Fascist Italy and the USSR?",
+   "sub": "极权意大利与苏联如何把建筑当作国家工具？",
+   "model": "Both regimes used building to produce myth and consent, but with different aesthetics. Italy staged an imperial Roman continuity—Via dell'Impero, Littoria and Sabaudia, EUR and the square Colosseum—while allowing a rationalist wing (Terragni, Gardella) to work in concrete and glass. The USSR moved from the avant-garde's social condenser to Socialist Realism: the Palace of Soviets, the Metro, Lomonosov University and VDNKh turned state power into stone, gold and height. The comparison shows the heterogeneity of totalitarian architecture: politics was common, style was not.",
+   "zh": "Outline：common = myth / territory / consent；Italy = imperial classicism + rationalist heterogeneity；USSR = avant-garde → Socialist Realism；结论 heterogeneity。",
+   "explain": "",
+   "id": "short-31",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "How did Team X criticise CIAM and Le Corbusier's urban model?",
+   "sub": "Team X 如何批判 CIAM 与柯布的城市模型？",
+   "model": "CIAM's functional city—zoning, towers in the park, large scale and the master plan (Ville Contemporaine, Plan Voisin, later Brasília)—was accused of ignoring real life, identity and growth. Team X (the Smithsons, Candilis-Josic-Woods, van Eyck) proposed the cluster, the pedestrian deck and the mat-building: dense low networks of streets, courtyards and repeated cells that can change over time (Hauptstadt Berlin 1956–57; Free University Berlin 1964–73). It is a critique from inside modernism—not a rejection of modernity, but a demand that it be open, urban and human.",
+   "zh": "Outline：CIAM = zoning / tower in park / fixed master plan；Team X = cluster / deck / mat / growth / participation；结论：modernity critiqued from within → polysignificant。",
+   "explain": "",
+   "id": "short-32",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "What does Mies mean by 'less is more' and 'form is result, not aim'?",
+   "sub": "Mies 的“少就是多”：不是为少而少。",
+   "model": "For Mies, 'less is more' is not minimalism for its own sake: by reducing the means — a regular frame, a few columns, glass and precise proportions — the architecture lets material, light and space speak. 'Form is result, not aim' means form emerges from the task and construction rather than being imposed as a picture; Crown Hall, Farnsworth and Seagram all begin from the frame, not from a style.",
+   "zh": "采分点：减少手段（规则框架 / 少柱 / 玻璃 / 比例）→ 让材料、光、空间说话；“形式是结果”= 从任务与建造生成。例：Farnsworth / Crown Hall / Seagram。",
+   "explain": "",
+   "id": "short-33",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Why is Haus am Horn (1923) significant?",
+   "sub": "包豪斯第一展的样板房；别和德绍校舍混。",
+   "model": "Haus am Horn (Weimar, 1923, designed by Georg Muche) was the only built house of the Bauhaus's first exhibition. Its square plan with a central skylight, its rational kitchen (by Benita Koch-Otte) and standardised fittings demonstrated the Bauhaus programme of 'art and technology — a new unity' in a dwelling.",
+   "zh": "三个点：包豪斯首次展览唯一建成样本房；Georg Muche 设计（厨房 Benita Koch-Otte）；方形平面 + 中央天窗 + 标准构件 = “艺术与技术——新的统一”。",
+   "explain": "",
+   "id": "short-34",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "What is 'béton brut' and where does it appear in the course?",
+   "sub": "战后柯布的关键词：裸露的混凝土。",
+   "model": "Béton brut means raw, unworked concrete left visible as it came from the formwork, with the imprint of boards and construction shown rather than hidden. Le Corbusier's Maisons Jaoul (1954–56), with brick and Catalan vaults, and the Unité d'Habitation are the key examples; it marks the postwar return of material after the white machine aesthetic.",
+   "zh": "定义（模板痕迹裸露的混凝土）+ 例 Maisons Jaoul（砖 + 加泰罗尼亚拱）+ 意义：从“白色机器”回到材料。",
+   "explain": "",
+   "id": "short-35",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Compare Villa Tugendhat and the Barcelona Pavilion.",
+   "sub": "同一套语汇，一个是住宅，一个是宣言。",
+   "model": "Both are by Mies, both use a steel column grid, onyx/marble and glass, so their vocabulary is shared. But Tugendhat (Brno, 1928–30) is a house with clearly zoned functions — a semicircular dining area, a bounded living floor and private rooms — while the Barcelona Pavilion (1929) is a sequence of independent wall planes and pools with no rooms at all; one is a house, the other a spatial manifesto.",
+   "zh": "共同：钢柱 + onyx / 大理石 + 玻璃；差异：Tugendhat 有半圆餐区、明确分区与私密房间；Barcelona 是独立墙片 + 水池、“无房间”的流动空间。",
+   "explain": "",
+   "id": "short-36",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "What was CIAM, and what urban model did it promote?",
+   "sub": "CIAM 与现代主义城市的公式。",
+   "model": "CIAM (Congrès Internationaux d'Architecture Moderne, founded 1928) was the forum that codified modern urbanism: zoning, the functional city, rational housing and the master plan, with the tower-in-the-park as its image (Ville Contemporaine, Plan Voisin, later Brasília). Team X criticised CIAM from inside modernism for ignoring real life, identity and growth.",
+   "zh": "CIAM = 1928 成立；公式：功能分区 / 理性住宅 / 总图 / 塔楼在公园（Ville Contemporaine、Plan Voisin、巴西利亚）；被 Team X 从内部批判。",
+   "explain": "",
+   "id": "short-37",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Why is the 1931 Palace of Soviets competition a turning point in Soviet architecture?",
+   "sub": "1931：从先锋派到社会主义现实主义。",
+   "model": "The 1931 competition was won by Boris Iofan with a 415 m tower carrying a colossal Lenin statue — never built. It marked the shift from the avant-garde's social condenser (Rusakov, Narkomfin, Vkhutemas) to Socialist Realism: classical, monumental, state-centred. From here Soviet architecture spoke in stone and height rather than in communal programmes.",
+   "zh": "Iofan 415 m 塔（未建）；转折：先锋派 / 社会冷凝器 → 社会主义现实主义（古典、纪念性、国家中心）；之后是地铁、莫斯科大学、VDNKh。",
+   "explain": "",
+   "id": "short-38",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Why is the Seagram Building a turning point in the skyscraper?",
+   "sub": "密斯的摩天楼：把框架藏进“皮”里。",
+   "model": "Seagram (Mies van der Rohe with Philip Johnson, 1958) is a 38-storey bronze-toned steel and amber glass tower set back from Park Avenue to create a plaza. Mies hides the frame behind a precise curtain wall and a set-back base, turning the office block into a composition of proportion and skin rather than a stepped ziggurat.",
+   "zh": "38 层 + 古铜幕墙 + 后退广场；把结构藏在立面背后，以比例与“皮”取代退台；与早期芝加哥/装饰艺术摩天楼对比。",
+   "explain": "",
+   "id": "short-39",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "What is 'universal space' in Mies's Crown Hall?",
+   "sub": "无柱大跨 + 服务地下 = 通用空间。",
+   "model": "Crown Hall (1950–56) is a column-free hall of 36.6 × 67 m whose steel roof hangs from plate girders, with the service core below ground. Because the interior has no fixed columns or partitions, one clear span can serve teaching, studios and exhibitions — a space that accepts almost any use.",
+   "zh": "Crown Hall：36.6×67 m 无柱，钢板梁悬挂屋顶，服务置于地下；一个固定大跨容纳多种使用 → universal space。",
+   "explain": "",
+   "id": "short-40",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Why is the Galerie des Machines a landmark of modern structure?",
+   "sub": "结构即形式：115 m 三铰拱。",
+   "model": "The Galerie des Machines (Dutert and Contamin, 1889) spanned 115 m with three-hinged iron/steel arches, exposing the path of forces without a forest of columns. It showed that engineers, not only architects, could produce the monumental space of the modern exhibition.",
+   "zh": "1889 巴黎世博会机器馆：115 m 三铰拱、几乎无柱、受力可见；工程师成为大空间主角（与埃菲尔铁塔同年）。",
+   "explain": "",
+   "id": "short-41",
+   "cat": "short"
+  },
+  {
+   "type": "self",
+   "title": "Compare Villa La Roche and Villa Savoye.",
+   "sub": "La Roche 是试验，Savoye 是总结。",
+   "model": "Villa La Roche (1923–25) is an early laboratory of the five points: a ramp and a curved wall organise a free plan inside a fairly conventional urban villa. Villa Savoye (1928–31) is the complete statement: the whole house is lifted on pilotis, the ground is returned as a roof garden, ribbon windows wrap the façade and the ramp becomes a continuous promenade; La Roche tests the idea, Savoye sums it up.",
+   "zh": "La Roche：坡道 + 曲墙 + 自由平面，但外形仍是巴黎城市别墅；Savoye：整栋架空、屋顶花园、横向长窗、坡道 = 完整五要点宣言。",
+   "explain": "",
+   "id": "short-42",
+   "cat": "short"
+  }
+ ]
+}
