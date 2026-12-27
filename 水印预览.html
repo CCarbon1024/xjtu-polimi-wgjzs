@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>庞然大物 · 水印套件 | 外国建筑史 2</title>
+<meta name="description" content="外国建筑史 2 复习网站的「庞然大物」水印：斜向平铺水印层、2×2 朱文方印与横版标版，可现场调浓度、倾角与密度，并下载透明底 PNG。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/watermark.css">
+<style>
+:root{
+  --paper:#f2ecdf; --paper2:#f8f3e7; --card:#fffdf7; --ink:#211b14; --ink2:#3c3428;
+  --muted:#7b7060; --line:#e2d8c4; --line2:#cfc3ab; --red:#a32e1a; --red-d:#8a2614;
+  --red2:#c0503a; --gold:#a67a22; --teal:#1b6b63;
+  --shadow:0 1px 2px rgba(60,45,20,.05), 0 10px 30px rgba(60,45,20,.07);
+  --serif:Georgia,"Times New Roman","Songti SC","Noto Serif CJK SC",serif;
+  --sans:"Segoe UI","PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  --mono:Consolas,"SF Mono",Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6;
+  background-image:radial-gradient(rgba(120,95,50,.05) 1px, transparent 1px);background-size:22px 22px}
+a{color:inherit}
+img{display:block}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:#d3c6ad;border-radius:6px;border:2px solid var(--paper)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+code.k{font-family:var(--mono);font-size:12px;color:var(--red);background:rgba(163,46,26,.06);border:1px solid rgba(163,46,26,.16);padding:1px 5px;border-radius:2px}
+
+/* ---------- top ---------- */
+header.top{position:sticky;top:0;z-index:50;background:rgba(242,236,223,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{max-width:1100px;margin:0 auto;padding:11px 24px;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;white-space:nowrap}
+.brand b{font-family:var(--serif);font-size:18px;font-weight:400;letter-spacing:.03em}
+.brand span{font-size:10.5px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+.nav{margin-left:auto;display:flex;gap:20px;align-items:center}
+.nav a{font-size:13px;color:var(--ink2);text-decoration:none;padding:3px 0;border-bottom:1.5px solid transparent;transition:.15s;white-space:nowrap}
+.nav a:hover{color:var(--red);border-bottom-color:var(--red)}
+
+/* ---------- hero ---------- */
+.hero{border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(255,253,247,.55),rgba(242,236,223,0))}
+.heroin{padding-block:48px 40px}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.4vw,68px);line-height:1.05;margin:14px 0 0;letter-spacing:.02em}
+h1 .h1row{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+h1 .sealinline{--prdw-seal-size:62px}
+h1 small{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(16px,1.6vw,20px);color:var(--ink2);letter-spacing:.05em;margin-top:12px;line-height:1.5}
+.lead{font-size:14.3px;color:var(--muted);line-height:1.85;max-width:66ch;margin:16px 0 0}
+.lead b{color:var(--ink2);font-weight:600}
+.kitmeta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.kitmeta span{font-size:12px;border:1px solid var(--line2);background:var(--card);padding:4px 11px;border-radius:2px;color:var(--ink2);letter-spacing:.02em}
+.kitmeta span b{font-family:var(--serif);color:var(--red);font-weight:400}
+.cta{display:flex;gap:11px;margin-top:22px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 19px;border-radius:2px;text-decoration:none;font-size:13.5px;letter-spacing:.02em;border:1px solid var(--red);transition:.18s;cursor:pointer;font-family:inherit;background:none}
+.btn.pri{background:var(--red);color:#fff6ec}
+.btn.pri:hover{background:var(--red-d);border-color:var(--red-d)}
+.btn.gh{border-color:var(--line2);color:var(--ink);background:rgba(255,253,247,.5)}
+.btn.gh:hover{border-color:var(--red);color:var(--red)}
+
+/* ---------- tuner ---------- */
+.tune{margin-top:26px;background:var(--card);border:1px solid var(--line2);border-left:3px solid var(--red);border-radius:3px;padding:16px 22px 14px;box-shadow:var(--shadow)}
+.tunehd{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px dashed var(--line);padding-bottom:9px;margin-bottom:12px}
+.tunehd b{font-family:var(--serif);font-weight:400;font-size:18px;letter-spacing:.03em}
+.tunehd span{font-size:12px;color:var(--muted)}
+.tunegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 26px}
+.ctl{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 10px}
+.ctl .ctll{grid-column:1 / -1;font-size:12px;color:var(--ink2);letter-spacing:.02em}
+.ctl .ctll em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--muted);margin-left:6px}
+.ctl input[type=range]{width:100%;margin:0;accent-color:var(--red);height:22px;cursor:pointer}
+.ctl output{font-family:var(--serif);font-size:15px;color:var(--red);min-width:48px;text-align:right;letter-spacing:.02em}
+.tuneft{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.mini{font:inherit;font-size:12px;color:var(--ink2);background:var(--paper2);border:1px solid var(--line2);padding:4px 12px;border-radius:999px;cursor:pointer;transition:.15s}
+.mini:hover{border-color:var(--red);color:var(--red)}
+.tuneft .hint{font-size:11.5px;color:var(--muted);margin-left:auto}
+
+/* ---------- sections ---------- */
+section{padding:42px 0 6px;scroll-margin-top:70px}
+.sechead{display:flex;align-items:baseline;gap:13px;border-bottom:1px solid var(--line2);padding-bottom:10px;margin-bottom:18px}
+.sechead .no{font-family:var(--serif);font-size:13.5px;color:var(--red);letter-spacing:.06em}
+.sechead h2{font-family:var(--serif);font-weight:400;font-size:25px;margin:0;letter-spacing:.02em}
+.sechead .en{margin-left:auto;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.secintro{font-size:13.5px;color:var(--muted);line-height:1.82;margin:0 0 18px;max-width:960px}
+.secintro b{color:var(--ink2);font-weight:600}
+
+/* ---------- 01 swatches ---------- */
+.swatches{display:grid;grid-template-columns:1.12fr .88fr;gap:16px}
+.swatch{border:1px solid var(--line);border-radius:3px;background:var(--card);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(60,45,20,.04)}
+.swatch .canvas{position:relative;overflow:hidden}
+.swatch .canvas.raw{display:flex;align-items:center;justify-content:center;background:var(--paper2);padding:20px 14px;height:392px}
+.swatch .canvas.raw img{width:100%;max-width:520px;height:auto}
+.swatch .cap{padding:9px 13px;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;line-height:1.5}
+.swatch .cap code{font-family:var(--mono);font-size:11px;color:var(--ink2)}
+.sstack{display:grid;grid-template-rows:1fr 1fr;gap:16px}
+.swatch .canvas.demo{flex:1;min-height:164px;background:var(--paper2)}
+.swatch .canvas.photo{flex:1;min-height:164px;background:#2a241b url("mock_assets/barcelona.jpg") center/cover no-repeat}
+.swatch .canvas.demo::before,.swatch .canvas.photo::before{
+  content:"";position:absolute;left:50%;top:50%;width:420%;height:420%;margin:-210% 0 0 -210%;
+  background:url("assets/watermark-tile.svg") 0 0 / var(--prdw-tile) auto repeat;
+  transform:rotate(var(--prdw-angle));opacity:var(--prdw-opacity);mix-blend-mode:multiply;pointer-events:none;
+}
+.swatch .canvas.demo::after{/* 纸面细斑点，模拟站点底纹 */
+  content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(120,95,50,.09) 1px, transparent 1px);background-size:22px 22px;pointer-events:none;
+}
+
+/* ---------- 02 seal ---------- */
+.sealgrid{display:grid;grid-template-columns:.92fr 1.08fr;gap:22px;align-items:stretch}
+.sealstage{border:1px solid var(--line);border-radius:3px;background:var(--card);padding:22px 18px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;box-shadow:var(--shadow);
+  background-image:radial-gradient(rgba(120,95,50,.055) 1px, transparent 1px);background-size:22px 22px}
+.sealstage .bigseal{width:250px;height:250px;background:url("assets/watermark-seal.svg") center/contain no-repeat;transform:rotate(-4deg)}
+.sealsizes{display:flex;align-items:flex-end;gap:26px;padding-top:6px}
+.sealsizes figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:7px}
+.sealsizes i{display:block;background:url("assets/watermark-seal.svg") center/contain no-repeat;transform:rotate(-4deg)}
+.sealsizes figcaption{font-size:11px;color:var(--muted);letter-spacing:.03em}
+.specsheet{border:1px solid var(--line);border-radius:3px;background:var(--card);padding:6px 20px;display:flex;flex-direction:column;justify-content:center}
+.spec{display:grid;grid-template-columns:74px 1fr;gap:8px 14px;margin:0;padding:11px 0;border-bottom:1px dashed var(--line);font-size:13px;align-items:baseline}
+.spec:last-child{border-bottom:none}
+.spec dt{font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:600}
+.spec dd{margin:0;color:var(--ink2);line-height:1.65}
+.spec dd small{display:block;color:var(--muted);font-size:11.5px;margin-top:2px}
+
+/* ---------- 03 lockup ---------- */
+.lockstage{border:1px solid var(--line);border-radius:3px;background:var(--card);padding:30px 28px 24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:16px;background-image:radial-gradient(rgba(120,95,50,.05) 1px, transparent 1px);background-size:22px 22px}
+.lockstage .lockrow{display:flex;align-items:center;justify-content:center;gap:44px;flex-wrap:wrap}
+.lockstage img.solo{width:620px;max-width:100%;height:auto}
+.lockstage .lockcap{font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;border-top:1px dashed var(--line);padding-top:11px;flex-wrap:wrap}
+.lockstage .lockcap code{font-family:var(--mono);font-size:11px;color:var(--ink2)}
+
+/* ---------- 04 params ---------- */
+.paramtable{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:3px;overflow:hidden;font-size:13px}
+.paramtable th{font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);text-align:left;font-weight:600;padding:11px 15px;border-bottom:1px solid var(--line);background:var(--paper2)}
+.paramtable td{padding:10px 15px;border-bottom:1px dashed var(--line);vertical-align:top;color:var(--ink2);line-height:1.65}
+.paramtable tr:last-child td{border-bottom:none}
+.paramtable td:first-child{white-space:nowrap}
+.paramtable td code{font-family:var(--mono);font-size:11.8px;color:var(--red)}
+.paramtable td:nth-child(2){white-space:nowrap;font-family:var(--mono);font-size:11.8px;color:var(--ink2)}
+.paramtable td:nth-child(3){color:var(--muted)}
+.codewrap{margin-top:16px;background:#221c15;color:#f1e8d8;border-radius:3px;padding:16px 20px;overflow-x:auto;box-shadow:var(--shadow)}
+.codewrap pre{margin:0;font-family:var(--mono);font-size:12.3px;line-height:1.75}
+.codewrap .c{color:#a99b84}
+.codewrap .t{color:#e7b06a}
+.codewrap .a{color:#e0795f}
+.codewrap .v{color:#f3ddb2}
+.codewrap .s{color:#9ec8a8}
+
+/* ---------- 05 files ---------- */
+.files{border:1px solid var(--line);background:var(--paper2);border-radius:2px;padding:4px 16px}
+.filerow{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px dashed var(--line);font-size:12.6px;color:var(--muted);line-height:1.65}
+.filerow:last-child{border-bottom:none}
+.filerow code{font-family:var(--mono);font-size:11.8px;color:var(--red);flex:none;min-width:220px}
+.filerow span{flex:1}
+.filerow .lnk{flex:none;display:flex;gap:9px;white-space:nowrap}
+.filerow .lnk a{color:var(--red);text-decoration:none;font-size:11.8px;border-bottom:1px solid rgba(163,46,26,.3)}
+.filerow .lnk a:hover{border-bottom-color:var(--red)}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0 34px;font-size:12px;color:var(--muted);letter-spacing:.03em}
+.footin{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+.footbrand{display:flex;align-items:center;gap:12px}
+.footin b{font-family:var(--serif);font-weight:400;color:var(--ink2);font-size:13px}
+.footin a{color:var(--red);text-decoration:none;border-bottom:1px solid rgba(163,46,26,.3)}
+
+/* ---------- responsive ---------- */
+@media(max-width:980px){
+  .swatches{grid-template-columns:1fr}
+  .swatch .canvas.raw{height:340px}
+  .sealgrid{grid-template-columns:1fr}
+  .tunegrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  .wrap{padding:0 18px}
+  .topin{padding:9px 18px;gap:12px}
+  .nav{gap:13px;overflow-x:auto;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{font-size:12px}
+  .brand span{display:none}
+  .tunegrid{grid-template-columns:1fr}
+  .tuneft .hint{width:100%;margin-left:0}
+  .sechead{flex-wrap:wrap}
+  .sechead .en{margin-left:0;flex-basis:100%}
+  .filerow{flex-wrap:wrap;gap:4px 12px}
+  .filerow code{min-width:0;flex-basis:100%}
+  .paramtable{display:block;overflow-x:auto}
+  .heroin{padding-block:34px 30px}
+  .lockstage{padding:22px 16px 18px}
+  .sealstage .bigseal{width:200px;height:200px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="topin">
+    <a class="brand" href="index.html"><b>外国建筑史 2 · 水印</b><span>Watermark Kit</span></a>
+    <nav class="nav">
+      <a href="#tile">平铺</a>
+      <a href="#seal">印章</a>
+      <a href="#lockup">标版</a>
+      <a href="#params">参数</a>
+      <a href="#files">文件</a>
+      <a href="index.html">← 返回首页</a>
+    </nav>
+  </div>
+</header>
+
+<header class="hero">
+  <div class="wrap heroin">
+    <div class="eyebrow">Watermark Kit · PANG RAN DA WU</div>
+    <h1>
+      <span class="h1row">庞然大物<i class="prdw-seal sealinline" title="庞然大物 · 朱文方印" aria-hidden="true"></i></span>
+      <small>平铺 · 印章 · 标版 —— 给复习网站的一套水印</small>
+    </h1>
+    <p class="lead">164 道题、20 讲、1767 页 PPT 原文——这个站本身就是一个<b>庞然大物</b>。水印取这四个字做成两种形态：一层斜向平铺的朱砂字，已挂到全站 <b>27 个页面</b>；一枚 2×2 朱文方印，盖在页脚、封面与图片上。你现在看到的这一页就带着它，拖动下面的滑杆，本页与样例会一起变化。</p>
+    <div class="kitmeta">
+      <span>全站挂载 <b>27</b> 页</span>
+      <span>默认 <b>9%</b> · <b>−24°</b> · <b>420px</b></span>
+      <span>纯 CSS · <b>零依赖</b></span>
+      <span>字形已<b>转曲</b> · 不挑字体</span>
+    </div>
+    <div class="cta">
+      <a class="btn pri" href="assets/watermark-seal.png" download>下载印章 PNG（800×800）</a>
+      <a class="btn gh" href="assets/watermark-tile.png" download>下载平铺砖 PNG（1120×640）</a>
+      <a class="btn gh" href="assets/watermark-lockup.png" download>下载标版 PNG</a>
+    </div>
+
+    <div class="tune" id="tune">
+      <div class="tunehd">
+        <b>现场调参</b>
+        <span>三个旋钮对应全站水印的三个 CSS 变量，改动实时生效——满意后把数值抄进 <code class="k">:root</code> 即可。</span>
+      </div>
+      <div class="tunegrid">
+        <label class="ctl">
+          <span class="ctll">浓度<em>--prdw-opacity</em></span>
+          <input type="range" id="sOp" min="0" max="0.2" step="0.005" value="0.09" aria-label="水印浓度">
+          <output id="oOp">9%</output>
+        </label>
+        <label class="ctl">
+          <span class="ctll">倾角<em>--prdw-angle</em></span>
+          <input type="range" id="sAng" min="-45" max="0" step="1" value="-24" aria-label="水印倾角">
+          <output id="oAng">−24°</output>
+        </label>
+        <label class="ctl">
+          <span class="ctll">砖宽<em>--prdw-tile</em></span>
+          <input type="range" id="sTile" min="280" max="640" step="10" value="420" aria-label="平铺砖宽度">
+          <output id="oTile">420px</output>
+        </label>
+      </div>
+      <div class="tuneft">
+        <button class="mini" id="btnReset" type="button">恢复默认</button>
+        <button class="mini" id="btnToggle" type="button">隐藏水印</button>
+        <span class="hint">提示：浓度超过 14% 开始压正文；θ = 0 即水平铺排。</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ 01 平铺 ============ -->
+  <section id="tile">
+    <div class="sechead"><span class="no">01</span><h2>平铺水印</h2><span class="en">Tiled Layer · Seamless Tile</span></div>
+    <p class="secintro">一块 <b>560 × 320</b> 的透明砖：四个大字（华文中宋，已转曲）＋ 一条细线菱标 ＋ 一行拼音。CSS 里以 420px 宽铺满一层固定在视口上的方形层，绕中心旋转 −24°；<code class="k">mix-blend-mode: multiply</code> 让它在纸色上像印泥渗进纸里，在深色照片上自动“沉”下去，不弄脏配图。整层 <code class="k">pointer-events: none</code>、<code class="k">z-index: 9999</code>，点击、划选、答题、放大看图都不受影响。</p>
+    <div class="swatches">
+      <div class="swatch">
+        <div class="canvas raw"><img src="assets/watermark-tile.svg" alt="庞然大物平铺水印原砖"></div>
+        <div class="cap"><span><code>watermark-tile.svg</code> 原砖 · 560×320 · 透明底</span><span>100% 原色</span></div>
+      </div>
+      <div class="sstack">
+        <div class="swatch">
+          <div class="canvas demo"></div>
+          <div class="cap"><span>纸面应用 · 站点纸色上</span><span>随滑杆变化</span></div>
+        </div>
+        <div class="swatch">
+          <div class="canvas photo"></div>
+          <div class="cap"><span>照片应用 · 深色处自动让位</span><span>随滑杆变化</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 印章 ============ -->
+  <section id="seal">
+    <div class="sechead"><span class="no">02</span><h2>朱文方印</h2><span class="en">Seal · 2 × 2 · Right to Left</span></div>
+    <p class="secintro">朱文方印，2×2 排布。传统印章自右向左、自上而下读：右列「庞然」，左列「大物」。外框 8px 圆角、内衬 1.8px 细线，字取<b>华文楷体</b>并已转曲。站点首页页脚已盖一枚 42px 小印；放到封面、扉页或照片角上时，建议 96–260px、微微倾斜 −4°。</p>
+    <div class="sealgrid">
+      <div class="sealstage">
+        <span class="bigseal" role="img" aria-label="庞然大物 朱文方印"></span>
+        <div class="sealsizes">
+          <figure><i style="width:96px;height:96px"></i><figcaption>96px</figcaption></figure>
+          <figure><i style="width:56px;height:56px"></i><figcaption>56px</figcaption></figure>
+          <figure><i style="width:28px;height:28px"></i><figcaption>28px</figcaption></figure>
+        </div>
+      </div>
+      <div class="specsheet">
+        <dl class="spec">
+          <dt>形制</dt><dd>朱文方印 · 圆角外框 + 内细线<small>200 × 200 网格；外框 8，内线 1.8</small></dd>
+          <dt>读序</dt><dd>右列 庞 → 然　·　左列 大 → 物<small>自右向左、自上而下，与古籍钤印一致</small></dd>
+          <dt>字体</dt><dd>华文楷体，字形已转为路径<small>不依赖访客本机字体，任何设备同一副面孔</small></dd>
+          <dt>印色</dt><dd><code class="k">#a32e1a</code> 站点朱砂红<small>与首页 --red、favicon、按钮同一色值</small></dd>
+          <dt>调用</dt><dd><code class="k">&lt;i class="prdw-seal" style="--prdw-seal-size:42px"&gt;&lt;/i&gt;</code><small>默认 54px，可用 --prdw-seal-size 改尺寸</small></dd>
+          <dt>导出</dt><dd><code>watermark-seal.png</code> · 800 × 800 · 透明底<small>可直接压在照片、Word、PPT、PDF 上</small></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 标版 ============ -->
+  <section id="lockup">
+    <div class="sechead"><span class="no">03</span><h2>横版标版</h2><span class="en">Horizontal Lockup</span></div>
+    <p class="secintro">印章、大字与拼音横排成一条，用于页眉、文档封面、PDF 落款或幻灯片角标。比例 620 : 164，右侧细线是留给版面呼吸的延长线，裁掉也不伤识别。页面里用 <code class="k">&lt;span class="prdw-lockup" style="--prdw-lockup-w:360px"&gt;&lt;/span&gt;</code> 即可取用。</p>
+    <div class="lockstage">
+      <div class="lockrow">
+        <img class="solo" src="assets/watermark-lockup.svg" alt="庞然大物横版标版：朱文方印 + 大字 + 拼音">
+        <span class="prdw-lockup" style="--prdw-lockup-w:300px" role="img" aria-label="横版标版缩略示例"></span>
+      </div>
+      <div class="lockcap"><span><code>watermark-lockup.svg</code> · 620 × 164 · 透明底</span><span>左：原大 620px　右：--prdw-lockup-w: 300px 缩放示例</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 04 参数 ============ -->
+  <section id="params">
+    <div class="sechead"><span class="no">04</span><h2>参数与接入</h2><span class="en">Variables &amp; Install</span></div>
+    <p class="secintro">全站只引用一个样式表；所有旋钮都是 CSS 变量，写在 <code class="k">:root</code> 里改全站，写在单个页面的 <code class="k">&lt;style&gt;</code> 里改单页。不需要 JS，离线、<code class="k">file://</code> 直接打开同样生效。</p>
+    <table class="paramtable">
+      <thead><tr><th>变量 / 开关</th><th>默认</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td><code>--prdw-opacity</code></td><td>.09</td><td>平铺层浓度。建议 0.07–0.11；超过 0.14 开始压正文。</td></tr>
+        <tr><td><code>--prdw-angle</code></td><td>-24deg</td><td>平铺倾角。0 即水平，-30 更斜、更有“斜纹纸”感。</td></tr>
+        <tr><td><code>--prdw-tile</code></td><td>420px</td><td>单块砖的平铺宽度（高度等比）。小屏（≤720px）自动降到 300px。</td></tr>
+        <tr><td><code>--prdw-seal-size</code></td><td>54px</td><td>印章边长，写在 <code>.prdw-seal</code> 元素上即可局部覆盖。</td></tr>
+        <tr><td><code>--prdw-lockup-w</code></td><td>320px</td><td>横版标版宽度，写在 <code>.prdw-lockup</code> 元素上。</td></tr>
+        <tr><td><code>data-prdw="off"</code></td><td>—</td><td>加在 <code>&lt;html&gt;</code> 上：本页关闭平铺水印（印章、标版不受影响）。</td></tr>
+        <tr><td><code>@media print</code></td><td>×0.7</td><td>打印时平铺层自动再淡三成，A4 纸上不抢墨。</td></tr>
+      </tbody>
+    </table>
+    <div class="codewrap"><pre><span class="c">&lt;!-- 1. 任意页面 &lt;head&gt; 末尾加一行（全站 27 页已挂好） --&gt;</span>
+&lt;<span class="t">link</span> <span class="a">rel</span>=<span class="v">"stylesheet"</span> <span class="a">href</span>=<span class="v">"assets/watermark.css"</span>&gt;        <span class="c">&lt;!-- 根目录页面 --&gt;</span>
+&lt;<span class="t">link</span> <span class="a">rel</span>=<span class="v">"stylesheet"</span> <span class="a">href</span>=<span class="v">"../assets/watermark.css"</span>&gt;     <span class="c">&lt;!-- PPT逐页双语讲解/ 下页面 --&gt;</span>
+
+<span class="c">&lt;!-- 2. 想改全站观感：在 watermark.css 的 :root 里改 --&gt;</span>
+<span class="s">:root</span>{ <span class="a">--prdw-opacity</span>: .08; <span class="a">--prdw-angle</span>: -24deg; <span class="a">--prdw-tile</span>: 440px }
+
+<span class="c">&lt;!-- 3. 只调某一页，或临时关掉 --&gt;</span>
+&lt;<span class="t">style</span>&gt;<span class="s">:root</span>{ <span class="a">--prdw-tile</span>: 520px }&lt;/<span class="t">style</span>&gt;        <span class="c">/* 单页放宽 */</span>
+&lt;<span class="t">html</span> <span class="a">lang</span>=<span class="v">"zh-CN"</span> <span class="a">data-prdw</span>=<span class="v">"off"</span>&gt;            <span class="c">&lt;!-- 单页关闭 --&gt;</span>
+
+<span class="c">&lt;!-- 4. 盖印章 / 放标版 --&gt;</span>
+&lt;<span class="t">i</span> <span class="a">class</span>=<span class="v">"prdw-seal"</span> <span class="a">style</span>=<span class="v">"--prdw-seal-size:42px"</span>&gt;&lt;/<span class="t">i</span>&gt;
+&lt;<span class="t">span</span> <span class="a">class</span>=<span class="v">"prdw-lockup"</span> <span class="a">style</span>=<span class="v">"--prdw-lockup-w:360px"</span>&gt;&lt;/<span class="t">span</span>&gt;</pre></div>
+  </section>
+
+  <!-- ============ 05 文件 ============ -->
+  <section id="files">
+    <div class="sechead"><span class="no">05</span><h2>文件清单</h2><span class="en">Files</span></div>
+    <p class="secintro">矢量稿从系统字体取字形转曲后生成，源码在 <code class="k">tools/build_watermark.py</code>；想换字、换字体、换印色，改脚本重跑即可。PNG 都是透明底、按 2–4 倍导出，可直接盖在图片与文档上。</p>
+    <div class="files">
+      <div class="filerow"><code>assets/watermark.css</code><span>平铺水印层 + 印章 + 标版样式，全站 27 个页面共用这一份。</span><span class="lnk"><a href="assets/watermark.css" target="_blank">查看</a></span></div>
+      <div class="filerow"><code>assets/watermark-tile.svg / .png</code><span>平铺砖：560×320 矢量 / 1120×640 透明 PNG。</span><span class="lnk"><a href="assets/watermark-tile.svg" target="_blank">SVG</a><a href="assets/watermark-tile.png" download>PNG</a></span></div>
+      <div class="filerow"><code>assets/watermark-seal.svg / .png</code><span>朱文方印：200×200 矢量 / 800×800 透明 PNG。</span><span class="lnk"><a href="assets/watermark-seal.svg" target="_blank">SVG</a><a href="assets/watermark-seal.png" download>PNG</a></span></div>
+      <div class="filerow"><code>assets/watermark-lockup.svg / .png</code><span>横版标版：620×164 矢量 / 1240×328 透明 PNG。</span><span class="lnk"><a href="assets/watermark-lockup.svg" target="_blank">SVG</a><a href="assets/watermark-lockup.png" download>PNG</a></span></div>
+      <div class="filerow"><code>tools/build_watermark.py</code><span>生成脚本：从华文中宋 / 华文楷体 / Georgia 取字形转路径，重跑即可重新出图。</span></div>
+      <div class="filerow"><code>水印预览.html</code><span>本页：规范、样例与现场调参。</span></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footin">
+    <span class="footbrand"><i class="prdw-seal" style="--prdw-seal-size:42px" title="庞然大物 · 水印" aria-hidden="true"></i><span><b>庞然大物 · 水印套件</b> — 外国建筑史 2 复习网站 · 纯 CSS · 零依赖</span></span>
+    <span><a href="index.html">← 返回首页</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var $ = function(id){ return document.getElementById(id); };
+  var cs = getComputedStyle(root);
+  function num(v, fb){ var n = parseFloat(v); return isNaN(n) ? fb : n; }
+  var DEF = {
+    op:   num(cs.getPropertyValue('--prdw-opacity'), 0.09),
+    ang:  num(cs.getPropertyValue('--prdw-angle'), -24),
+    tile: num(cs.getPropertyValue('--prdw-tile'), 420)
+  };
+  var S = { op: DEF.op, ang: DEF.ang, tile: DEF.tile, off: false };
+  var sOp = $('sOp'), sAng = $('sAng'), sTile = $('sTile');
+
+  function fmtPct(v){ return (+(v * 100).toFixed(1)) + '%'; }
+  function paint(){
+    root.style.setProperty('--prdw-opacity', S.op.toFixed(3));
+    root.style.setProperty('--prdw-angle', S.ang + 'deg');
+    root.style.setProperty('--prdw-tile', S.tile + 'px');
+    $('oOp').textContent = fmtPct(S.op);
+    $('oAng').textContent = (S.ang < 0 ? '−' + Math.abs(S.ang) : S.ang) + '°';
+    $('oTile').textContent = S.tile + 'px';
+    sOp.value = S.op; sAng.value = S.ang; sTile.value = S.tile;
+  }
+  function setOff(off){
+    S.off = off;
+    if (off) { root.setAttribute('data-prdw', 'off'); $('btnToggle').textContent = '显示水印'; }
+    else { root.removeAttribute('data-prdw'); $('btnToggle').textContent = '隐藏水印'; }
+  }
+  sOp.addEventListener('input', function(){ S.op = parseFloat(this.value); paint(); });
+  sAng.addEventListener('input', function(){ S.ang = parseInt(this.value, 10); paint(); });
+  sTile.addEventListener('input', function(){ S.tile = parseInt(this.value, 10); paint(); });
+  $('btnReset').addEventListener('click', function(){
+    S.op = DEF.op; S.ang = DEF.ang; S.tile = DEF.tile;
+    setOff(false);
+    paint();
+  });
+  $('btnToggle').addEventListener('click', function(){ setOff(!S.off); });
+  paint();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+/* ==========================================================================
+   庞然大物 · 全站水印  PANG RAN DA WU · WATERMARK KIT
+   --------------------------------------------------------------------------
+   用法：在页面 <head> 末尾加一行即可（已在全站 27 个页面挂好）
+     <link rel="stylesheet" href="assets/watermark.css">        （根目录页面）
+     <link rel="stylesheet" href="../assets/watermark.css">     （PPT逐页双语讲解/ 下页面）
+
+   可调参数（覆盖 :root 或任意元素上的同名变量即可，预览页可现场拖动调节）
+     --prdw-opacity   水印浓度        默认 .09
+     --prdw-angle     平铺倾角        默认 -24deg
+     --prdw-tile      平铺砖宽度      默认 420px
+
+   单页关闭：<html data-prdw="off">   或直接删掉那一行 <link>
+   印章：    <i class="prdw-seal" style="--prdw-seal-size:40px"></i>
+   横版标版：<span class="prdw-lockup" style="--prdw-lockup-w:320px"></span>
+   ========================================================================== */
+
+:root{
+  --prdw-opacity:.09;
+  --prdw-angle:-24deg;
+  --prdw-tile:420px;
+}
+
+/* ---------- 1. 平铺水印层：固定在视口之上、不挡点击 ---------- */
+body::after{
+  content:"";
+  position:fixed;
+  left:50%; top:50%;
+  width:150vmax; height:150vmax;
+  margin:-75vmax 0 0 -75vmax;
+  transform:rotate(var(--prdw-angle));
+  background:url("watermark-tile.svg") 0 0 / var(--prdw-tile) auto repeat;
+  opacity:var(--prdw-opacity);
+  mix-blend-mode:multiply;
+  pointer-events:none;
+  -webkit-user-select:none; user-select:none;
+  z-index:9999;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+html[data-prdw="off"] body::after{display:none!important}
+
+/* ---------- 2. 印章 ---------- */
+.prdw-seal{
+  display:inline-block;
+  flex:none;
+  width:var(--prdw-seal-size,54px);
+  height:var(--prdw-seal-size,54px);
+  background:url("watermark-seal.svg") center/contain no-repeat;
+  transform:rotate(-4deg);
+  vertical-align:middle;
+  pointer-events:none;
+}
+
+/* ---------- 3. 横版标版（印章 + 大字 + 拼音） ---------- */
+.prdw-lockup{
+  display:inline-block;
+  vertical-align:middle;
+  width:var(--prdw-lockup-w,320px);
+  aspect-ratio:620/164;
+  background:url("watermark-lockup.svg") left center/contain no-repeat;
+  pointer-events:none;
+}
+
+/* ---------- 4. 小屏：砖略缩小，保持可读但不压字 ---------- */
+@media (max-width:720px){
+  :root{ --prdw-tile:300px; }
+}
+
+/* ---------- 5. 打印：纸面留一层更淡的水印 ---------- */
+@media print{
+  body::after{
+    position:fixed;
+    opacity:calc(var(--prdw-opacity) * .7);
+  }
+}
+
+/* ---------- 6. 减少动态 / 高对比偏好下保持静态 ---------- */
+@media (prefers-contrast:more){
+  body::after{opacity:calc(var(--prdw-opacity) * .6)}
+}
