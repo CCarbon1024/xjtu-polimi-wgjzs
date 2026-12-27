@@ -20,6 +20,7 @@ nav.top b{font-family:Georgia,"Times New Roman",serif;font-size:13.5px;letter-sp
 nav.top a{font-size:12.5px;color:var(--muted);text-decoration:none;letter-spacing:.02em}
 nav.top a:hover{color:var(--red)}
 nav.top .sp{flex:1}
+
 nav.top .switch{display:flex;gap:6px}
 nav.top .switch a{border:1px solid var(--line);padding:2px 9px;border-radius:99px;background:var(--paper2)}
 nav.top .switch a.off{opacity:.35;pointer-events:none}
@@ -173,3 +174,7 @@ body.quizmode .qcard .qbody{background:#fbf7ee}
 body.quizmode .qhint{display:block}
 @media (max-width:860px){.qgrid{grid-template-columns:1fr}}
 @media print{.qcard{break-inside:avoid}}
+
+/* deep links from handbooks (building name -> slide page) */
+.page:target{border-color:var(--red);box-shadow:0 0 0 2px rgba(168,57,42,.25),0 10px 26px rgba(0,0,0,.07)}
+@media print{.page:target{box-shadow:none;border-color:var(--line)}}

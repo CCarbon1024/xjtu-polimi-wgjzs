@@ -193,13 +193,99 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 .bridge{font-size:13px;color:var(--muted);margin:18px 0 2px}
 @media(max-width:760px){.defs{grid-template-columns:1fr}}
 @media print{.defs{grid-template-columns:1fr 1fr!important;gap:8px}.def{padding:8px 10px}.def .en{font-size:8.2pt}.def .zh{font-size:7.6pt}.def .term{font-size:11pt}.sa{padding:8px 10px;margin:7px 0}.sa .q{font-size:10.5pt}.sa .a{font-size:8.6pt;line-height:1.45}.sa .zhans{font-size:7.8pt}.outline{font-size:8.8pt}}
+
+/* ===== 搜索（本页） ===== */
+/* ===== 本页搜索 Search ===== */
+nav.top a.navsearch{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--paper2);border-radius:99px;padding:1px 9px 1px 11px;font-size:12px;color:var(--ink);margin-right:4px;line-height:1.7}
+nav.top a.navsearch:hover{border-color:var(--red);color:var(--red)}
+nav.top kbd,.sfab kbd,.sfoot kbd,.sclose{font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:10px;line-height:1.5;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;background:#fff;color:var(--muted)}
+.sfab{position:fixed;right:22px;bottom:22px;z-index:90;display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(0,0,0,.06);background:var(--red);color:#fffdf8;border-radius:99px;padding:9px 15px 9px 13px;font:inherit;font-size:13px;letter-spacing:.03em;cursor:pointer;box-shadow:0 8px 24px rgba(90,35,20,.28);transition:background .15s,transform .15s}
+.sfab:hover{background:#8d2f22;transform:translateY(-1px)}
+.sfab svg{flex:none}
+.sfab kbd{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.38);color:#fff}
+.smodal{position:fixed;inset:0;z-index:300;display:none;padding:7vh 16px 24px;background:rgba(30,22,14,.46);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);overflow:auto}
+.smodal.on{display:block}
+.sbox{max-width:790px;margin:0 auto;background:var(--paper2);border:1px solid var(--line);border-radius:12px;box-shadow:0 24px 70px rgba(25,16,8,.32);overflow:hidden;display:flex;flex-direction:column;animation:sin .16s ease}
+@keyframes sin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.sbar{display:flex;align-items:center;gap:10px;padding:11px 14px;background:#fff;border-bottom:1px solid var(--line)}
+.sbar .sic{flex:none;color:var(--red);display:flex}
+#sinput{flex:1;min-width:0;border:none;outline:none;background:transparent;font:inherit;font-size:16px;color:var(--ink);padding:3px 2px;letter-spacing:.01em}
+#sinput::placeholder{color:#a79d8e;font-size:13.5px}
+#sinput::-webkit-search-cancel-button{-webkit-appearance:none}
+.sclose{flex:none;cursor:pointer;font:inherit;font-size:10.5px;line-height:1.6;padding:1px 7px 2px;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;background:#fbf8f2;color:var(--muted);letter-spacing:.02em}
+.sclose:hover{border-color:var(--red);color:var(--red)}
+.smeta{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:7px 16px;background:var(--paper);border-bottom:1px solid var(--line);font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+.smeta b{color:var(--red);font-weight:600}
+.smeta .keys{white-space:nowrap}
+.sbody{max-height:min(64vh,620px);overflow:auto;overscroll-behavior:contain;min-height:0}
+.sres{outline:none}
+.sitem{display:flex;align-items:flex-start;gap:11px;padding:10px 16px;border-bottom:1px dashed var(--line);cursor:pointer;scroll-margin:10px}
+.sitem:last-child{border-bottom:none}
+.sitem:hover,.sitem.act{background:#fff;box-shadow:inset 3px 0 0 var(--red)}
+.stype{flex:none;font-size:10px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:99px;margin-top:3px;white-space:nowrap;background:var(--soft-red);color:var(--red)}
+.stype.t-def{background:var(--soft-teal);color:var(--teal)}
+.stype.t-sa{background:var(--soft-gold);color:var(--gold)}
+.stype.t-sec,.stype.t-h{background:#e8e0d2;color:#5b4a33}
+.stype.t-box,.stype.t-exam,.stype.t-tr,.stype.t-recall{background:#efe6d8;color:#7a5a2a}
+.stype.t-qa{background:#eadfd2;color:#7a4a24}
+.stype.t-p{background:#eceae4;color:var(--muted)}
+.smain{flex:1;min-width:0}
+.stitle{font-size:14.5px;line-height:1.48;font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+.ssub{font-size:11.5px;line-height:1.5;color:var(--muted);margin-top:1px;letter-spacing:.02em}
+.ssnip{font-size:12.3px;line-height:1.6;color:#4c463c;margin-top:3px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.sitem mark{background:#ffe08c;color:#3a2a10;padding:0 1px;border-radius:2px}
+.sempty{padding:24px 18px 16px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
+.sempty b{color:var(--ink);font-weight:600}
+.squick{padding:14px 16px 15px}
+.squick p{margin:0 0 8px;font-size:12px;color:var(--muted);letter-spacing:.02em;line-height:1.8}
+.squick p b{color:var(--ink);font-weight:600;letter-spacing:.03em;margin-right:5px}
+.squick code{font-family:ui-monospace,Consolas,monospace;font-size:11px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 4px}
+.qchips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 13px}
+.qchip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:3px 11px;font:inherit;font-size:12px;color:#4c463c;cursor:pointer;transition:.12s}
+.qchip:hover{border-color:var(--red);color:var(--red);background:#fffaf4}
+.squick .sstat{font-size:11.5px;color:#948a7b;border-top:1px dashed var(--line);padding-top:9px;margin:4px 0 0;line-height:1.8}
+.sfoot{padding:7px 16px;border-top:1px solid var(--line);background:var(--paper);font-size:11px;color:var(--muted);display:flex;gap:8px 16px;flex-wrap:wrap;justify-content:space-between;letter-spacing:.02em}
+/* 跳转定位高亮 */
+.hitflash{border-radius:6px;animation:hitflash 2.2s ease}
+tr.hitflash{animation:none;box-shadow:none}
+tr.hitflash td{animation:trflash 2.2s ease}
+@keyframes trflash{0%{background:#ffe5a0}55%{background:#fff0cc}100%{background:transparent}}
+@keyframes hitflash{0%{box-shadow:0 0 0 0 rgba(168,57,42,.75),0 0 0 0 rgba(168,57,42,.3)}22%{box-shadow:0 0 0 4px rgba(168,57,42,.82),0 0 0 11px rgba(168,57,42,.2)}70%{box-shadow:0 0 0 4px rgba(168,57,42,.55),0 0 0 11px rgba(168,57,42,.08)}100%{box-shadow:0 0 0 4px rgba(168,57,42,0),0 0 0 11px rgba(168,57,42,0)}}
+section,h3,h4,.card,.def,.sa,.thesis,.box,.exam,.qa,.recall,.sec-head,table tr{scroll-margin-top:62px}
+body.smodal-open{overflow:hidden}
+@media(max-width:700px){
+  .sfab{right:14px;bottom:14px;padding:8px 13px 8px 11px;font-size:12.5px}
+  .sfab kbd{display:none}
+  .smodal{padding:0}
+  .sbox{max-width:none;border:none;border-radius:0;height:100vh;height:100dvh}
+  .sbody{max-height:none;flex:1}
+  .sitem{padding:10px 13px}
+  .smeta{padding:6px 13px}
+  .smeta .keys{display:none}
+  .sfoot{padding:7px 13px}
+  .sfoot span:last-child{display:none}
+}
+@media print{
+  .sfab,.smodal,nav.top a.navsearch{display:none!important}
+  .hitflash{animation:none!important;box-shadow:none!important}
+}
+
+
+
+/* clickable building names -> PPT slide explainer */
+a.blink{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(28,90,96,.6);cursor:pointer;transition:background .12s,color .12s,border-color .12s}
+a.blink:hover{color:#1c5a60;border-bottom:1px solid #1c5a60;background:rgba(28,90,96,.08)}
+@media print{a.blink{color:inherit!important;border-bottom:none!important;background:none!important}}
+.clickhint{font-size:12px;color:var(--muted);margin-top:10px;letter-spacing:.02em}
+.clickhint b{color:var(--teal);font-weight:600}
+@media print{.clickhint{display:none!important}}
 </style>
-<link rel="stylesheet" href="assets/watermark.css">
 </head>
 <body>
 
 <nav class="top"><div class="wrap">
   <b>外建史 2 · 两天冲刺</b>
+  <a href="javascript:void(0)" class="navsearch" id="navSearch" role="button" aria-label="打开本页搜索">搜索建筑 / 建筑师… <kbd>/</kbd></a>
   <a href="#exam">原卷与答案</a>
   <a href="#thread">一条主线</a>
   <a href="#schedule">两天日程</a>
@@ -224,6 +310,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
     <span class="pill teal">依据：20 个课堂 PPT + 上届原卷</span>
     <span class="pill gold">建议总投入：约 9–10 小时</span>
   </div>
+  <div class="clickhint">✎ 卡片、表格与正文中的<b>建筑名带虚线下划线</b>，点击即可跳到「PPT 逐页双语讲解」对应那一页。</div>
 </div></header>
 
 <!-- ================= EXAM ================= -->
@@ -237,14 +324,14 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
         <tr><th>题号</th><th>题型</th><th>分值</th><th>考什么</th></tr>
         <tr><td>1</td><td>单选</td><td>8</td><td>“现代性从何时开始”的课程立场</td></tr>
         <tr><td>2</td><td>列举</td><td>10</td><td>Le Corbusier 新建筑五点</td></tr>
-        <tr><td>3</td><td>双选</td><td>8</td><td>巴塞罗那馆：8 根十字柱</td></tr>
+        <tr><td>3</td><td>双选</td><td>8</td><td><a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">巴塞罗那馆</a>：8 根十字柱</td></tr>
         <tr><td>4</td><td>配对(建筑↔人)</td><td>10</td><td>5 个必认现代建筑</td></tr>
         <tr><td>5</td><td>配对(主题↔建筑/人)</td><td>12</td><td>6 条课程主线</td></tr>
-        <tr><td>6</td><td>单选</td><td>8</td><td>Melnikov House 的材料</td></tr>
+        <tr><td>6</td><td>单选</td><td>8</td><td><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p58" title="打开 PPT 逐页双语讲解 · P.58 · 梅尔尼科夫住宅">Melnikov House</a> 的材料</td></tr>
         <tr><td>7</td><td>识图</td><td>8</td><td>4 张图：平面 / 总平 / 立面</td></tr>
-        <tr><td>8</td><td>识图(大图)</td><td>12</td><td>Baker House 平面 → 人 / 建筑 / 国家</td></tr>
-        <tr><td>9</td><td>识图(大图)</td><td>12</td><td>Bauhaus Dessau 平面 → 人 / 建筑 / 国家</td></tr>
-        <tr><td>10</td><td>排序 + 标注</td><td>12</td><td>Villa Savoye 三层平面 + 6 个空间</td></tr>
+        <tr><td>8</td><td>识图(大图)</td><td>12</td><td><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House</a> 平面 → 人 / 建筑 / 国家</td></tr>
+        <tr><td>9</td><td>识图(大图)</td><td>12</td><td><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">Bauhaus Dessau</a> 平面 → 人 / 建筑 / 国家</td></tr>
+        <tr><td>10</td><td>排序 + 标注</td><td>12</td><td><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a> 三层平面 + 6 个空间</td></tr>
       </table>
     </div>
     <div>
@@ -259,14 +346,14 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
       <div class="box">
         <h4>识图题固定答题模板（12 分题）</h4>
         <p class="small" style="margin:0"><b>Architect:</b> Alvar Aalto.<br>
-        <b>Building:</b> Baker House (MIT), Cambridge, MA.<br>
+        <b>Building:</b> <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House</a> (MIT), Cambridge, MA.<br>
         <b>Country / State:</b> United States (Massachusetts).<br>
         <b>One line:</b> A serpentine brick dormitory with a saw-tooth plan, designed to give every room a view and sunlight.<br>
         <span class="small">→ 先写“人 / 楼 / 国”三行，再补一句特征；拼写错了照样扣分，宁简勿繁。</span></p>
       </div>
       <div class="box">
         <h4>英文拼写高频雷区</h4>
-        <p class="small" style="margin:0">Giedion · Piranesi · Ledoux · Haussmann · Garnier · Labrouste · Horta · Guimard · Paxton · Roebling · Jenney · Richardson · Bötticher · Sullivan · Gropius · Itten · Moholy-Nagy · Hilberseimer · Tugendhat · Hufeisensiedlung · Narkomfin · Melnikov · Ginzburg · Lissitzky · Tatlin · Terragni · Piacentini · Gardella · Moretti · Nervi · Aalto · Paimio · Viipuri · Saynatsalo · Muuratsalo · Niemeyer · Kubitschek · Burle Marx · Candilis · Josic · Shadrach Woods</p>
+        <p class="small" style="margin:0">Giedion · Piranesi · Ledoux · Haussmann · Garnier · Labrouste · Horta · Guimard · Paxton · Roebling · Jenney · Richardson · Bötticher · Sullivan · Gropius · Itten · Moholy-Nagy · Hilberseimer · <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 图根哈特住宅（布尔诺，1928-30）">Tugendhat</a> · <a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">Hufeisensiedlung</a> · <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin</a> · Melnikov · Ginzburg · Lissitzky · Tatlin · Terragni · Piacentini · Gardella · Moretti · Nervi · Aalto · <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 帕伊米奥结核病疗养院（1929-33）">Paimio</a> · <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p13" title="打开 PPT 逐页双语讲解 · P.13 · 维堡市图书馆（1927-35）">Viipuri</a> · <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p80" title="打开 PPT 逐页双语讲解 · P.80 · 赛奈约基市政厅（1948-52）">Saynatsalo</a> · <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p61" title="打开 PPT 逐页双语讲解 · P.61 · 穆拉察洛实验住宅（1952-53）">Muuratsalo</a> · Niemeyer · Kubitschek · Burle Marx · Candilis · Josic · Shadrach Woods</p>
       </div>
     </div>
   </div>
@@ -277,7 +364,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
     <div class="qa">
       <div class="q">1. When does modernity in architecture begin? <span class="pt">8 分 · 单选</span></div>
       <div class="ans"><span class="key">C</span> Modernity begins in different historical periods, depending on the themes we observe it.</div>
-      <div class="why">出自第 1 讲：以巴塞罗那馆为例，“这是开端还是结论？”——看语言、技术、空间、建造、功能，答案就不同。课程立场是 <b>polysignificant modernism</b>（多义的现代主义），所以 A/B/D 都把现代性绑在单一事件上。</div>
+      <div class="why">出自第 1 讲：以<a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">巴塞罗那馆</a>为例，“这是开端还是结论？”——看语言、技术、空间、建造、功能，答案就不同。课程立场是 <b>polysignificant modernism</b>（多义的现代主义），所以 A/B/D 都把现代性绑在单一事件上。</div>
     </div>
     <div class="qa">
       <div class="q">2. List the five points of architecture by Le Corbusier. <span class="pt">10 分 · 默写</span></div>
@@ -285,56 +372,56 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
       <div class="why">第 10 讲第 66 页原话顺序：the pillars → the roofgardens → the free plan (non-bearing walls and struts) → the horizontal long window → the free facade。写英文时五个词各 2 分，拼写 <i>pilotis</i> 与 <i>fenêtre en longueur</i> 最易错。</div>
     </div>
     <div class="qa">
-      <div class="q">3. How many pillars in the Barcelona Pavilion by Mies van der Rohe? And what is their shape? <span class="pt">8 分 · 双选</span></div>
+      <div class="q">3. How many pillars in the <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a> by Mies van der Rohe? And what is their shape? <span class="pt">8 分 · 双选</span></div>
       <div class="ans"><span class="key">B</span> 8　　<span class="key">F</span> The columns are cruciform（十字形截面钢柱）</div>
-      <div class="why">1928–29，Mies 与 Lilly Reich；8 根镀铬十字钢柱 + 缟玛瑙墙 + 玻璃 + 两个水池。柱既承重又“几乎消失”，是“流动空间”的道具（见卡片 Barcelona Pavilion）。</div>
+      <div class="why">1928–29，Mies 与 Lilly Reich；8 根镀铬十字钢柱 + 缟玛瑙墙 + 玻璃 + 两个水池。柱既承重又“几乎消失”，是“流动空间”的道具（见卡片 <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a>）。</div>
     </div>
     <div class="qa">
       <div class="q">4. Associate these architectures to their architect. <span class="pt">10 分 · 配对</span></div>
-      <div class="ans"><b>A–4</b> Hufeisensiedlung (Berlin) → Bruno Taut<br>
-        <b>B–1</b> Club Rusakov → Konstantin Melnikov<br>
-        <b>C–5</b> Crystal Palace → Joseph Paxton<br>
-        <b>D–2</b> Robie House → Frank Lloyd Wright<br>
-        <b>E–3</b> Farnsworth House → Mies van der Rohe</div>
+      <div class="ans"><b>A–4</b> <a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">Hufeisensiedlung</a> (Berlin) → Bruno Taut<br>
+        <b>B–1</b> Club <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov</a> → Konstantin Melnikov<br>
+        <b>C–5</b> <a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a> → Joseph Paxton<br>
+        <b>D–2</b> <a class="blink" href="PPT逐页双语讲解/08_赖特.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 罗比住宅（二）：沿街外观">Robie House</a> → Frank Lloyd Wright<br>
+        <b>E–3</b> <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth House</a> → Mies van der Rohe</div>
       <div class="why">全部是课堂主案例，没有任何冷门项。记忆锚点：Taut=彩色马蹄形住宅；Melnikov=扇形工人俱乐部；Paxton=玻璃+铸铁模块；Wright=草原住宅水平出檐；Mies=钢+玻璃盒子。</div>
     </div>
     <div class="qa">
       <div class="q">5. Associate the topics to the architects / architectures. <span class="pt">12 分 · 配对</span></div>
       <div class="ans"><b>A–2</b> Modernity becomes a global phenomenon → Brasília（Lúcio Costa / Oscar Niemeyer）<br>
-        <b>B–4</b> Architecture of movement and sensory experience → Piranesi<br>
-        <b>C–5</b> End of classicism → Ledoux<br>
-        <b>D–3</b> New concept of architectural space → Le Corbusier, Maison La Roche<br>
-        <b>E–6</b> The language of commercial architecture → Louis Sullivan, Carson, Pirie, Scott Building<br>
-        <b>F–1</b> Giving a language to the skeleton structure → Casa del Fascio, Terragni</div>
-      <div class="why">这 6 条就是课程大纲的 6 个主题句（第 1 讲 p35 的 themes 列表也几乎一一对应）。第 1 讲 p19 把 Sullivan 的 CPS 与 Terragni 的 Casa del Fascio 并置为 “Concrete as figure”，正好对应 E、F。</div>
+        <b>B–5</b> Architecture of movement and sensory experience → Ledoux（<a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p64" title="打开 PPT 逐页双语讲解 · P.64 · 阿尔克-塞南皇家盐场">Royal Saltworks</a>）<br>
+        <b>C–4</b> End of classicism → Piranesi（<a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p33" title="打开 PPT 逐页双语讲解 · P.33 · 《想象的牢狱》（一）">Le Carceri</a> / Campo Marzio）<br>
+        <b>D–3</b> New concept of architectural space → Le Corbusier, <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 拉罗什别墅：建筑漫步与空间序列">Maison La Roche</a><br>
+        <b>E–6</b> The language of commercial architecture → Louis Sullivan, <a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p87" title="打开 PPT 逐页双语讲解 · P.87 · 沙利文：卡森·皮里·斯科特百货大楼（芝加哥，1899）">Carson, Pirie, Scott Building</a><br>
+        <b>F–1</b> Giving a language to the skeleton structure → <a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p60" title="打开 PPT 逐页双语讲解 · P.60 · 图版：具体艺术与几何抽象（一）">Casa del Fascio</a>, Terragni</div>
+      <div class="why">这 6 条就是课程大纲的 6 个主题句（第 1 讲 p35 的 themes 列表也几乎一一对应）。第 1 讲 p19 把 Sullivan 的 <a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p87" title="打开 PPT 逐页双语讲解 · P.87 · 沙利文：卡森·皮里·斯科特百货大楼（芝加哥，1899）">CPS</a> 与 Terragni 的 <a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p60" title="打开 PPT 逐页双语讲解 · P.60 · 图版：具体艺术与几何抽象（一）">Casa del Fascio</a> 并置为 “Concrete as figure”，正好对应 E、F。<b>原卷官方配对（按答案卷）：</b>B「movement and sensory」→ Ledoux（第 5 讲以盐场路径讲行走、观看与感知）；C「End of classicism」→ Piranesi（导论 p35 把 Piranesi 与古典主义的终结相联系）。</div>
     </div>
     <div class="qa">
       <div class="q">6. The House Melnikov was built with which materials? <span class="pt">8 分 · 单选</span></div>
       <div class="ans"><span class="key">C</span> Bricks and timber（砖 + 木）</div>
-      <div class="why">Melnikov House（莫斯科，1927–29）在钢筋混凝土时代反其道而行：砖砌圆柱体 + 木梁楼板/木天花，六边形（菱形）蜂窝窗。不要被 Melnikov 的先锋派身份误导去选混凝土。Melnikov 另一代表作是 1925 巴黎苏联馆（木+玻璃）。</div>
+      <div class="why"><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p58" title="打开 PPT 逐页双语讲解 · P.58 · 梅尔尼科夫住宅">Melnikov House</a>（莫斯科，1927–29）在钢筋混凝土时代反其道而行：砖砌圆柱体 + 木梁楼板/木天花，六边形（菱形）蜂窝窗。不要被 Melnikov 的先锋派身份误导去选混凝土。Melnikov 另一代表作是 1925 巴黎苏联馆（木+玻璃）。</div>
     </div>
     <div class="qa">
       <div class="q">7. 四张建筑图辨认 <span class="pt">8 分</span></div>
-      <div class="ans"><b>A 已确认：</b>Barcelona Pavilion（German Pavilion, 1929），Mies van der Rohe —— 图 A 是它的经典平面：左上服务小方块 + 横向长墙 + 右侧网格铺地/水池。</div>
+      <div class="ans"><b>A 已确认：</b><a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a>（<a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">German Pavilion</a>, 1929），Mies van der Rohe —— 图 A 是它的经典平面：左上服务小方块 + 横向长墙 + 右侧网格铺地/水池。</div>
       <div class="why">原照片没有拍到第 7 题题干，且 B / C / D 三张图分辨率有限（B 为滨水联排住宅总平面，C 为两层带柱网的大空间平面，D 为双开间立面+平面图版）。<b>不要把时间赌在猜测上：</b>这题仅 8 分；第 7 题的通用做法是“先判类型（住宅区/大空间/立面），再判年代，再对应课堂上同一类型的唯一案例”，详见「识图专项」。</div>
     </div>
     <div class="qa">
       <div class="q">8. Recognize this building (architect, name, in which state / country). <span class="pt">12 分</span></div>
-      <div class="ans"><span class="key">Architect</span> Alvar Aalto　<span class="key">Building</span> Baker House, Massachusetts Institute of Technology (MIT)　<span class="key">Country</span> United States（Cambridge, Massachusetts）<span class="key">Year</span> 1946–49</div>
+      <div class="ans"><span class="key">Architect</span> Alvar Aalto　<span class="key">Building</span> <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House</a>, Massachusetts Institute of Technology (MIT)　<span class="key">Country</span> United States（Cambridge, Massachusetts）<span class="key">Year</span> 1946–49</div>
       <div class="why">平面像一条蛇/波浪：两端锯齿状折线，中间一段双曲弧线；每间宿舍错位排列、阳台斜向探出，以争取采光与河景。<b>识别关键词：serpentine brick slab + saw-tooth ends。</b>课堂出处：第 17 讲 p72（原图就是那张平面）。</div>
     </div>
     <div class="qa">
       <div class="q">9. Recognize this building (architect, name, in which state / country). <span class="pt">12 分</span></div>
-      <div class="ans"><span class="key">Architect</span> Walter Gropius　<span class="key">Building</span> Bauhaus Building, Dessau　<span class="key">Country</span> Germany（Dessau, Saxony-Anhalt）<span class="key">Year</span> 1925–26</div>
+      <div class="ans"><span class="key">Architect</span> Walter Gropius　<span class="key">Building</span> <a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">Bauhaus Building, Dessau</a>　<span class="key">Country</span> Germany（Dessau, Saxony-Anhalt）<span class="key">Year</span> 1925–26</div>
       <div class="why">平面是“风车形”：玻璃幕墙车间翼、跨越道路的桥廊、北翼、宿舍翼、食堂/礼堂；图左上角带编号图例 = 二层平面（第 11 讲 p58 的同一张图）。<b>识别关键词：pinwheel plan + bridge + glazed workshop wing。</b></div>
     </div>
     <div class="qa">
-      <div class="q">10. Order the planimetries of Villa Savoye from first to third floor, and mark: entrance E, terrace T, living room L, ramp R, solarium S, garage G. <span class="pt">12 分</span></div>
-      <div class="ans"><b>楼层顺序（欧洲说法 1st→3rd）：B → A → C</b><br>
-        <b>B（底层 / ground floor）：</b>入口 <b>E</b> 在左下弧形玻璃门厅（“solar wall” curved glazing）；车库 <b>G</b> 在右下端部的弧形墙空间；中央斜格带是坡道 <b>R</b> 的起点。<br>
-        <b>A（二层 / piano nobile）：</b>起居 / 客厅 <b>L</b> 在中部；南侧（图下方）大片方格铺地是屋顶花园/悬空露台 <b>T</b>；居中的竖向条带仍是坡道 <b>R</b>。<br>
-        <b>C（三层 / 屋顶层）：</b>半圆形弧墙围合的晒台是日光浴室 <b>S</b>（solarium），坡道 <b>R</b> 在此到达。</div>
-      <div class="why">一眼判定法：<b>有弧形玻璃入口 + 圆弧车库端头 = 底层（B）；有整片方格露台 + 房间最多 = 二层（A）；面积最小 + 半圆孤墙 = 屋顶（C）。</b>坡道 R 在三个平面里都位于同一条纵向轴线上，所以三层都能标。</div>
+      <div class="q">10. Order the planimetries of <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a> from first to third floor, and mark: entrance E, terrace T, living room L, ramp R, solarium S, garage G. <span class="pt">12 分</span></div>
+      <div class="ans"><b>楼层顺序（原卷图号，first → third）：C → A → B</b><br>
+        <b>C（底层 / First floor / ground floor）：</b>入口 <b>E</b> 在左下弧形玻璃门厅（“solar wall” curved glazing）；车库 <b>G</b> 在右下端部的弧形墙空间；中央斜格带是坡道 <b>R</b> 的起点。<br>
+        <b>A（二层 / Second floor / piano nobile）：</b>起居 / 客厅 <b>L</b> 在中部；南侧（图下方）大片方格铺地是屋顶花园/悬空露台 <b>T</b>；居中的竖向条带仍是坡道 <b>R</b>。<br>
+        <b>B（三层 / Third floor / 屋顶层）：</b>半圆形弧墙围合的晒台是日光浴室 <b>S</b>（solarium），坡道 <b>R</b> 在此到达。</div>
+      <div class="why">一眼判定法：<b>有弧形玻璃入口 + 圆弧车库端头 = 底层（图 C）；有整片方格露台 + 房间最多 = 二层（图 A）；面积最小 + 半圆孤墙 = 屋顶（图 B）。</b>法式/欧式“1st floor”= 我们的二层，但原卷按楼层编号 A=Second、B=Third、C=First，所以写成 C → A → B。坡道 R 在三个平面里都位于同一条纵向轴线上，所以三层都能标。</div>
     </div>
   </div>
 
@@ -451,7 +538,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
         <p class="small" style="margin:0">① 这一讲回答的是哪一种“危机”？<br>② 哪一栋建筑/一张图最代表它？<br>③ 它与前一讲、后一讲的分歧在哪里？<br>
         <span style="color:var(--red)">→ 如果第三章答不出，就在卡片空白处写一句“Unlike X, Y …”。</span></p>
       </div>
-      <div class="recall"><b>考前 30 分钟只看三页：</b>① 原卷答案；② 识图专项 12 张平面；③ 第 10 题三层平面图（B→A→C）。</div>
+      <div class="recall"><b>考前 30 分钟只看三页：</b>① 原卷答案；② 识图专项 12 张平面；③ 第 10 题三层平面图（C→A→B）。</div>
     </div>
   </div>
 </div></section>
@@ -473,18 +560,18 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/piranesi_carceri.jpg" alt="Piranesi Carceri"></div><div class="body">
-    <div class="name">Le Carceri di Invenzione <span>《想象的监狱》</span></div><div class="meta">Giovanni Battista Piranesi · 1750 · Rome</div>
-    <p><b>空间没有起点也没有终点</b>：楼梯、拱廊、吊桥互相穿越，透视被故意“弄坏”。现实被分解、重组（decomposed, broken up）。→ 感官（sensation）、运动、观看成为建筑经验。<b>关键词：architecture of movement and sensory experience。</b></p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p33" title="打开 PPT 逐页双语讲解 · P.33 · 《想象的牢狱》（一）">Le Carceri di Invenzione</a> <span><a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p33" title="打开 PPT 逐页双语讲解 · P.33 · 《想象的牢狱》（一）">《想象的监狱》</a></span></div><div class="meta">Giovanni Battista Piranesi · 1750 · Rome</div>
+    <p><b>空间没有起点也没有终点</b>：楼梯、拱廊、吊桥互相穿越，透视被故意“弄坏”。现实被分解、重组（decomposed, broken up）。→ 感官（sensation）、运动、观看成为建筑经验。<b>原卷 Q5 配对：C「End of classicism」→ Piranesi（导论 p35）；B「movement and sensory」→ Ledoux，别混。</b></p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/ledoux_saline.jpg" alt="Ledoux Royal Saltworks"></div><div class="body">
-    <div class="name">Royal Saltworks at Arc-et-Senans <span>皇家盐场（理想的工人之城）</span></div><div class="meta">Claude-Nicolas Ledoux · 1774–79 · France</div>
-    <p>半圆形围合 + 放射状建筑群：<b>形式不是继承的类型，而是功能、符号与几何的计算</b>（form is function / symbol / geometry）。中心为总监楼，控制视线与生产。<b>关键词：architecture as instrument of social order。</b></p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p64" title="打开 PPT 逐页双语讲解 · P.64 · 阿尔克-塞南皇家盐场">Royal Saltworks at Arc-et-Senans</a> <span><a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p64" title="打开 PPT 逐页双语讲解 · P.64 · 阿尔克-塞南皇家盐场">皇家盐场</a>（理想的工人之城）</span></div><div class="meta">Claude-Nicolas Ledoux · 1774–79 · France</div>
+    <p>半圆形围合 + 放射状建筑群：<b>形式不是继承的类型，而是功能、符号与几何的计算</b>（form is function / symbol / geometry）。中心为总监楼，控制视线与生产。<b>关键词：architecture as instrument of social order；原卷 Q5 的 B「Architecture of movement and sensory experience」→ Ledoux（第 5 讲：沿盐场路径的行走与观看）。</b></p></div></div>
 
   <div class="card"><div class="img"><img src="assets/ledoux_barriere.jpg" alt="Ledoux Barriers"></div><div class="body">
-    <div class="name">Barrières de Paris（Barrière de la Villette）<span>巴黎税关大门</span></div><div class="meta">Claude-Nicolas Ledoux · 1785–87 · Paris</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p52" title="打开 PPT 逐页双语讲解 · P.52 · 拉维莱特关卡与总包税院">Barrières de Paris</a>（<a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p52" title="打开 PPT 逐页双语讲解 · P.52 · 拉维莱特关卡与总包税院">Barrière de la Villette</a>）<span><a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p52" title="打开 PPT 逐页双语讲解 · P.52 · 拉维莱特关卡与总包税院">巴黎税关大门</a></span></div><div class="meta">Claude-Nicolas Ledoux · 1785–87 · Paris</div>
     <p>把古典元素拆开、几何化、纯粹化：柱、圆、方体被解放为<b>抽象几何体量</b>；装饰减少，明暗对比强烈。Ledoux 把建筑变成“光的雕塑”。→ 后来被读作 Le Corbusier 的先驱（Kaufmann, 1933）。</p></div></div>
 </div>
-<div class="exam"><b>考点落点：</b>第 5 讲主题“End of classicism”= Ledoux；“Architecture of movement and sensory experience”= Piranesi（原卷 Q5 的 B、C）。选择题常问：谁把 Piranesi 视为现代主义先驱？（Kaufmann, 1933）</div>
+<div class="exam"><b>考点落点（原卷 Q5 官方答案）：</b>“End of classicism”→ Piranesi（C–4）；“Architecture of movement and sensory experience”→ Ledoux（B–5）。选择题常问：谁把 Piranesi 视为现代主义先驱？（Kaufmann, 1933）</div>
 
 <!-- CH2 -->
 <h3><span class="num">Ch.2</span>铁、玻璃与工程师：技术成为新语言 <span class="small">Iron, Glass and the Engineer（第 3、2a 讲）</span></h3>
@@ -494,30 +581,30 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/crystal_palace.jpg" alt="Crystal Palace"></div><div class="body">
-    <div class="name">The Crystal Palace <span>水晶宫（万国博览会）</span></div><div class="meta">Joseph Paxton · 1850–51 · Hyde Park, London</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">The Crystal Palace</a> <span><a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">水晶宫</a>（万国博览会）</span></div><div class="meta">Joseph Paxton · 1850–51 · Hyde Park, London</div>
     <p><b>铸铁柱 + 玻璃 + 标准模数</b>：全部构件在工厂预制、现场螺栓装配，短时间内建成。建筑变成“透明的事件装置”：人流导向、标识、色彩（red/blue/yellow）、连续的内部空间。<b>考试只有三个词：modularity, prefabrication, glass-iron structure。</b></p></div></div>
 
   <div class="card"><div class="img"><img src="assets/palm_house.jpg" alt="Palm House Kew"></div><div class="body">
-    <div class="name">Palm House, Kew Gardens <span>邱园棕榈温室</span></div><div class="meta">Richard Turner &amp; Decimus Burton · 1844–48 · London</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p10" title="打开 PPT 逐页双语讲解 · P.10 · 新结构类型——温室：邱园棕榈温室，1844-48">Palm House, Kew Gardens</a> <span><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p10" title="打开 PPT 逐页双语讲解 · P.10 · 新结构类型——温室：邱园棕榈温室，1844-48">邱园棕榈温室</a></span></div><div class="meta">Richard Turner &amp; Decimus Burton · 1844–48 · London</div>
     <p>锻铁 + 铸铁 + 长条弧形玻璃：屋顶本身成为<b>工业建造的展示</b>。类型学上仍是温室，但技术上已把“建筑=外壳+骨架”说清楚。→ 与 Sheerness Boat Store（1858–60）一起代表 <b>skeleton structure</b> 的成熟。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/galerie_machines.jpg" alt="Galerie des machines"></div><div class="body">
-    <div class="name">Galerie des Machines <span>机械馆（1889 巴黎世博会）</span></div><div class="meta">Ferdinand Dutert &amp; Victor Contamin · 1889 · Paris</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 机器馆，巴黎，1889：迪泰尔与康塔曼">Galerie des Machines</a> <span><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 机器馆，巴黎，1889：迪泰尔与康塔曼">机械馆</a>（1889 巴黎世博会）</span></div><div class="meta">Ferdinand Dutert &amp; Victor Contamin · 1889 · Paris</div>
     <p>三铰拱（three-hinged arch）把跨度推到 <b>115 m</b>：结构形式由受力图直接生成，不借任何古典母题。把“工程师美学”推到极限，直接影响了 20 世纪的大跨建筑（乃至 Nervi）。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/eiffel_tower.jpg" alt="Eiffel Tower"></div><div class="body">
-    <div class="name">Tour Eiffel / Bridges by Gustave Eiffel <span>埃菲尔铁塔与铁桥</span></div><div class="meta">Gustave Eiffel · 1889 · Paris（Garabit 1879, Douro 1877）</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 埃菲尔铁塔，巴黎，1889">Tour Eiffel</a> / Bridges by Gustave Eiffel <span><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 埃菲尔铁塔，巴黎，1889">埃菲尔铁塔</a>与铁桥</span></div><div class="meta">Gustave Eiffel · 1889 · Paris（Garabit 1879, Douro 1877）</div>
     <p>桁架/格构（reticular systems）是新的建筑语言：<b>受力路径可见</b>。铁塔不是“装饰过的构筑物”，而是 300 m 高的结构雕塑，象征工业国家的胜利。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/bnf_reading.jpg" alt="Bibliothèque Nationale"></div><div class="body">
-    <div class="name">Bibliothèque Sainte-Geneviève / BNF <span>圣热内维耶芙 / 法国国家图书馆</span></div><div class="meta">Henri Labrouste · 1843–50 / 1862–68 · Paris</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p70" title="打开 PPT 逐页双语讲解 · P.70 · 圣热纳维耶芙图书馆：立面与构造（纯图版）">Bibliothèque Sainte-Geneviève</a> / <a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p75" title="打开 PPT 逐页双语讲解 · P.75 · 法国国家图书馆印刷品部阅览室，1862-68">BNF</a> <span><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p70" title="打开 PPT 逐页双语讲解 · P.70 · 圣热纳维耶芙图书馆：立面与构造（纯图版）">圣热内维耶芙</a> / <a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p75" title="打开 PPT 逐页双语讲解 · P.75 · 法国国家图书馆印刷品部阅览室，1862-68">法国国家图书馆</a></span></div><div class="meta">Henri Labrouste · 1843–50 / 1862–68 · Paris</div>
     <p>把铁结构用在<b>公共阅读空间</b>：细柱、拱、轻拱顶，把“图书馆”变成一座透明的知识圣殿。→ Giedion 在《Space, Time and Architecture》(1941) 中奉为现代空间的源头之一。<b>考点：iron + public interior。</b></p></div></div>
 
   <div class="card"><div class="img"><img src="assets/brooklyn_bridge.jpg" alt="Brooklyn Bridge"></div><div class="body">
-    <div class="name">Brooklyn Bridge / Niagara Bridge <span>布鲁克林大桥 / 尼亚加拉桥</span></div><div class="meta">John A. Roebling · 1869–83 · New York（Niagara 1851–55）</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 沉箱">Brooklyn Bridge</a> / Niagara Bridge <span><a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 沉箱">布鲁克林大桥</a> / 尼亚加拉桥</span></div><div class="meta">John A. Roebling · 1869–83 · New York（Niagara 1851–55）</div>
     <p>悬索桥 + 斜拉索、气压沉箱（caissons）、钢绞线：基础设施成为新的“城市纪念碑”。同线的还有 Coalbrookdale 铁桥（1775，跨度 30.5 m）、Britannia 管状桥（1850）与 Forth 悬臂桥（1890，跨度 521.3 m，Fowler &amp; Baker）。</p></div></div>
 </div>
-<div class="exam"><b>考点落点：</b>Q4 “Crystal Palace → Joseph Paxton”；Q2 的“铁/新材料”是第 1 讲所列的现代性入口之一。若给一张“多拱+玻璃+铁”的长条建筑，先想 Crystal Palace；给一张“巨型三铰拱”则 Galerie des Machines；给“三座菱形悬臂梁”则 Forth Bridge。</div>
+<div class="exam"><b>考点落点：</b>Q4 “<a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a> → Joseph Paxton”；Q2 的“铁/新材料”是第 1 讲所列的现代性入口之一。若给一张“多拱+玻璃+铁”的长条建筑，先想 <a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a>；给一张“巨型三铰拱”则 <a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 机器馆，巴黎，1889：迪泰尔与康塔曼">Galerie des Machines</a>；给“三座菱形悬臂梁”则 Forth Bridge。</div>
 
 <!-- CH3 -->
 <h3><span class="num">Ch.3</span>城市的切开与缝合：Haussmann、Garnier 与早期城市设计 <span class="small">The Modern City（第 4、6 讲）</span></h3>
@@ -527,28 +614,28 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/paris_plan.jpg" alt="Haussmann plan of Paris"></div><div class="body">
-    <div class="name">Plan of Paris under Haussmann <span>奥斯曼巴黎改造总平面</span></div><div class="meta">Baron Haussmann, Napoleon III, Jean-Charles Alphand · 1853–70 · Paris</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/04_奥斯曼与加尼叶.html#p16" title="打开 PPT 逐页双语讲解 · P.16 · 改造总图：巴黎与奥斯曼工程（纯图版）">Plan of Paris under Haussmann</a> <span><a class="blink" href="PPT逐页双语讲解/04_奥斯曼与加尼叶.html#p16" title="打开 PPT 逐页双语讲解 · P.16 · 改造总图：巴黎与奥斯曼工程（纯图版）">奥斯曼巴黎改造总平面</a></span></div><div class="meta">Baron Haussmann, Napoleon III, Jean-Charles Alphand · 1853–70 · Paris</div>
     <p><b>boulevard（林荫大道）</b>切开旧街区：直线、透视、同等高度的临街立面、排水与供水、公园系统。<b>Avenue de l’Opéra</b> 直接把歌剧院接到城市轴线上；“View of Paris”的都市景观化。<b>关键词：circulation, hygiene, control, spectacle。</b></p></div></div>
 
   <div class="card"><div class="img"><img src="assets/opera_garnier.jpg" alt="Opera Garnier"></div><div class="body">
-    <div class="name">Opéra Garnier <span>加尼叶歌剧院</span></div><div class="meta">Charles Garnier · 1861–75 · Paris</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/04_奥斯曼与加尼叶.html#p49" title="打开 PPT 逐页双语讲解 · P.49 · 加尼叶与歌剧院（作品信息）">Opéra Garnier</a> <span><a class="blink" href="PPT逐页双语讲解/04_奥斯曼与加尼叶.html#p49" title="打开 PPT 逐页双语讲解 · P.49 · 加尼叶与歌剧院（作品信息）">加尼叶歌剧院</a></span></div><div class="meta">Charles Garnier · 1861–75 · Paris</div>
     <p>折衷主义/第二帝国风格的集大成：<b>grand staircase（大楼梯）是社交舞台</b>，foyer 像沙龙，观众厅是包厢的剧场。现代性不在风格的新，而在“<b>多功能公共建筑的制度化 + 新结构技术藏在历史表情背后</b>”。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/phalanstere.jpg" alt="Fourier Phalanstere"></div><div class="body">
-    <div class="name">Phalanstère <span>傅立叶“法朗吉”/社会公社</span></div><div class="meta">Charles Fourier · 1830s–40s（engraving 1845）· France</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p14" title="打开 PPT 逐页双语讲解 · P.14 · 傅立叶：法朗吉平面图（1845年刻本）">Phalanstère</a> <span>傅立叶“<a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p14" title="打开 PPT 逐页双语讲解 · P.14 · 傅立叶：法朗吉平面图（1845年刻本）">法朗吉</a>”/社会公社</span></div><div class="meta">Charles Fourier · 1830s–40s（engraving 1845）· France</div>
     <p>用建筑组织社会：一个建筑 = 一个自足的生产—生活共同体。旁证：Owen 的 New Lanark（1800–25）、Godin 的 Familistère（1859–67）、Pullman 公司镇。<b>考点：utopian socialism → architecture as social reform。</b></p></div></div>
 
   <div class="card"><div class="img"><img src="assets/howard_diagram.jpg" alt="Howard Garden City"></div><div class="body">
-    <div class="name">Garden Cities of To-morrow <span>《明日的田园城市》</span></div><div class="meta">Ebenezer Howard · 1898 / 1902 · England</div>
-    <p>用<b>同心圆 + 放射</b>的图解定义城市：ward（6,000 人）为单元，中心花园+环状大道；把“城市—乡村”的缺点同时解决。<b>Welwyn Garden City（1920）</b>是唯一建成的完整田园城市；Hampstead Garden Suburb（Unwin, 1907）则只是“花园郊区”。</p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 霍华德《明天的田园城市》（1902）">Garden Cities of To-morrow</a> <span>《<a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 霍华德《明天的田园城市》（1902）">明日的田园城市</a>》</span></div><div class="meta">Ebenezer Howard · 1898 / 1902 · England</div>
+    <p>用<b>同心圆 + 放射</b>的图解定义城市：ward（6,000 人）为单元，中心花园+环状大道；把“城市—乡村”的缺点同时解决。<b>Welwyn Garden City（1920）</b>是唯一建成的完整<a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 霍华德《明天的田园城市》（1902）">田园城市</a>；Hampstead Garden Suburb（Unwin, 1907）则只是“花园郊区”。</p></div></div>
 </div>
 <div class="box">
   <h4>两条路：urban planning as a corrective / as an art</h4>
-  <p class="small" style="margin:0 0 6px"><b>社会矫正线：</b>Engels《英国工人阶级状况》(1845) 揭露 Manchester 的结核式城市 → Owen / Fourier / Godin / Pullman → Howard 田园城市 → 1930s 现代住宅区。<br>
+  <p class="small" style="margin:0 0 6px"><b>社会矫正线：</b>Engels《英国工人阶级状况》(1845) 揭露 Manchester 的结核式城市 → Owen / Fourier / Godin / Pullman → Howard <a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 霍华德《明天的田园城市》（1902）">田园城市</a> → 1930s 现代住宅区。<br>
   <b>城市艺术线：</b>Camillo Sitte《Der Städtebau nach seinen künstlerischen Grundsätzen》(1889)：反对笔直大街的“工程式”规划，主张<b>enclosure（围合）、不规则广场、纪念碑的视觉控制</b>；Hildebrand (1908) 提出建筑是“空间情境的一部分”；Brinkmann (1908) 的 Platz und Monument；Maertens (1877) 的光学尺度。<br>
   <b>一句话：</b>一条线把城市当“病”来治，另一条线把城市当“作品”来设计。</p>
 </div>
-<div class="exam"><b>考点落点：</b>“Urban planning as a corrective to the social condition / as the art of building cities” 就是第 6 讲标题。若问“谁把城市设计定义为艺术原则”，答 <b>Camillo Sitte (1889)</b>；若问“最早以图表提出田园城市”，答 <b>Howard</b>；若问“Paris 的第二帝国改造者”，答 <b>Haussmann</b>。</div>
+<div class="exam"><b>考点落点：</b>“Urban planning as a corrective to the social condition / as the art of building cities” 就是第 6 讲标题。若问“谁把城市设计定义为艺术原则”，答 <b>Camillo Sitte (1889)</b>；若问“最早以图表提出<a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 霍华德《明天的田园城市》（1902）">田园城市</a>”，答 <b>Howard</b>；若问“Paris 的第二帝国改造者”，答 <b>Haussmann</b>。</div>
 
 <!-- CH4 -->
 <h3><span class="num">Ch.4</span>芝加哥与 Wright：高层的骨架、草原的水平线 <span class="small">Chicago School &amp; Frank Lloyd Wright（第 7、8 讲）</span></h3>
@@ -558,30 +645,30 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/reliance.jpg" alt="Reliance Building"></div><div class="body">
-    <div class="name">Reliance Building <span>信赖大厦</span></div><div class="meta">Daniel Burnham &amp; John Root · 1890–94（slide: 1899）· Chicago</div>
-    <p>“<b>钢框架 + 大玻璃窗</b>”几乎把墙变成幕布：Chicago window（中间大固定玻璃 + 两侧可开启窗扇）。同线：Jenney 的 Home Insurance（1884–85，第一个钢框架高层）、First Leiter（1879）、Monadnock（1891，厚重的承重砖砌“最后一座高楼”）。</p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p45" title="打开 PPT 逐页双语讲解 · P.45 · 伯纳姆与鲁特：信赖大楼（1899）">Reliance Building</a> <span><a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p45" title="打开 PPT 逐页双语讲解 · P.45 · 伯纳姆与鲁特：信赖大楼（1899）">信赖大厦</a></span></div><div class="meta">Daniel Burnham &amp; John Root · 1890–94（slide: 1899）· Chicago</div>
+    <p>“<b>钢框架 + 大玻璃窗</b>”几乎把墙变成幕布：Chicago window（中间大固定玻璃 + 两侧可开启窗扇）。同线：Jenney 的 <a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p33" title="打开 PPT 逐页双语讲解 · P.33 · 住宅保险大楼（詹尼，1884–1885）">Home Insurance</a>（1884–85，第一个钢框架高层）、First Leiter（1879）、<a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p42" title="打开 PPT 逐页双语讲解 · P.42 · 莫纳德诺克大楼：厚墙、窗洞与体量">Monadnock</a>（1891，厚重的承重砖砌“最后一座高楼”）。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/cps.jpg" alt="Carson Pirie Scott"></div><div class="body">
-    <div class="name">Carson, Pirie, Scott Building <span>卡森·皮里·斯科特百货大楼</span></div><div class="meta">Louis Sullivan (Adler &amp; Sullivan) · 1899–1904 · Chicago</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p87" title="打开 PPT 逐页双语讲解 · P.87 · 沙利文：卡森·皮里·斯科特百货大楼（芝加哥，1899）">Carson, Pirie, Scott Building</a> <span><a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p87" title="打开 PPT 逐页双语讲解 · P.87 · 沙利文：卡森·皮里·斯科特百货大楼（芝加哥，1899）">卡森·皮里·斯科特百货大楼</a></span></div><div class="meta">Louis Sullivan (Adler &amp; Sullivan) · 1899–1904 · Chicago</div>
     <p>“<b>商业建筑的语言</b>”：清晰的三段式（基座—塔身—檐口）+ Chicago window 的网格；入口转角包<b>有机植物纹样铸铁装饰</b>。Sullivan 名言：ornament should appear “as though it had come from the very substance of the material”。→ 原卷 Q5 E 的正确答案。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/robie.jpg" alt="Robie House"></div><div class="body">
-    <div class="name">Robie House <span>罗比住宅（草原住宅的顶点）</span></div><div class="meta">Frank Lloyd Wright · 1908–10 · Chicago</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 罗比住宅（二）：沿街外观">Robie House</a> <span><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 罗比住宅（二）：沿街外观">罗比住宅</a>（草原住宅的顶点）</span></div><div class="meta">Frank Lloyd Wright · 1908–10 · Chicago</div>
     <p><b>低平的缓坡屋顶、深远的水平出檐、连续带窗、以壁炉为中心的开放起居空间</b>。形体像“草原”一样水平延展，内部空间互相渗透（interlocking space）。识图：横向线条 + 长条比例 + 砖墙。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/unity_plan.jpg" alt="Unity Temple"></div><div class="body">
-    <div class="name">Unity Temple <span>联合教堂</span></div><div class="meta">Frank Lloyd Wright · 1905–08 · Oak Park, Illinois</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 联合教堂（二）：外观">Unity Temple</a> <span><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 联合教堂（二）：外观">联合教堂</a></span></div><div class="meta">Frank Lloyd Wright · 1905–08 · Oak Park, Illinois</div>
     <p>Wright 的“盒子”实验：<b>整体浇筑混凝土</b>（first major poured-concrete building）、方形体量、顶光+天窗格板；把“正方形”作为神圣的几何（方形平面 + 中央礼拜空间 + 侧翼教育楼）。→ 识图：两个方形平面 + 满堂点状天窗。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/kaufmann.jpg" alt="Fallingwater"></div><div class="body">
-    <div class="name">Kaufmann House (Fallingwater) <span>落水山庄</span></div><div class="meta">Frank Lloyd Wright · 1934–37 · Bear Run, Pennsylvania</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 考夫曼住宅／流水别墅（二）">Kaufmann House</a> (<a class="blink" href="PPT逐页双语讲解/08_赖特.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 考夫曼住宅／流水别墅（二）">Fallingwater</a>) <span><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 考夫曼住宅／流水别墅（二）">落水山庄</a></span></div><div class="meta">Frank Lloyd Wright · 1934–37 · Bear Run, Pennsylvania</div>
     <p>悬挑（cantilever）的混凝土露台从瀑布上方伸出，把“建筑—场地—水声”合成一体；石墙+白色悬挑板+水平窗。<b>关键词：organic architecture, continuity with nature, cantilever。</b></p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/johnson_wax.jpg" alt="Johnson Wax plan"></div><div class="body">
-    <div class="name">Johnson Wax Administration Building <span>约翰逊蜡业总部</span></div><div class="meta">Frank Lloyd Wright · 1936–39 · Racine, Wisconsin</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p82" title="打开 PPT 逐页双语讲解 · P.82 · 约翰逊制蜡公司行政楼（二）">Johnson Wax Administration Building</a> <span><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p82" title="打开 PPT 逐页双语讲解 · P.82 · 约翰逊制蜡公司行政楼（二）">约翰逊蜡业总部</a></span></div><div class="meta">Frank Lloyd Wright · 1936–39 · Racine, Wisconsin</div>
     <p>大堂用<b>树状/蘑菇状柱（dendriform columns）</b>从地面“长”出，柱间留缝让光进来；圆角矩形平面 + 格子柱网 + 中央采光。识图：圆角外墙 + 网格圆柱（像一片睡莲）。</p></div></div>
 </div>
-<div class="exam"><b>考点落点：</b>原卷 Q4 的 D（Robie→Wright）与 E（Farnsworth→Mies，美国篇）；Q5 E（CPS→Sullivan）。选择题还常问：<b>谁先使用钢框架？</b>W. L. B. Jenney；<b>谁提出 Kernform / Kunstform？</b>Bötticher；<b>Sullivan 的“形式跟随功能”</b>与 Adler 的合作（Auditorium 1887–89, Guaranty 1894–95）。</div>
+<div class="exam"><b>考点落点：</b>原卷 Q4 的 D（<a class="blink" href="PPT逐页双语讲解/08_赖特.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 罗比住宅（二）：沿街外观">Robie</a>→Wright）与 E（<a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth</a>→Mies，美国篇）；Q5 E（<a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p87" title="打开 PPT 逐页双语讲解 · P.87 · 沙利文：卡森·皮里·斯科特百货大楼（芝加哥，1899）">CPS</a>→Sullivan）。选择题还常问：<b>谁先使用钢框架？</b>W. L. B. Jenney；<b>谁提出 Kernform / Kunstform？</b>Bötticher；<b>Sullivan 的“形式跟随功能”</b>与 Adler 的合作（Auditorium 1887–89, Guaranty 1894–95）。</div>
 
 <!-- CH5 -->
 <h3><span class="num">Ch.5</span>Le Corbusier I：从钟表雕刻到机器美学 <span class="small">Le Corbusier before Le Corbusier · 5 Points（第 9、10 讲）</span></h3>
@@ -591,30 +678,30 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/rue_franklin.jpg" alt="Rue Franklin"></div><div class="body">
-    <div class="name">Immeuble, rue Franklin <span>富兰克林路公寓（钢筋混凝土）</span></div><div class="meta">Auguste Perret · 1903–04 · Paris</div>
-    <p>第一批把<b>钢筋混凝土框架</b>暴露成美学的城市公寓；Le Corbusier 曾在 Perret 事务所工作 18 个月。另：<b>Notre-Dame du Raincy（1922–23）</b>把混凝土做成细柱+薄壳的哥特式“filter”。</p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/09_勒柯布西耶上.html#p58" title="打开 PPT 逐页双语讲解 · P.58 · 佩雷：巴黎富兰克林路公寓">Immeuble, rue Franklin</a> <span><a class="blink" href="PPT逐页双语讲解/09_勒柯布西耶上.html#p58" title="打开 PPT 逐页双语讲解 · P.58 · 佩雷：巴黎富兰克林路公寓">富兰克林路公寓</a>（钢筋混凝土）</span></div><div class="meta">Auguste Perret · 1903–04 · Paris</div>
+    <p>第一批把<b>钢筋混凝土框架</b>暴露成美学的城市公寓；Le Corbusier 曾在 Perret 事务所工作 18 个月。另：<b><a class="blink" href="PPT逐页双语讲解/09_勒柯布西耶上.html#p62" title="打开 PPT 逐页双语讲解 · P.62 · 佩雷兄弟：兰西圣母教堂（一）">Notre-Dame du Raincy</a>（1922–23）</b>把混凝土做成细柱+薄壳的哥特式“filter”。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/five_points.jpg" alt="Five points"></div><div class="body">
     <div class="name">The Five Points of a New Architecture <span>新建筑五要点</span></div><div class="meta">Le Corbusier · 1927（Pavillon de l’Esprit Nouveau 1925 已实践）</div>
     <p><b>pilotis → toit-jardin → plan libre → fenêtre en longueur → façade libre</b>。骨架与围护分离：柱承重、墙自由、立面自由、屋顶可作花园。是“<b>architecture as a set of elements</b>”的宣言，也是原卷 Q2 的答案。</p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/la_roche_plan.jpg" alt="Villa La Roche plan"></div><div class="body">
-    <div class="name">Villa La Roche <span>拉罗什住宅</span></div><div class="meta">Le Corbusier &amp; Pierre Jeanneret · 1923–25 · Paris</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 拉罗什别墅：建筑漫步与空间序列">Villa La Roche</a> <span><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 拉罗什别墅：建筑漫步与空间序列">拉罗什住宅</a></span></div><div class="meta">Le Corbusier &amp; Pierre Jeanneret · 1923–25 · Paris</div>
     <p>住宅作为<b>“architectural promenade”</b>：坡道、楼梯、夹层、桥廊把不同高度与光线的空间串起来；墙面被墨绿/深蓝等纯色“塑形”。→ 原卷 Q5 D（“New concept of architectural space→3”）的对应建筑。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/villa_stein.jpg" alt="Villa Stein"></div><div class="body">
-    <div class="name">Villa Stein <span>斯坦因别墅（Garches）</span></div><div class="meta">Le Corbusier &amp; Pierre Jeanneret · 1926–28 · Garches, France</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p77" title="打开 PPT 逐页双语讲解 · P.77 · 图版：雕塑与建筑的形式对照">Villa Stein</a> <span><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p77" title="打开 PPT 逐页双语讲解 · P.77 · 图版：雕塑与建筑的形式对照">斯坦因别墅</a>（Garches）</span></div><div class="meta">Le Corbusier &amp; Pierre Jeanneret · 1926–28 · Garches, France</div>
     <p>“<b>four compositions</b>”/支配性矩形与黄金分割；pilotis 把住宅抬离地面；<b>roof garden</b> 与横向长窗；室内外连续。与 Purism 静物画（Ozenfant）的层叠平面同构。</p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/savoye_plans.jpg" alt="Villa Savoye plans"></div><div class="body">
-    <div class="name">Villa Savoye <span>萨伏伊别墅（“新建筑五要点”的完整宣言）</span></div><div class="meta">Le Corbusier &amp; Pierre Jeanneret · 1928–31 · Poissy, France</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a> <span><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">萨伏伊别墅</a>（“新建筑五要点”的完整宣言）</span></div><div class="meta">Le Corbusier &amp; Pierre Jeanneret · 1928–31 · Poissy, France</div>
     <p><b>底层：</b>架空柱、弧形玻璃门厅、车库、坡道；<b>二层：</b>悬空的方盒 + 屋顶花园（hanging garden）+ 横向长窗；<b>三层：</b>solarium 弧墙。→ 原卷 Q10 的图就是从这套平面来的。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/plan_voisin.jpg" alt="Plan Voisin"></div><div class="body">
-    <div class="name">Plan Voisin / Ville Contemporaine <span>瓦赞规划 / 当代城市</span></div><div class="meta">Le Corbusier · 1922 / 1925 · Paris</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 瓦赞规划：巴黎中心改造方案（1922-25）">Plan Voisin</a> / <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p16" title="打开 PPT 逐页双语讲解 · P.16 · 图版：高层城市与交通分层">Ville Contemporaine</a> <span><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 瓦赞规划：巴黎中心改造方案（1922-25）">瓦赞规划</a> / <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p16" title="打开 PPT 逐页双语讲解 · P.16 · 图版：高层城市与交通分层">当代城市</a></span></div><div class="meta">Le Corbusier · 1922 / 1925 · Paris</div>
     <p>用<b>十字形塔楼 + 大片绿地 + 高速交通</b>把巴黎老城“推平重建”：建筑师作为社会工程师的极端想象。同线：Plan Obus（Algiers 1931–34）、Palace of Soviets（1931）、Rio/Montevideo（1929）、Centrosoyuz（1928–33）。</p></div></div>
 </div>
-<div class="exam"><b>考点落点：</b>Q2（五点）、Q10（Savoye 三层平面）。若问“哪栋住宅最完整表达五要点”——Villa Savoye；“哪栋体现新空间概念”——Villa La Roche；“哪栋是对巴黎的激进规划”——Plan Voisin。</div>
+<div class="exam"><b>考点落点：</b>Q2（五点）、Q10（<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Savoye</a> 三层平面）。若问“哪栋住宅最完整表达五要点”——<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a>；“哪栋体现新空间概念”——<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 拉罗什别墅：建筑漫步与空间序列">Villa La Roche</a>；“哪栋是对巴黎的激进规划”——<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 瓦赞规划：巴黎中心改造方案（1922-25）">Plan Voisin</a>。</div>
 
 </div></section>
 <!-- ================= DAY 2 ================= -->
@@ -637,19 +724,19 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
     <p>“<b>The ultimate aim of all visual arts is the complete building!</b>” 回到工匠行会：画家、雕塑家、建筑师都是工匠；以“大教堂”为集体艺术的象征。→ 四个关键词：Gothic cathedral、collective work of art、collapse of class distinctions、architecture without authors（Volk）。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/dessau.jpg" alt="Bauhaus Dessau"></div><div class="body">
-    <div class="name">Bauhaus Building, Dessau <span>包豪斯德绍校舍</span></div><div class="meta">Walter Gropius &amp; Adolf Meyer · 1925–26 · Dessau, Germany</div>
-    <p><b>风车形（pinwheel）平面</b>：玻璃幕墙车间翼（curtain wall）、跨街桥廊、北翼教室、宿舍翼、食堂+礼堂。三个功能三条“臂”，用桥与连廊串联。<b>原卷 Q9 标准答案：Gropius / Bauhaus Dessau / Germany。</b></p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">Bauhaus Building, Dessau</a> <span><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">包豪斯德绍校舍</a></span></div><div class="meta">Walter Gropius &amp; Adolf Meyer · 1925–26 · Dessau, Germany</div>
+    <p><b>风车形（pinwheel）平面</b>：玻璃幕墙车间翼（curtain wall）、跨街桥廊、北翼教室、宿舍翼、食堂+礼堂。三个功能三条“臂”，用桥与连廊串联。<b>原卷 Q9 标准答案：Gropius / <a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">Bauhaus Dessau</a> / Germany。</b></p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/dessau_plan.jpg" alt="Bauhaus Dessau second floor plan"></div><div class="body">
-    <div class="name">Bauhaus Dessau, Second Floor Plan <span>德绍校舍二层平面（带图例）</span></div><div class="meta">Walter Gropius · 1925–26</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p61" title="打开 PPT 逐页双语讲解 · P.61 · 图版：校舍平面与剖面">Bauhaus Dessau, Second Floor Plan</a> <span><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p61" title="打开 PPT 逐页双语讲解 · P.61 · 图版：校舍平面与剖面">德绍校舍二层平面</a>（带图例）</span></div><div class="meta">Walter Gropius · 1925–26</div>
     <p>识图要点：上方一排 6 间教师/工作室盒子，一条长翼沿柱网展开，末端转折出大空间；图例在左上角。<b>与 Q9 原图几乎一致</b>——记住“pinwheel + bridge + 6-room bar”。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/haus_am_horn.jpg" alt="Haus am Horn"></div><div class="body">
-    <div class="name">Haus am Horn <span>号角屋（第一届包豪斯展）</span></div><div class="meta">Georg Muche (design) + Bauhaus workshops · 1923 · Weimar</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p41" title="打开 PPT 逐页双语讲解 · P.41 · 穆赫：号角住宅（1923）">Haus am Horn</a> <span><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p41" title="打开 PPT 逐页双语讲解 · P.41 · 穆赫：号角住宅（1923）">号角屋</a>（第一届包豪斯展）</span></div><div class="meta">Georg Muche (design) + Bauhaus workshops · 1923 · Weimar</div>
     <p>包豪斯“collective work”的第一次实验住宅：正方形、中央起居天窗、模块化厨房/家具（Benita Koch-Otte 等）。→ 学校从“宣言”转向“可建的原型”。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/toerten.jpg" alt="Toerten"></div><div class="body">
-    <div class="name">Siedlung Törten <span>德绍-特尔滕住宅区</span></div><div class="meta">Walter Gropius / Bauhaus · 1926–28 · Dessau</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p82" title="打开 PPT 逐页双语讲解 · P.82 · 托尔滕住宅区（德绍-托尔滕）">Siedlung Törten</a> <span><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p82" title="打开 PPT 逐页双语讲解 · P.82 · 托尔滕住宅区（德绍-托尔滕）">德绍-特尔滕住宅区</a></span></div><div class="meta">Walter Gropius / Bauhaus · 1926–28 · Dessau</div>
     <p>把包豪斯的原则变成<b>可复制的标准住宅</b>：一排排带小花园的联排、统一朝向与采光、低成本建造。与 Hannes Meyer（1928–30，Bernau ADGB 学校）一起代表“走向功能与社会”的转向；1930 后 Mies 接任，1933 关闭。</p></div></div>
 </div>
 <div class="box">
@@ -658,7 +745,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
   <b>Hannes Meyer (1928–30)：</b>“Volksbedarf statt Luxusbedarf”（大众需要而非奢侈）；Bernau 工会学校 1928–30；Hilberseimer 的工业化住宅。<br>
   <b>Mies van der Rohe (1930–33)：</b>去政治化、“建筑始于你小心地摆好两块砖”；1932 柏林关闭，师生流散到 Black Mountain College / 美国。</p>
 </div>
-<div class="exam"><b>考点落点：</b>Q9（整题）；若给“Vorkurs / Itten / Formmeister”等词，答 Bauhaus；给“Haus am Horn”答 1923 第一届展；给“ADGB Bernau”答 Hannes Meyer。</div>
+<div class="exam"><b>考点落点：</b>Q9（整题）；若给“Vorkurs / Itten / Formmeister”等词，答 Bauhaus；给“<a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p41" title="打开 PPT 逐页双语讲解 · P.41 · 穆赫：号角住宅（1923）">Haus am Horn</a>”答 1923 第一届展；给“ADGB Bernau”答 Hannes Meyer。</div>
 
 <!-- CH7 -->
 <h3><span class="num">Ch.7</span>苏联先锋派：建筑作为“社会冷凝器” <span class="small">The Soviet Avant-garde · Vkhutemas–Constructivism（第 12 讲）</span></h3>
@@ -668,27 +755,27 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/tatlin.jpg" alt="Tatlin Tower"></div><div class="body">
-    <div class="name">Monument to the Third International <span>第三国际纪念塔（塔特林塔）</span></div><div class="meta">Vladimir Tatlin · 1919–20 · Petrograd / Moscow（未建）</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p32" title="打开 PPT 逐页双语讲解 · P.32 · 塔特林：第三国际纪念塔">Monument to the Third International</a> <span><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p32" title="打开 PPT 逐页双语讲解 · P.32 · 塔特林：第三国际纪念塔">第三国际纪念塔</a>（<a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p32" title="打开 PPT 逐页双语讲解 · P.32 · 塔特林：第三国际纪念塔">塔特林塔</a>）</span></div><div class="meta">Vladimir Tatlin · 1919–20 · Petrograd / Moscow（未建）</div>
     <p>双螺旋钢架 + 三个旋转的玻璃体量（会议/行政/宣传）：<b>结构即政治象征</b>，材料（铁、玻璃）即革命的语言。与 Rodchenko、Lissitzky（Proun）一起构成俄国先锋派的“非建筑”实验。</p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/narkomfin.jpg" alt="Narkomfin"></div><div class="body">
-    <div class="name">Narkomfin Communal House <span>纳尔科姆芬公共住宅</span></div><div class="meta">Moisei Ginzburg &amp; Ignaty Milinis · 1928–30 · Moscow</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin Communal House</a> <span><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">纳尔科姆芬公共住宅</a></span></div><div class="meta">Moisei Ginzburg &amp; Ignaty Milinis · 1928–30 · Moscow</div>
     <p><b>“过渡型住宅”</b>：居住单元（小户型、跃层）+ 公共服务（厨房、洗衣、托儿）分离；底层架空、带状窗、屋顶花园。是“从家庭走向集体生活”的空间实验（OSA 集团）。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/rusakov.jpg" alt="Rusakov Club"></div><div class="body">
-    <div class="name">Rusakov Workers’ Club <span>鲁萨科夫工人俱乐部</span></div><div class="meta">Konstantin Melnikov · 1927–28 · Moscow</div>
-    <p>三个悬挑的楔形观众厅像“扇叶”从中央体量伸出，可独立或合并使用：<b>平面就是功能图解</b>。原卷 Q4 B 的答案（Melnikov）。同类：Zuev Club（Golosov, 1926–28）。</p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov Workers’ Club</a> <span><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">鲁萨科夫工人俱乐部</a></span></div><div class="meta">Konstantin Melnikov · 1927–28 · Moscow</div>
+    <p>三个悬挑的楔形观众厅像“扇叶”从中央体量伸出，可独立或合并使用：<b>平面就是功能图解</b>。原卷 Q4 B 的答案（Melnikov）。同类：<a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p127" title="打开 PPT 逐页双语讲解 · P.127 · 工人俱乐部类型：梅尔尼科夫（鲁萨科夫俱乐部）与戈洛索夫（祖耶夫俱乐部）">Zuev Club</a>（Golosov, 1926–28）。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/melnikov_house.jpg" alt="Melnikov House"></div><div class="body">
-    <div class="name">Melnikov House <span>梅尔尼科夫住宅</span></div><div class="meta">Konstantin Melnikov · 1927–29 · Moscow</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p58" title="打开 PPT 逐页双语讲解 · P.58 · 梅尔尼科夫住宅">Melnikov House</a> <span><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p58" title="打开 PPT 逐页双语讲解 · P.58 · 梅尔尼科夫住宅">梅尔尼科夫住宅</a></span></div><div class="meta">Konstantin Melnikov · 1927–29 · Moscow</div>
     <p>两个相切的圆柱体 + <b>六边形蜂窝窗</b>；墙体为<b>砖</b>，楼板/屋盖为<b>木</b>（原卷 Q6 答案 C：bricks and timber）。在钢筋混凝土时代坚持手工砌筑：先锋派的“手工艺异类”。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/gosprom.jpg" alt="Gosprom"></div><div class="body">
-    <div class="name">Derzhprom / Gosprom <span>哈尔科夫国家工业大厦</span></div><div class="meta">S. S. Serafimov, M. Felger, S. Kravets · 1925–28 · Kharkiv</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p116" title="打开 PPT 逐页双语讲解 · P.116 · 图版：Gosprom（全景）">Derzhprom / Gosprom</a> <span><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p116" title="打开 PPT 逐页双语讲解 · P.116 · 图版：Gosprom（全景）">哈尔科夫国家工业大厦</a></span></div><div class="meta">S. S. Serafimov, M. Felger, S. Kravets · 1925–28 · Kharkiv</div>
     <p>构筑主义（Constructivism）的巨构：多个圆柱体+连接桥+玻璃走廊，<b>建筑像机器/构筑物</b>一样在水平方向延展。与之对照的是 Moscow 的斯大林式高层（下文 Ch.11）。</p></div></div>
 </div>
 <div class="recall"><b>Vkhutemas（1920–27）一句话：</b>苏联的“公立高等艺术技术工作室”，基础课 “Space” 由 Ladovsky 主持：从“表面—体量—重量—空间”四种练习训练空间感。→ 与 Bauhaus Vorkurs 并称 1920 年代两大现代建筑教育实验。</div>
-<div class="exam"><b>考点落点：</b>Q4 B（Rusakov→Melnikov）、Q6（Melnikov House 材料）。若给“spiral tower”答 Tatlin；给“commune house”答 Narkomfin；给“fan-shaped workers’ club”答 Rusakov。</div>
+<div class="exam"><b>考点落点：</b>Q4 B（<a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov</a>→Melnikov）、Q6（<a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p58" title="打开 PPT 逐页双语讲解 · P.58 · 梅尔尼科夫住宅">Melnikov House</a> 材料）。若给“spiral tower”答 Tatlin；给“commune house”答 <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin</a>；给“fan-shaped workers’ club”答 <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov</a>。</div>
 
 <!-- CH8 -->
 <h3><span class="num">Ch.8</span>魏玛德国：住宅作为公共政策与“光的建筑” <span class="small">Weimar Germany &amp; Bruno Taut（第 13 讲）</span></h3>
@@ -698,11 +785,11 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/britz.jpg" alt="Hufeisensiedlung"></div><div class="body">
-    <div class="name">Hufeisensiedlung Britz <span>布里茨“马蹄形”住宅区</span></div><div class="meta">Bruno Taut &amp; Martin Wagner · 1925–30 · Berlin-Neukölln</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">Hufeisensiedlung Britz</a> <span><a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">布里茨“马蹄形”住宅区</a></span></div><div class="meta">Bruno Taut &amp; Martin Wagner · 1925–30 · Berlin-Neukölln</div>
     <p><b>马蹄形（horseshoe）围合中央草坪</b> + 外围联排：花同色系墙面、红砖、门窗色彩节奏；<b>公共绿地—半私密庭院—私有花园</b>的层次（threshold）。2008 年列入 UNESCO 世界遗产。原卷 Q4 A 的答案：Bruno Taut。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/frankfurt_kitchen.jpg" alt="Frankfurt Kitchen"></div><div class="body">
-    <div class="name">The Frankfurt Kitchen <span>法兰克福厨房</span></div><div class="meta">Margarete Schütte-Lihotzky · 1926 · Frankfurt（Ernst May 的“新法兰克福”）</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 许特-利霍茨基：法兰克福厨房">The Frankfurt Kitchen</a> <span><a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 许特-利霍茨基：法兰克福厨房">法兰克福厨房</a></span></div><div class="meta">Margarete Schütte-Lihotzky · 1926 · Frankfurt（Ernst May 的“新法兰克福”）</div>
     <p>约 6.5 ㎡ 的标准厨房：<b>科学管理（Taylorism）+ 嵌入式橱柜 + 流水线动线</b>。住宅从“风格”变成“效率与健康的设备”。→ 与 Taut 的“人情色彩”形成互补：一个管感受，一个管流程。</p></div></div>
 </div>
 <div class="box">
@@ -711,44 +798,44 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
   <b>Ernst May：</b>法兰克福集体住宅（Römerstadt / Praunheim）+ <b>标准化、最低限住宅</b>、光与空气。<br>
   <b>Ludwig Hilberseimer：</b>更激进的工业化/高层化（Vertical City 1924；Mischbebauung 1930）——住宅变成城市规划的数学。</p>
 </div>
-<div class="exam"><b>考点落点：</b>Q4 A；若问“Weimar Constitution 的住房条款”答 Article 155；若问“法兰克福厨房”答 Schütte-Lihotzky / 1926。</div>
+<div class="exam"><b>考点落点：</b>Q4 A；若问“Weimar Constitution 的住房条款”答 Article 155；若问“<a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 许特-利霍茨基：法兰克福厨房">法兰克福厨房</a>”答 Schütte-Lihotzky / 1926。</div>
 
 <!-- CH9 -->
 <h3><span class="num">Ch.9</span>Mies van der Rohe：从巴塞罗那到“几乎无物” <span class="small">Mies 1–2（第 14a、14b 讲）</span></h3>
 <div class="thesis">
-  <div class="en">“We do not recognize problems of form, only problems of building.” Skin and skeleton, a free-flowing space and a universal steel frame—from the Barcelona Pavilion to Farnsworth, Crown Hall, Seagram and the Neue Nationalgalerie.</div>
-  <div class="zh">“我们不承认形式问题，只承认建造问题。”皮肤与骨架、自由流动的空间、普世的钢框架——从巴塞罗那馆到范斯沃斯、克朗楼、西格拉姆与柏林新国家美术馆。</div>
+  <div class="en">“We do not recognize problems of form, only problems of building.” Skin and skeleton, a free-flowing space and a universal steel frame—from the <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a> to <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth</a>, <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p2" title="打开 PPT 逐页双语讲解 · P.2 · 克朗楼（IIT 校园，芝加哥）">Crown Hall</a>, <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p30" title="打开 PPT 逐页双语讲解 · P.30 · 西格拉姆大厦（1958）">Seagram</a> and the <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p43" title="打开 PPT 逐页双语讲解 · P.43 · 新国家美术馆（柏林，1968）">Neue Nationalgalerie</a>.</div>
+  <div class="zh">“我们不承认形式问题，只承认建造问题。”皮肤与骨架、自由流动的空间、普世的钢框架——从<a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">巴塞罗那馆</a>到<a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">范斯沃斯</a>、<a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p2" title="打开 PPT 逐页双语讲解 · P.2 · 克朗楼（IIT 校园，芝加哥）">克朗楼</a>、<a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p30" title="打开 PPT 逐页双语讲解 · P.30 · 西格拉姆大厦（1958）">西格拉姆</a>与<a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p43" title="打开 PPT 逐页双语讲解 · P.43 · 新国家美术馆（柏林，1968）">柏林新国家美术馆</a>。</div>
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/barcelona.jpg" alt="Barcelona Pavilion"></div><div class="body">
-    <div class="name">Barcelona Pavilion (German Pavilion) <span>巴塞罗那德国馆</span></div><div class="meta">Mies van der Rohe &amp; Lilly Reich · 1928–29 · Barcelona（1986 重建）</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a> (<a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">German Pavilion</a>) <span><a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">巴塞罗那德国馆</a></span></div><div class="meta">Mies van der Rohe &amp; Lilly Reich · 1928–29 · Barcelona（1986 重建）</div>
     <p><b>8 根十字形镀铬钢柱</b> + 缟玛瑙墙 + 玻璃 + 两个水池 + Georg Kolbe 雕塑《Morgen》。墙不围合空间而<b>引导流动</b>；水、石、玻璃反射把内外连成一体。→ 原卷 Q3 答案（B + F）。</p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/barcelona_plan.jpg" alt="Barcelona Pavilion plan"></div><div class="body">
-    <div class="name">Barcelona Pavilion, Plan <span>平面（识图用）</span></div><div class="meta">Mies van der Rohe · 1928–29</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a>, Plan <span>平面（识图用）</span></div><div class="meta">Mies van der Rohe · 1928–29</div>
     <p>识图：<b>左上角小服务块 + 一条长墙 + 右侧大网格铺地 + 端部水池</b>。墙线彼此错位、不闭合——这就是“free plan”的极端（与原卷 Q7 A 一致）。</p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/tugendhat.jpg" alt="Tugendhat"></div><div class="body">
-    <div class="name">Villa Tugendhat <span>图根哈特住宅</span></div><div class="meta">Mies van der Rohe &amp; Lilly Reich · 1928–30 · Brno, Czechoslovakia</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 图根哈特住宅（布尔诺，1928-30）">Villa Tugendhat</a> <span><a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 图根哈特住宅（布尔诺，1928-30）">图根哈特住宅</a></span></div><div class="meta">Mies van der Rohe &amp; Lilly Reich · 1928–30 · Brno, Czechoslovakia</div>
     <p>坡地上的三层住宅：<b>钢柱 + 大片落地玻璃 + 缟玛瑙墙 + 转动图书馆</b>；起居层完全开放、与花园对视。Mies 的“流动空间”从展亭走进真实住宅。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/farnsworth.jpg" alt="Farnsworth"></div><div class="body">
-    <div class="name">Farnsworth House <span>范斯沃斯住宅</span></div><div class="meta">Mies van der Rohe · 1946–51 · Plano, Illinois</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth House</a> <span><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">范斯沃斯住宅</a></span></div><div class="meta">Mies van der Rohe · 1946–51 · Plano, Illinois</div>
     <p>草地上的玻璃盒子：<b>8 根白色钢柱 + 悬挑的屋顶/平台 + 独立木核心</b>；玻璃与外界无阻隔，柱退到内部形成“无柱的外廊”。原卷 Q4 E 的答案。识图：两片平行矩形（住宅+露台）+ 中央小核心。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/crown_hall.jpg" alt="Crown Hall"></div><div class="body">
-    <div class="name">Crown Hall, IIT <span>克朗楼（伊利诺伊理工学院）</span></div><div class="meta">Mies van der Rohe · 1950–56（slide: 1958）· Chicago</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p2" title="打开 PPT 逐页双语讲解 · P.2 · 克朗楼（IIT 校园，芝加哥）">Crown Hall, IIT</a> <span><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p2" title="打开 PPT 逐页双语讲解 · P.2 · 克朗楼（IIT 校园，芝加哥）">克朗楼</a>（伊利诺伊理工学院）</span></div><div class="meta">Mies van der Rohe · 1950–56（slide: 1958）· Chicago</div>
     <p>“<b>Universal space</b>”：无柱的 36.6×67 m 大厅，由外露钢板梁悬挂屋顶，玻璃围合、服务核心在地下。Mies 在 IIT 校园规划的总宣言。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/seagram.jpg" alt="Seagram"></div><div class="body">
-    <div class="name">Seagram Building <span>西格拉姆大厦</span></div><div class="meta">Mies van der Rohe (with Philip Johnson) · 1958 · New York</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p30" title="打开 PPT 逐页双语讲解 · P.30 · 西格拉姆大厦（1958）">Seagram Building</a> <span><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p30" title="打开 PPT 逐页双语讲解 · P.30 · 西格拉姆大厦（1958）">西格拉姆大厦</a></span></div><div class="meta">Mies van der Rohe (with Philip Johnson) · 1958 · New York</div>
     <p>38 层、<b>青铜+深色玻璃幕墙</b>；把结构退后、立面由型钢竖条构成；底部架空形成广场（plaza）并设对称喷泉。现代主义“公司总部”的范式，也定义了纽约 Park Avenue 的天际线。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/neue_nat.jpg" alt="Neue Nationalgalerie"></div><div class="body">
-    <div class="name">Neue Nationalgalerie <span>柏林新国家美术馆</span></div><div class="meta">Mies van der Rohe · 1968 · Berlin</div>
-    <p>正方形玻璃大厅（65×65 m）由 <b>8 根十字钢柱</b>支撑，屋面厚板像“神庙的檐部”；展厅藏在地下。Mies 晚年把巴塞罗那馆的“亭”放大成一座“现代神庙”。</p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p43" title="打开 PPT 逐页双语讲解 · P.43 · 新国家美术馆（柏林，1968）">Neue Nationalgalerie</a> <span><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p43" title="打开 PPT 逐页双语讲解 · P.43 · 新国家美术馆（柏林，1968）">柏林新国家美术馆</a></span></div><div class="meta">Mies van der Rohe · 1968 · Berlin</div>
+    <p>正方形玻璃大厅（65×65 m）由 <b>8 根十字钢柱</b>支撑，屋面厚板像“神庙的檐部”；展厅藏在地下。Mies 晚年把<a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">巴塞罗那馆</a>的“亭”放大成一座“现代神庙”。</p></div></div>
 </div>
-<div class="exam"><b>考点落点：</b>Q3（8 根十字柱）；Q4 E（Farnsworth→Mies）。按时间能排：Barcelona 1929 → Tugendhat 1930 → Farnsworth 1951 → Crown Hall 1956 → Seagram 1958 → Neue Nationalgalerie 1968。</div>
+<div class="exam"><b>考点落点：</b>Q3（8 根十字柱）；Q4 E（<a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth</a>→Mies）。按时间能排：Barcelona 1929 → <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 图根哈特住宅（布尔诺，1928-30）">Tugendhat</a> 1930 → <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth</a> 1951 → <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p2" title="打开 PPT 逐页双语讲解 · P.2 · 克朗楼（IIT 校园，芝加哥）">Crown Hall</a> 1956 → <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p30" title="打开 PPT 逐页双语讲解 · P.30 · 西格拉姆大厦（1958）">Seagram</a> 1958 → <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p43" title="打开 PPT 逐页双语讲解 · P.43 · 新国家美术馆（柏林，1968）">Neue Nationalgalerie</a> 1968。</div>
 
 <!-- CH10 -->
 <h3><span class="num">Ch.10</span>极权国家：意大利与苏联的建筑作为政权语言 <span class="small">Architecture and Totalitarian States（第 15 讲）</span></h3>
@@ -758,23 +845,23 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/casa_fascio.jpg" alt="Casa del Fascio"></div><div class="body">
-    <div class="name">Casa del Fascio <span>法西斯宫（科莫）</span></div><div class="meta">Giuseppe Terragni · 1932–36 · Como, Italy</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p60" title="打开 PPT 逐页双语讲解 · P.60 · 图版：具体艺术与几何抽象（一）">Casa del Fascio</a> <span><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p60" title="打开 PPT 逐页双语讲解 · P.60 · 图版：具体艺术与几何抽象（一）">法西斯宫</a>（科莫）</span></div><div class="meta">Giuseppe Terragni · 1932–36 · Como, Italy</div>
     <p>“<b>玻璃宅</b>”：33×33 m 立方体，混凝土框架 + 比例严密的网格立面 + 中央天井；把法西斯宣传的“透明/公开”转译为 rationalist 的抽象几何（Mondrian 式）。原卷 Q5 F（“giving a language to the skeleton structure”）的对应建筑。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/colosseo.jpg" alt="Palazzo della Civilta Italiana"></div><div class="body">
-    <div class="name">Palazzo della Civiltà Italiana <span>意大利文明宫（“方形斗兽场”）</span></div><div class="meta">Giovanni Guerrini, Ernesto La Padula, Mario Romano · 1938–40 · EUR, Rome</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p73" title="打开 PPT 逐页双语讲解 · P.73 · 阿尔比尼等，意大利文明宫方案（图版）">Palazzo della Civiltà Italiana</a> <span><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p73" title="打开 PPT 逐页双语讲解 · P.73 · 阿尔比尼等，意大利文明宫方案（图版）">意大利文明宫</a>（“方形斗兽场”）</span></div><div class="meta">Giovanni Guerrini, Ernesto La Padula, Mario Romano · 1938–40 · EUR, Rome</div>
     <p>6 层、每面 9 开间的<b>拱券网格</b>，白色石灰华：把罗马斗兽场的“拱”抽象成纯粹重复的立面符号。为 1942 年罗马世博会（E42）而建，是意大利极权“现代古典主义”的图标。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/palace_soviet.jpg" alt="Palace of the Soviets"></div><div class="body">
-    <div class="name">Palace of the Soviets <span>苏维埃宫（竞赛方案）</span></div><div class="meta">Boris Iofan · 1931（未建）· Moscow</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p136" title="打开 PPT 逐页双语讲解 · P.136 · 约凡，苏维埃宫方案，1931">Palace of the Soviets</a> <span><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p136" title="打开 PPT 逐页双语讲解 · P.136 · 约凡，苏维埃宫方案，1931">苏维埃宫</a>（竞赛方案）</span></div><div class="meta">Boris Iofan · 1931（未建）· Moscow</div>
     <p>在拆除的基督救世主大教堂原址上，计划建 415 m 的<b>斯大林式高塔 + 列宁巨像</b>：社会主义现实主义的“宫殿”企图压过美国摩天楼。1931 竞赛是苏联从先锋派转向国家古典主义的转折点。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/metro.jpg" alt="Mayakovskaya Metro"></div><div class="body">
-    <div class="name">Metro Mayakovskaya <span>马雅可夫斯基地铁站</span></div><div class="meta">Alexey Dushkin · 1935–38 · Moscow</div>
-    <p>“<b>人民的宫殿</b>”：不锈钢拱柱 + 马赛克穹顶 + 灯具；把地铁从基础设施变成国家的神圣空间（社会现实主义装饰）。同期的 VDNKh（1939）与 Lomonosov University（1949–53， Rudnev）都是“历史样式 + 巨型规模”。</p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p147" title="打开 PPT 逐页双语讲解 · P.147 · 马雅可夫斯基地铁站，A. 杜什金">Metro Mayakovskaya</a> <span><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p147" title="打开 PPT 逐页双语讲解 · P.147 · 马雅可夫斯基地铁站，A. 杜什金">马雅可夫斯基地铁站</a></span></div><div class="meta">Alexey Dushkin · 1935–38 · Moscow</div>
+    <p>“<b>人民的宫殿</b>”：不锈钢拱柱 + 马赛克穹顶 + 灯具；把地铁从基础设施变成国家的神圣空间（社会现实主义装饰）。同期的 VDNKh（1939）与 <a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p157" title="打开 PPT 逐页双语讲解 · P.157 · 莫斯科罗蒙诺索夫大学（莫斯科大学主楼）">Lomonosov University</a>（1949–53， Rudnev）都是“历史样式 + 巨型规模”。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/lomonosov.jpg" alt="Lomonosov University"></div><div class="body">
-    <div class="name">Lomonosov University (Moscow State University) <span>罗蒙诺索夫大学（莫大主楼）</span></div><div class="meta">Lev Rudnev et al. · 1949–53 · Moscow</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p157" title="打开 PPT 逐页双语讲解 · P.157 · 莫斯科罗蒙诺索夫大学（莫斯科大学主楼）">Lomonosov University</a> (<a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p157" title="打开 PPT 逐页双语讲解 · P.157 · 莫斯科罗蒙诺索夫大学（莫斯科大学主楼）">Moscow State University</a>) <span><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p157" title="打开 PPT 逐页双语讲解 · P.157 · 莫斯科罗蒙诺索夫大学（莫斯科大学主楼）">罗蒙诺索夫大学</a>（<a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p157" title="打开 PPT 逐页双语讲解 · P.157 · 莫斯科罗蒙诺索夫大学（莫斯科大学主楼）">莫大主楼</a>）</span></div><div class="meta">Lev Rudnev et al. · 1949–53 · Moscow</div>
     <p>“七姐妹”最高的一座：中央塔 + 两翼 + 尖顶，斯大林式“社会主义现实主义”的峰值。把历史哥特/古典的轮廓包装进钢筋混凝土的苏联国家机器。</p></div></div>
 </div>
 <div class="exam"><b>考点落点：</b>第 15 讲的核心句是“<b>heterogeneity and complexity</b>”：所谓“极权风格”并不统一（Terragni 的理性主义 vs 方形斗兽场 vs 斯大林式古典）。若给两座建筑比较，答“same politics, different aesthetics”。</div>
@@ -787,11 +874,11 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/nervi_sport.jpg" alt="Palazzetto dello Sport"></div><div class="body">
-    <div class="name">Small Sports Hall (Palazzetto dello Sport) <span>小体育馆</span></div><div class="meta">Pier Luigi Nervi · 1958–60 · Rome（1960 Olympics）</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 罗马小体育宫（1958-60）">Small Sports Hall</a> (<a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 罗马小体育宫（1958-60）">Palazzetto dello Sport</a>) <span><a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 罗马小体育宫（1958-60）">小体育馆</a></span></div><div class="meta">Pier Luigi Nervi · 1958–60 · Rome（1960 Olympics）</div>
     <p>直径 60 m 的<b>肋壳穹顶</b>：预制混凝土肋从环梁呈放射状伸出，像一把“伞”。把受力路径变成天花图案——1960 罗马奥运会的“意大利经济奇迹”建筑；同类还有 Large Sports Hall（Palazzo dello Sport, 1960）。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/palazzo_lavoro.jpg" alt="Palazzo del Lavoro"></div><div class="body">
-    <div class="name">Palazzo del Lavoro <span>劳动宫</span></div><div class="meta">Pier Luigi Nervi (with Gino Covre, Mario Desideri) · 1959–61 · Turin</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 都灵劳动宫（1959-61）">Palazzo del Lavoro</a> <span><a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 都灵劳动宫（1959-61）">劳动宫</a></span></div><div class="meta">Pier Luigi Nervi (with Gino Covre, Mario Desideri) · 1959–61 · Turin</div>
     <p>正方形大厅（约 40×40 m 柱网）由 <b>16 根蘑菇形巨柱</b>托起，柱与天花的受力扩散形态直接成为立面/空间秩序。是“<b>structure as architecture</b>”的宣言。</p></div></div>
 </div>
 <div class="box">
@@ -809,56 +896,56 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/paimio.jpg" alt="Paimio"></div><div class="body">
-    <div class="name">Paimio Sanatorium <span>帕伊米奥结核病疗养院</span></div><div class="meta">Alvar Aalto · 1929–33 · Paimio, Finland</div>
-    <p>功能主义杰作：<b>病房翼双面采光、屋顶日光浴阳台、波浪形天花（声学）</b>、防结核的弧面家具（Paimio chair）。建筑是“医疗设备”，同时也是风景中的白色雕塑。识图：长条病房翼 + 端部弧形体量。</p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 帕伊米奥结核病疗养院（1929-33）">Paimio Sanatorium</a> <span><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 帕伊米奥结核病疗养院（1929-33）">帕伊米奥结核病疗养院</a></span></div><div class="meta">Alvar Aalto · 1929–33 · <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 帕伊米奥结核病疗养院（1929-33）">Paimio</a>, Finland</div>
+    <p>功能主义杰作：<b>病房翼双面采光、屋顶日光浴阳台、波浪形天花（声学）</b>、防结核的弧面家具（<a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 帕伊米奥结核病疗养院（1929-33）">Paimio</a> chair）。建筑是“医疗设备”，同时也是风景中的白色雕塑。识图：长条病房翼 + 端部弧形体量。</p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/viipuri_plan.jpg" alt="Viipuri Library"></div><div class="body">
-    <div class="name">Viipuri City Library <span>维堡市立图书馆</span></div><div class="meta">Alvar Aalto · 1927–35 · Viipuri (Vyborg)</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p13" title="打开 PPT 逐页双语讲解 · P.13 · 维堡市图书馆（1927-35）">Viipuri City Library</a> <span><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p13" title="打开 PPT 逐页双语讲解 · P.13 · 维堡市图书馆（1927-35）">维堡市立图书馆</a></span></div><div class="meta">Alvar Aalto · 1927–35 · <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p13" title="打开 PPT 逐页双语讲解 · P.13 · 维堡市图书馆（1927-35）">Viipuri</a> (Vyborg)</div>
     <p>功能分区（阅读、儿童、借阅、办公）与“<b>光的设计</b>”：圆形天窗、波浪形声学天花、下沉阅读厅。平面呈围合式 L/三合院，与“北欧古典主义”向功能主义过渡。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/villa_mairea.jpg" alt="Villa Mairea"></div><div class="body">
-    <div class="name">Villa Mairea <span>玛丽亚别墅</span></div><div class="meta">Alvar Aalto · 1938–39 · Noormarkku, Finland</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 迈拉别墅（诺尔马克，1938-39）">Villa Mairea</a> <span><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 迈拉别墅（诺尔马克，1938-39）">玛丽亚别墅</a></span></div><div class="meta">Alvar Aalto · 1938–39 · Noormarkku, Finland</div>
     <p>“<b>in the forest</b>”：钢柱被藤条包裹、木格栅、草皮屋顶、曲线泳池——把野森林/农舍与主题住宅叠合。材料（木/砖/白墙/钢）的触感是现代性的另一种来源。</p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/baker_plan.jpg" alt="Baker House plan"></div><div class="body">
-    <div class="name">Baker House, MIT <span>贝克公寓</span></div><div class="meta">Alvar Aalto · 1946–49 · Cambridge, Massachusetts, USA</div>
-    <p><b>蛇形平面 + 两端锯齿</b>：每间宿舍房错位朝外，争取河景与阳光；红砖粗犷、窗洞自由。→ 原卷 Q8 的图就是它（Aalto / Baker House, MIT / USA）。</p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House, MIT</a> <span><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">贝克公寓</a></span></div><div class="meta">Alvar Aalto · 1946–49 · Cambridge, Massachusetts, USA</div>
+    <p><b>蛇形平面 + 两端锯齿</b>：每间宿舍房错位朝外，争取河景与阳光；红砖粗犷、窗洞自由。→ 原卷 Q8 的图就是它（Aalto / <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House, MIT</a> / USA）。</p></div></div>
 
   <div class="card plan"><div class="img"><img src="assets/saynatsalo.jpg" alt="Saynatsalo"></div><div class="body">
-    <div class="name">Säynätsalo Town Hall <span>赛奈约基市政厅</span></div><div class="meta">Alvar Aalto · 1948–52 · Säynätsalo, Finland</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p80" title="打开 PPT 逐页双语讲解 · P.80 · 赛奈约基市政厅（1948-52）">Säynätsalo Town Hall</a> <span><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p80" title="打开 PPT 逐页双语讲解 · P.80 · 赛奈约基市政厅（1948-52）">赛奈约基市政厅</a></span></div><div class="meta">Alvar Aalto · 1948–52 · <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p80" title="打开 PPT 逐页双语讲解 · P.80 · 赛奈约基市政厅（1948-52）">Säynätsalo</a>, Finland</div>
     <p>红砖院落 + 抬高的议会厅（council chamber）：<b>“town hall as a small acropolis”</b>，庭院是公共生活的舞台；粗砖、木构、自然光。乡土材料承载民主仪式。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/muuratsalo.jpg" alt="Muuratsalo"></div><div class="body">
-    <div class="name">Experimental House, Muuratsalo <span>穆拉察洛实验住宅</span></div><div class="meta">Alvar Aalto · 1952–53 · Finland</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p61" title="打开 PPT 逐页双语讲解 · P.61 · 穆拉察洛实验住宅（1952-53）">Experimental House, Muuratsalo</a> <span><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p61" title="打开 PPT 逐页双语讲解 · P.61 · 穆拉察洛实验住宅（1952-53）">穆拉察洛实验住宅</a></span></div><div class="meta">Alvar Aalto · 1952–53 · Finland</div>
     <p>“<b>Courtyard house</b>”：方形平面围绕一个小院，砖墙拼贴各种小幅面瓷砖实验；是 Aalto 对“材料—建造—心理”的私人实验室。识图：回字形平面 + 中庭。</p></div></div>
 </div>
-<div class="exam"><b>考点落点：</b>Q8（Baker House→Aalto→USA）。把 Aalto 与 Mies/Nervi 区分：<b>Aalto 靠材料、光、场地与身体；Nervi 靠结构；Mies 靠骨架与虚空。</b></div>
+<div class="exam"><b>考点落点：</b>Q8（<a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House</a>→Aalto→USA）。把 Aalto 与 Mies/Nervi 区分：<b>Aalto 靠材料、光、场地与身体；Nervi 靠结构；Mies 靠骨架与虚空。</b></div>
 
 <!-- CH13 -->
 <h3><span class="num">Ch.13</span>Brasília：现代性的输出与“民族形象” <span class="small">Brasília &amp; Brazil（第 18 讲）</span></h3>
 <div class="thesis">
-  <div class="en">Modernism is exported and nationalized: a capital built in 41 months as the image of a nation—Costa’s Plano Piloto and Niemeyer’s curved concrete monuments.</div>
-  <div class="zh">现代主义被输出又被“民族化”：41 个月建成的首都成为国家形象——Costa 的“Plano Piloto”与 Niemeyer 的曲线混凝土纪念物。</div>
+  <div class="en">Modernism is exported and nationalized: a capital built in 41 months as the image of a nation—Costa’s <a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p5" title="打开 PPT 逐页双语讲解 · P.5 · 科斯塔：Plano Piloto（1957）与纪念轴">Plano Piloto</a> and Niemeyer’s curved concrete monuments.</div>
+  <div class="zh">现代主义被输出又被“民族化”：41 个月建成的首都成为国家形象——Costa 的“<a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p5" title="打开 PPT 逐页双语讲解 · P.5 · 科斯塔：Plano Piloto（1957）与纪念轴">Plano Piloto</a>”与 Niemeyer 的曲线混凝土纪念物。</div>
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/plano_piloto.jpg" alt="Plano Piloto"></div><div class="body">
-    <div class="name">Plano Piloto <span>巴西利亚“试点规划”（十字/飞机形）</span></div><div class="meta">Lúcio Costa · 1957 · Brasília, Brazil</div>
-    <p>两条轴线：<b>Eixo Monumental（巴西利亚大教堂/三权广场/部委）</b>与 <b>Eixo Rodoviário（弯曲的住宅翼 + superquadras）</b>。把柯布的“光辉城市”压缩成一座国家首都：尺度巨大、功能分区、绿地包围。</p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p5" title="打开 PPT 逐页双语讲解 · P.5 · 科斯塔：Plano Piloto（1957）与纪念轴">Plano Piloto</a> <span><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p5" title="打开 PPT 逐页双语讲解 · P.5 · 科斯塔：Plano Piloto（1957）与纪念轴">巴西利亚“试点规划”</a>（十字/飞机形）</span></div><div class="meta">Lúcio Costa · 1957 · Brasília, Brazil</div>
+    <p>两条轴线：<b>Eixo Monumental（<a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p44" title="打开 PPT 逐页双语讲解 · P.44 · 大教堂（外观）">巴西利亚大教堂</a>/三权广场/部委）</b>与 <b>Eixo Rodoviário（弯曲的住宅翼 + superquadras）</b>。把柯布的“光辉城市”压缩成一座国家首都：尺度巨大、功能分区、绿地包围。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/pampulha.jpg" alt="Pampulha"></div><div class="body">
-    <div class="name">Igreja de São Francisco de Assis, Pampulha <span>潘普利亚圣方济各教堂</span></div><div class="meta">Oscar Niemeyer · 1940–42 · Belo Horizonte, Brazil</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p14" title="打开 PPT 逐页双语讲解 · P.14 · 尼迈耶：圣方济各·阿西西教堂（潘普利亚，1943）">Igreja de São Francisco de Assis</a>, <a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p14" title="打开 PPT 逐页双语讲解 · P.14 · 尼迈耶：圣方济各·阿西西教堂（潘普利亚，1943）">Pampulha</a> <span><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p14" title="打开 PPT 逐页双语讲解 · P.14 · 尼迈耶：圣方济各·阿西西教堂（潘普利亚，1943）">潘普利亚圣方济各教堂</a></span></div><div class="meta">Oscar Niemeyer · 1940–42 · Belo Horizonte, Brazil</div>
     <p>Niemeyer 的第一件国际名作：<b>抛物线拱 + 蓝色瓷砖壁画（Portinari）+ 曲线屋面</b>；结构 Joaquim Cardozo，景观 Burle Marx。巴西现代主义 = 科尔布西耶的语法 + 巴西的曲线与色彩。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/alvorada.jpg" alt="Palacio da Alvorada"></div><div class="body">
-    <div class="name">Palácio da Alvorada <span>黎明宫（总统官邸）</span></div><div class="meta">Oscar Niemeyer · 1957 · Brasília</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 黎明宫（总统官邸，1957）">Palácio da Alvorada</a> <span><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 黎明宫（总统官邸，1957）">黎明宫</a>（总统官邸）</span></div><div class="meta">Oscar Niemeyer · 1957 · Brasília</div>
     <p>玻璃盒 + 外露白色细柱（pilotis）+ 金属曲线遮阳板：把柯布的“自由立面”变成巴西的“热带现代主义”。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/congress.jpg" alt="National Congress"></div><div class="body">
-    <div class="name">National Congress <span>国民议会大厦</span></div><div class="meta">Oscar Niemeyer · 1958 · Brasília</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p38" title="打开 PPT 逐页双语讲解 · P.38 · 国民议会——参议院">National Congress</a> <span><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p38" title="打开 PPT 逐页双语讲解 · P.38 · 国民议会——参议院">国民议会大厦</a></span></div><div class="meta">Oscar Niemeyer · 1958 · Brasília</div>
     <p>“<b>碗与穹顶</b>”：众议院向上开口的碗、参议院向下的穹顶 + 两座垂直办公楼；把立法/两院的功能翻译成最容易被媒体传播的几何符号。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/cathedral.jpg" alt="Brasilia Cathedral"></div><div class="body">
-    <div class="name">Cathedral of Brasília <span>巴西利亚大教堂</span></div><div class="meta">Oscar Niemeyer · 1958–70 · Brasília</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p44" title="打开 PPT 逐页双语讲解 · P.44 · 大教堂（外观）">Cathedral of Brasília</a> <span><a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p44" title="打开 PPT 逐页双语讲解 · P.44 · 大教堂（外观）">巴西利亚大教堂</a></span></div><div class="meta">Oscar Niemeyer · 1958–70 · Brasília</div>
     <p>16 根混凝土肋围成的<b>双曲面（hyperboloid）结构</b>，玻璃与蓝色瓷砖填满肋间；入口下沉。现代技术 + 巴西色彩 + 天主教仪式 = “全球现代性”的国家版本。</p></div></div>
 </div>
 <div class="exam"><b>考点落点：</b>Q5 A（Modernity becomes a global phenomenon→2 Brasília）。背景事件：1956 JK 就任；1957 Costa 竞赛中选；1960.4.21 迁都；1964 政变。再记：MES 教育卫生部（1937–42，LC 顾问）与 “Brazil Builds”(MoMA, 1943) 是输出的起点。</div>
@@ -871,25 +958,25 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div>
 <div class="cards">
   <div class="card"><div class="img"><img src="assets/jaoul.jpg" alt="Maisons Jaoul"></div><div class="body">
-    <div class="name">Maisons Jaoul <span>若尔住宅</span></div><div class="meta">Le Corbusier · 1954–56 · Neuilly-sur-Seine, Paris</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p1" title="打开 PPT 逐页双语讲解 · P.1 · 两副面孔：新精神馆与若尔住宅">Maisons Jaoul</a> <span><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p1" title="打开 PPT 逐页双语讲解 · P.1 · 两副面孔：新精神馆与若尔住宅">若尔住宅</a></span></div><div class="meta">Le Corbusier · 1954–56 · Neuilly-sur-Seine, Paris</div>
     <p>“<b>béton brut（原始混凝土）</b> + 砖 + 加泰罗尼亚拱”：五要点退场，材料与建造痕迹成为主角；从此 Le Corbusier 被称为“粗野主义之源”（尽管他本人不愿被贴标签）。</p></div></div>
 
   <div class="card"><div class="img"><img src="assets/ronchamp.jpg" alt="Ronchamp"></div><div class="body">
-    <div class="name">Chapelle Notre-Dame du Haut, Ronchamp <span>朗香教堂</span></div><div class="meta">Le Corbusier · 1950–55 · Ronchamp, France</div>
-    <p>弯曲的白色墙体、深凹窗洞、双曲屋面/墙（与工程师 André Maisonnier 等合作）、声学雕塑。→ 从“机器”转向“雕塑/身体/光”。<b>考点：与 Villa Savoye 对比，说明 LC 的观念转变。</b></p></div></div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 朗香教堂">Chapelle Notre-Dame du Haut, Ronchamp</a> <span><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 朗香教堂">朗香教堂</a></span></div><div class="meta">Le Corbusier · 1950–55 · <a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 朗香教堂">Ronchamp</a>, France</div>
+    <p>弯曲的白色墙体、深凹窗洞、双曲屋面/墙（与工程师 André Maisonnier 等合作）、声学雕塑。→ 从“机器”转向“雕塑/身体/光”。<b>考点：与 <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a> 对比，说明 LC 的观念转变。</b></p></div></div>
 
   <div class="card"><div class="img"><img src="assets/carpenter.jpg" alt="Carpenter Center"></div><div class="body">
-    <div class="name">Carpenter Center for the Visual Arts <span>卡彭特视觉艺术中心（哈佛）</span></div><div class="meta">Le Corbusier · 1959–62 · Cambridge, Massachusetts, USA</div>
+    <div class="name"><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p8" title="打开 PPT 逐页双语讲解 · P.8 · 卡彭特视觉艺术中心">Carpenter Center for the Visual Arts</a> <span><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p8" title="打开 PPT 逐页双语讲解 · P.8 · 卡彭特视觉艺术中心">卡彭特视觉艺术中心</a>（哈佛）</span></div><div class="meta">Le Corbusier · 1959–62 · Cambridge, Massachusetts, USA</div>
     <p>LC 在北美的唯一建成作品：一条 S 形坡道贯穿三层，建筑被横向的混凝土遮阳板（brise-soleil）与玻璃包裹；curator 的“建筑漫步”。</p></div></div>
 </div>
 <div class="box">
   <h4>Team X 三个关键词（第 19 讲后半）</h4>
   <p class="small" style="margin:0"><b>1) Urban network / cluster</b>— 城市是可生长的过程，不是一次性总图。<br>
   <b>2) Pedestrian zone / decks</b>— 人车分流、立体步行平台（Smithson, Hauptstadt Berlin 1956–57；Candilis-Josic-Woods 的 Caen-Hérouville 1961–62）。<br>
-  <b>3) Mat-building</b>— 低层、密集、可自由扩展的“织物”（Free University Berlin 1964–73；Le Corbusier 晚期的 Venice hospital 1964 也像 mat）。<br>
+  <b>3) Mat-building</b>— 低层、密集、可自由扩展的“织物”（<a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p38" title="打开 PPT 逐页双语讲解 · P.38 · 柏林自由大学">Free University Berlin</a> 1964–73；Le Corbusier 晚期的 Venice hospital 1964 也像 mat）。<br>
   → 对应第 1 讲的 <b>polysignificant modernism</b>：现代主义没有在战后“结束”，而是被同一代人改写。</p>
 </div>
-<div class="exam"><b>考点落点：</b>若问“战后 LC 转向什么”，用三词：<b>rough concrete, sculptural form, light</b>；若问“谁批判 CIAM 并设计 Free University Berlin”，答 <b>Team X / Candilis-Josic-Woods</b>。</div>
+<div class="exam"><b>考点落点：</b>若问“战后 LC 转向什么”，用三词：<b>rough concrete, sculptural form, light</b>；若问“谁批判 CIAM 并设计 <a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p38" title="打开 PPT 逐页双语讲解 · P.38 · 柏林自由大学">Free University Berlin</a>”，答 <b>Team X / Candilis-Josic-Woods</b>。</div>
 
 </div></section>
 
@@ -898,29 +985,29 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
   <div class="sec-head"><span class="no">03</span><h2>识图专项：12 张图，三秒说出答案</h2><span class="en">Plan Recognition Drill</span></div>
   <p class="lead" style="margin-top:0">识图题不要从细节看起，按三步走：<b>① 先看整体几何</b>（方正/风车/蛇形/马蹄/十字/圆形/锯齿）→ <b>② 再看核心元素</b>（柱网多少、有无庭院、坡道、弧形墙、水池、网格铺地）→ <b>③ 最后对应年代与课堂案例</b>。下面 12 张是最高频、也最可能变形重考的图。</p>
   <div class="pgrid">
-    <div class="pcard"><div class="img"><img src="assets/barcelona_plan.jpg" alt=""></div><div class="cap"><b>A. Barcelona Pavilion (1929)</b><span>Mies van der Rohe · Barcelona<br>长墙错位 + 右侧网格铺地 + 水池；8 十字柱。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/savoye_plans.jpg" alt=""></div><div class="cap"><b>B. Villa Savoye (1928–31)</b><span>Le Corbusier · Poissy<br>三层：底层弧玻璃+车库；二层方格露台；顶层半圆 solarium；坡道贯穿。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/dessau_plan.jpg" alt=""></div><div class="cap"><b>C. Bauhaus Dessau (1925–26)</b><span>Gropius · Germany<br>风车形：玻璃车间翼 + 桥 + 6 间盒子的长条翼（Q9 原图）。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/baker_plan.jpg" alt=""></div><div class="cap"><b>D. Baker House, MIT (1946–49)</b><span>Alvar Aalto · USA<br>蛇形砖楼 + 两端锯齿折线（Q8 原图）。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/la_roche_plan.jpg" alt=""></div><div class="cap"><b>E. Villa La Roche (1923–25)</b><span>Le Corbusier · Paris<br>两个错位的矩形 + 曲线坡道/夹桥：promenade architecturale。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/viipuri_plan.jpg" alt=""></div><div class="cap"><b>F. Viipuri Library (1927–35)</b><span>Alvar Aalto · Finland<br>L 形围合、扇形/下沉阅览厅、圆形天窗与波浪顶。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/tugendhat.jpg" alt=""></div><div class="cap"><b>G. Villa Tugendhat (1928–30)</b><span>Mies · Brno<br>坡地大玻璃面 + 2 根细柱 + 缟玛瑙墙 + 半圆形餐厅。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/johnson_wax.jpg" alt=""></div><div class="cap"><b>H. Johnson Wax (1936–39)</b><span>Wright · USA<br>圆角方形 + 满堂圆点柱（dendriform columns）+ 中央大厅。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/plano_piloto.jpg" alt=""></div><div class="cap"><b>I. Plano Piloto, Brasília (1957)</b><span>Lúcio Costa · Brazil<br>十字/飞机：一条纪念轴 + 两条弯曲住宅翼，落在湖边。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/narkomfin.jpg" alt=""></div><div class="cap"><b>J. Narkomfin (1928–30)</b><span>Ginzburg &amp; Milinis · USSR<br>长条住宅板楼 + 独立公共服务块 + 底层架空/屋顶花园。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/unity_plan.jpg" alt=""></div><div class="cap"><b>K. Unity Temple (1905–08)</b><span>Wright · USA<br>两个正方形平面（礼拜堂+教育翼）+ 顶光格板；整体混凝土。</span></div></div>
-    <div class="pcard"><div class="img"><img src="assets/larkin.jpg" alt=""></div><div class="cap"><b>L. Larkin Building (1902–06)</b><span>Wright · Buffalo<br>方形 + 中央天井，五层通高；外围砖墩 + 内部钢框架。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/barcelona_plan.jpg" alt=""></div><div class="cap"><b>A. <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a> (1929)</b><span>Mies van der Rohe · Barcelona<br>长墙错位 + 右侧网格铺地 + 水池；8 十字柱。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/savoye_plans.jpg" alt=""></div><div class="cap"><b>B. <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a> (1928–31)</b><span>Le Corbusier · Poissy<br>三层：底层弧玻璃+车库；二层方格露台；顶层半圆 solarium；坡道贯穿。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/dessau_plan.jpg" alt=""></div><div class="cap"><b>C. <a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">Bauhaus Dessau</a> (1925–26)</b><span>Gropius · Germany<br>风车形：玻璃车间翼 + 桥 + 6 间盒子的长条翼（Q9 原图）。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/baker_plan.jpg" alt=""></div><div class="cap"><b>D. <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House, MIT</a> (1946–49)</b><span>Alvar Aalto · USA<br>蛇形砖楼 + 两端锯齿折线（Q8 原图）。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/la_roche_plan.jpg" alt=""></div><div class="cap"><b>E. <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 拉罗什别墅：建筑漫步与空间序列">Villa La Roche</a> (1923–25)</b><span>Le Corbusier · Paris<br>两个错位的矩形 + 曲线坡道/夹桥：promenade architecturale。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/viipuri_plan.jpg" alt=""></div><div class="cap"><b>F. <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p13" title="打开 PPT 逐页双语讲解 · P.13 · 维堡市图书馆（1927-35）">Viipuri Library</a> (1927–35)</b><span>Alvar Aalto · Finland<br>L 形围合、扇形/下沉阅览厅、圆形天窗与波浪顶。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/tugendhat.jpg" alt=""></div><div class="cap"><b>G. <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 图根哈特住宅（布尔诺，1928-30）">Villa Tugendhat</a> (1928–30)</b><span>Mies · Brno<br>坡地大玻璃面 + 2 根细柱 + 缟玛瑙墙 + 半圆形餐厅。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/johnson_wax.jpg" alt=""></div><div class="cap"><b>H. <a class="blink" href="PPT逐页双语讲解/08_赖特.html#p82" title="打开 PPT 逐页双语讲解 · P.82 · 约翰逊制蜡公司行政楼（二）">Johnson Wax</a> (1936–39)</b><span>Wright · USA<br>圆角方形 + 满堂圆点柱（dendriform columns）+ 中央大厅。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/plano_piloto.jpg" alt=""></div><div class="cap"><b>I. <a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p5" title="打开 PPT 逐页双语讲解 · P.5 · 科斯塔：Plano Piloto（1957）与纪念轴">Plano Piloto</a>, Brasília (1957)</b><span>Lúcio Costa · Brazil<br>十字/飞机：一条纪念轴 + 两条弯曲住宅翼，落在湖边。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/narkomfin.jpg" alt=""></div><div class="cap"><b>J. <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin</a> (1928–30)</b><span>Ginzburg &amp; Milinis · USSR<br>长条住宅板楼 + 独立公共服务块 + 底层架空/屋顶花园。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/unity_plan.jpg" alt=""></div><div class="cap"><b>K. <a class="blink" href="PPT逐页双语讲解/08_赖特.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 联合教堂（二）：外观">Unity Temple</a> (1905–08)</b><span>Wright · USA<br>两个正方形平面（礼拜堂+教育翼）+ 顶光格板；整体混凝土。</span></div></div>
+    <div class="pcard"><div class="img"><img src="assets/larkin.jpg" alt=""></div><div class="cap"><b>L. <a class="blink" href="PPT逐页双语讲解/08_赖特.html#p44" title="打开 PPT 逐页双语讲解 · P.44 · （纯图）拉金大厦：图纸与剖面透视">Larkin Building</a> (1902–06)</b><span>Wright · Buffalo<br>方形 + 中央天井，五层通高；外围砖墩 + 内部钢框架。</span></div></div>
   </div>
 
   <div class="box">
     <h4>“不像平面”的图怎么认（照片/立面/剖面）</h4>
     <div class="twocol">
-      <p class="small" style="margin:0"><b>玻璃+铁网格式：</b>Crystal Palace（透明+白色框架）vs Galerie des Machines（三铰拱大跨）vs Palm House（弧顶温室）。<br>
-      <b>混凝土蘑菇柱：</b>Nervi（Palazzo del Lavoro / Palazzetto 的肋壳）vs Wright（Johnson Wax 的睡莲柱）。<br>
-      <b>弧形白墙：</b>Ronchamp（厚墙+深窗）vs Aalto（Saynatsalo 红砖院）。</p>
-      <p class="small" style="margin:0"><b>方盒子玻璃：</b>Farnsworth（白钢柱+平台）vs Crown Hall（黑钢+大屋顶）vs Neue Nationalgalerie（8 根十字柱+厚屋顶）。<br>
-      <b>古典拱券网格：</b>Palazzo della Civiltà Italiana（方形斗兽场）vs Casa del Fascio（纯方格立面）。<br>
-      <b>高塔：</b>Palace of Soviets（斯大林式）vs Seagram（ bronze/glass 幕墙）vs Tatlin（螺旋钢架）。</p>
+      <p class="small" style="margin:0"><b>玻璃+铁网格式：</b><a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a>（透明+白色框架）vs <a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 机器馆，巴黎，1889：迪泰尔与康塔曼">Galerie des Machines</a>（三铰拱大跨）vs <a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p10" title="打开 PPT 逐页双语讲解 · P.10 · 新结构类型——温室：邱园棕榈温室，1844-48">Palm House</a>（弧顶温室）。<br>
+      <b>混凝土蘑菇柱：</b>Nervi（<a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 都灵劳动宫（1959-61）">Palazzo del Lavoro</a> / <a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 罗马小体育宫（1958-60）">Palazzetto</a> 的肋壳）vs Wright（<a class="blink" href="PPT逐页双语讲解/08_赖特.html#p82" title="打开 PPT 逐页双语讲解 · P.82 · 约翰逊制蜡公司行政楼（二）">Johnson Wax</a> 的睡莲柱）。<br>
+      <b>弧形白墙：</b><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 朗香教堂">Ronchamp</a>（厚墙+深窗）vs Aalto（<a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p80" title="打开 PPT 逐页双语讲解 · P.80 · 赛奈约基市政厅（1948-52）">Saynatsalo</a> 红砖院）。</p>
+      <p class="small" style="margin:0"><b>方盒子玻璃：</b><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth</a>（白钢柱+平台）vs <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p2" title="打开 PPT 逐页双语讲解 · P.2 · 克朗楼（IIT 校园，芝加哥）">Crown Hall</a>（黑钢+大屋顶）vs <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p43" title="打开 PPT 逐页双语讲解 · P.43 · 新国家美术馆（柏林，1968）">Neue Nationalgalerie</a>（8 根十字柱+厚屋顶）。<br>
+      <b>古典拱券网格：</b><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p73" title="打开 PPT 逐页双语讲解 · P.73 · 阿尔比尼等，意大利文明宫方案（图版）">Palazzo della Civiltà Italiana</a>（方形斗兽场）vs <a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p60" title="打开 PPT 逐页双语讲解 · P.60 · 图版：具体艺术与几何抽象（一）">Casa del Fascio</a>（纯方格立面）。<br>
+      <b>高塔：</b>Palace of Soviets（斯大林式）vs <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p30" title="打开 PPT 逐页双语讲解 · P.30 · 西格拉姆大厦（1958）">Seagram</a>（ bronze/glass 幕墙）vs Tatlin（螺旋钢架）。</p>
     </div>
   </div>
 </div></section>
@@ -932,27 +1019,27 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
   <table>
     <tr><th>考题里可能出现的关键词 / 主题（EN）</th><th>建筑</th><th>建筑师</th><th>城市 / 国家</th></tr>
     <tr><td class="en">Modernity becomes a global phenomenon</td><td>Brasília</td><td>Lúcio Costa &amp; Oscar Niemeyer</td><td>Brazil</td></tr>
-    <tr><td class="en">Architecture of movement and sensory experience</td><td>Le Carceri / Campo Marzio</td><td>Giovanni Battista Piranesi</td><td>Italy</td></tr>
-    <tr><td class="en">End of classicism</td><td>Royal Saltworks / Barrières</td><td>Claude-Nicolas Ledoux</td><td>France</td></tr>
-    <tr><td class="en">New concept of architectural space</td><td>Villa La Roche / Villa Savoye</td><td>Le Corbusier</td><td>France</td></tr>
-    <tr><td class="en">Language of commercial architecture</td><td>Carson, Pirie, Scott Building</td><td>Louis Sullivan</td><td>USA（Chicago）</td></tr>
-    <tr><td class="en">Giving a language to the skeleton structure</td><td>Casa del Fascio</td><td>Giuseppe Terragni</td><td>Italy（Como）</td></tr>
-    <tr><td class="en">Crystal / prefabrication / modularity</td><td>Crystal Palace</td><td>Joseph Paxton</td><td>UK（London）</td></tr>
-    <tr><td class="en">Horseshoe housing / colour / garden city estate</td><td>Hufeisensiedlung Britz</td><td>Bruno Taut (+ M. Wagner)</td><td>Germany（Berlin）</td></tr>
-    <tr><td class="en">Fan-shaped workers’ club</td><td>Club Rusakov</td><td>Konstantin Melnikov</td><td>USSR（Moscow）</td></tr>
-    <tr><td class="en">Prairie house / organic architecture / cantilever</td><td>Robie House / Fallingwater</td><td>Frank Lloyd Wright</td><td>USA</td></tr>
-    <tr><td class="en">Steel and glass house / universal space</td><td>Farnsworth / Crown Hall</td><td>Mies van der Rohe</td><td>USA</td></tr>
-    <tr><td class="en">8 cruciform columns / flowing space</td><td>Barcelona Pavilion</td><td>Mies van der Rohe</td><td>Barcelona（Spain）</td></tr>
-    <tr><td class="en">Serpentine brick dormitory</td><td>Baker House, MIT</td><td>Alvar Aalto</td><td>USA</td></tr>
-    <tr><td class="en">Ribbed dome / form-resistance / ferrocemento</td><td>Palazzetto dello Sport / Palazzo del Lavoro</td><td>Pier Luigi Nervi</td><td>Italy</td></tr>
-    <tr><td class="en">Pinwheel plan / glass curtain wall workshop</td><td>Bauhaus Building Dessau</td><td>Walter Gropius</td><td>Germany</td></tr>
-    <tr><td class="en">Transitional communal house</td><td>Narkomfin</td><td>Ginzburg &amp; Milinis</td><td>USSR（Moscow）</td></tr>
-    <tr><td class="en">Brick cylinder / diamond windows / no concrete</td><td>Melnikov House</td><td>Konstantin Melnikov</td><td>USSR（Moscow）</td></tr>
-    <tr><td class="en">Square Colosseum / imperial classicism</td><td>Palazzo della Civiltà Italiana</td><td>Guerrini, La Padula, Romano</td><td>Italy（EUR, Rome）</td></tr>
-    <tr><td class="en">Socialist Realism / edifice of Soviet power</td><td>Palace of Soviets / Lomonosov University</td><td>Boris Iofan / Lev Rudnev</td><td>USSR（Moscow）</td></tr>
-    <tr><td class="en">Corporate modernism / bronze &amp; glass tower</td><td>Seagram Building</td><td>Mies van der Rohe</td><td>USA（New York）</td></tr>
-    <tr><td class="en">Béton brut / raw concrete postwar</td><td>Maisons Jaoul / Ronchamp</td><td>Le Corbusier</td><td>France</td></tr>
-    <tr><td class="en">Mat-building / Team X / pedestrian deck</td><td>Free University Berlin</td><td>Candilis, Josic, Woods</td><td>Germany（Berlin）</td></tr>
+    <tr><td class="en">Architecture of movement and sensory experience</td><td><a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p64" title="打开 PPT 逐页双语讲解 · P.64 · 阿尔克-塞南皇家盐场">Royal Saltworks</a> / Barrières</td><td>Claude-Nicolas Ledoux</td><td>France</td></tr>
+    <tr><td class="en">End of classicism</td><td><a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p33" title="打开 PPT 逐页双语讲解 · P.33 · 《想象的牢狱》（一）">Le Carceri</a> / Campo Marzio</td><td>Giovanni Battista Piranesi</td><td>Italy</td></tr>
+    <tr><td class="en">New concept of architectural space</td><td><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 拉罗什别墅：建筑漫步与空间序列">Villa La Roche</a> / <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a></td><td>Le Corbusier</td><td>France</td></tr>
+    <tr><td class="en">Language of commercial architecture</td><td><a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p87" title="打开 PPT 逐页双语讲解 · P.87 · 沙利文：卡森·皮里·斯科特百货大楼（芝加哥，1899）">Carson, Pirie, Scott Building</a></td><td>Louis Sullivan</td><td>USA（Chicago）</td></tr>
+    <tr><td class="en">Giving a language to the skeleton structure</td><td><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p60" title="打开 PPT 逐页双语讲解 · P.60 · 图版：具体艺术与几何抽象（一）">Casa del Fascio</a></td><td>Giuseppe Terragni</td><td>Italy（Como）</td></tr>
+    <tr><td class="en">Crystal / prefabrication / modularity</td><td><a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a></td><td>Joseph Paxton</td><td>UK（London）</td></tr>
+    <tr><td class="en">Horseshoe housing / colour / garden city estate</td><td><a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">Hufeisensiedlung Britz</a></td><td>Bruno Taut (+ M. Wagner)</td><td>Germany（Berlin）</td></tr>
+    <tr><td class="en">Fan-shaped workers’ club</td><td>Club <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov</a></td><td>Konstantin Melnikov</td><td>USSR（Moscow）</td></tr>
+    <tr><td class="en">Prairie house / organic architecture / cantilever</td><td><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 罗比住宅（二）：沿街外观">Robie House</a> / <a class="blink" href="PPT逐页双语讲解/08_赖特.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 考夫曼住宅／流水别墅（二）">Fallingwater</a></td><td>Frank Lloyd Wright</td><td>USA</td></tr>
+    <tr><td class="en">Steel and glass house / universal space</td><td><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth</a> / <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p2" title="打开 PPT 逐页双语讲解 · P.2 · 克朗楼（IIT 校园，芝加哥）">Crown Hall</a></td><td>Mies van der Rohe</td><td>USA</td></tr>
+    <tr><td class="en">8 cruciform columns / flowing space</td><td><a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a></td><td>Mies van der Rohe</td><td>Barcelona（Spain）</td></tr>
+    <tr><td class="en">Serpentine brick dormitory</td><td><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House, MIT</a></td><td>Alvar Aalto</td><td>USA</td></tr>
+    <tr><td class="en">Ribbed dome / form-resistance / ferrocemento</td><td><a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 罗马小体育宫（1958-60）">Palazzetto dello Sport</a> / <a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 都灵劳动宫（1959-61）">Palazzo del Lavoro</a></td><td>Pier Luigi Nervi</td><td>Italy</td></tr>
+    <tr><td class="en">Pinwheel plan / glass curtain wall workshop</td><td><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">Bauhaus Building</a> Dessau</td><td>Walter Gropius</td><td>Germany</td></tr>
+    <tr><td class="en">Transitional communal house</td><td><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin</a></td><td>Ginzburg &amp; Milinis</td><td>USSR（Moscow）</td></tr>
+    <tr><td class="en">Brick cylinder / diamond windows / no concrete</td><td><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p58" title="打开 PPT 逐页双语讲解 · P.58 · 梅尔尼科夫住宅">Melnikov House</a></td><td>Konstantin Melnikov</td><td>USSR（Moscow）</td></tr>
+    <tr><td class="en">Square Colosseum / imperial classicism</td><td><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p73" title="打开 PPT 逐页双语讲解 · P.73 · 阿尔比尼等，意大利文明宫方案（图版）">Palazzo della Civiltà Italiana</a></td><td>Guerrini, La Padula, Romano</td><td>Italy（EUR, Rome）</td></tr>
+    <tr><td class="en">Socialist Realism / edifice of Soviet power</td><td>Palace of Soviets / <a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p157" title="打开 PPT 逐页双语讲解 · P.157 · 莫斯科罗蒙诺索夫大学（莫斯科大学主楼）">Lomonosov University</a></td><td>Boris Iofan / Lev Rudnev</td><td>USSR（Moscow）</td></tr>
+    <tr><td class="en">Corporate modernism / bronze &amp; glass tower</td><td><a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p30" title="打开 PPT 逐页双语讲解 · P.30 · 西格拉姆大厦（1958）">Seagram Building</a></td><td>Mies van der Rohe</td><td>USA（New York）</td></tr>
+    <tr><td class="en">Béton brut / raw concrete postwar</td><td><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p1" title="打开 PPT 逐页双语讲解 · P.1 · 两副面孔：新精神馆与若尔住宅">Maisons Jaoul</a> / <a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 朗香教堂">Ronchamp</a></td><td>Le Corbusier</td><td>France</td></tr>
+    <tr><td class="en">Mat-building / Team X / pedestrian deck</td><td><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p38" title="打开 PPT 逐页双语讲解 · P.38 · 柏林自由大学">Free University Berlin</a></td><td>Candilis, Josic, Woods</td><td>Germany（Berlin）</td></tr>
   </table>
   </div>
   <div class="exam"><b>背法：</b>不要按“人”背，按“<b>一问一答</b>”背：题目里的主题词 → 建筑 → 人 → 国。把上表折成三列，左侧只留英文主题词，遮住后两列自测，3 遍即可。</div>
@@ -964,11 +1051,11 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
   <div class="tablewrap">
   <table>
     <tr><th>对比</th><th>区别（一句话）</th><th>考试怎么用</th></tr>
-    <tr><td><b>Piranesi vs Ledoux</b></td><td>Piranesi 用图像“破坏”古典透视与中心（Carceri, Campo Marzio），是<b>体验/感官</b>的危机；Ledoux 用几何“重建”新秩序（盐场, 税关），是<b>形式=功能+符号</b>的危机。</td><td>题眼：movement/sensation → Piranesi；end of classicism/form as symbol → Ledoux。</td></tr>
+    <tr><td><b>Piranesi vs Ledoux</b></td><td>Piranesi 用图像“破坏”古典透视与中心（<a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p33" title="打开 PPT 逐页双语讲解 · P.33 · 《想象的牢狱》（一）">Carceri</a>, Campo Marzio），导论 p35 把他读作<b>古典主义的终结</b>；Ledoux 用几何“重建”新秩序（盐场, 税关），第 5 讲以盐场路径讲<b>行走与感官体验</b>（form=function+symbol）。</td><td>原卷 Q5 题眼：end of classicism → Piranesi（C–4）；movement/sensorial experience → Ledoux（B–5）。</td></tr>
     <tr><td><b>Haussmann vs Sitte</b></td><td>Haussmann 是<b>工程/首都改造</b>：直线、贯通、卫生、监控；Sitte 是<b>城市艺术</b>：反对直线，主张围合、不规则广场、视觉焦点。</td><td>“corrective to social condition” vs “art of building cities” 的两端。</td></tr>
-    <tr><td><b>Crystal Palace vs Opéra Garnier</b></td><td>同一时代（1850s–70s）的两极：前者是<b>工程师的预制+透明</b>，后者是<b>建筑师的历史折衷+世俗仪式</b>；二者都服务“modern city”。</td><td>若问“现代性的两个方向”，答 technology vs spectacle。</td></tr>
+    <tr><td><b><a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a> vs <a class="blink" href="PPT逐页双语讲解/04_奥斯曼与加尼叶.html#p49" title="打开 PPT 逐页双语讲解 · P.49 · 加尼叶与歌剧院（作品信息）">Opéra Garnier</a></b></td><td>同一时代（1850s–70s）的两极：前者是<b>工程师的预制+透明</b>，后者是<b>建筑师的历史折衷+世俗仪式</b>；二者都服务“modern city”。</td><td>若问“现代性的两个方向”，答 technology vs spectacle。</td></tr>
     <tr><td><b>Gropius vs Meyer vs Mies（包豪斯）</b></td><td>Gropius：艺术+工艺（宣言/校舍）；Meyer：社会+功能（“大众需要”，Bernau）；Mies：建造+空间（去政治化，“两块砖”）。</td><td>给年份/关键词判校长：1919–28 / 1928–30 / 1930–33。</td></tr>
-    <tr><td><b>Taut vs May vs Hilberseimer</b></td><td>Taut：色彩、围合、社区感（Britz 马蹄）；May：标准化、最低限、效率（法兰克福厨房）；Hilberseimer：高层化/工业化城市（Vertical City）。</td><td>“housing as policy” 题的三张面孔。</td></tr>
+    <tr><td><b>Taut vs May vs Hilberseimer</b></td><td>Taut：色彩、围合、社区感（Britz 马蹄）；May：标准化、最低限、效率（<a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 许特-利霍茨基：法兰克福厨房">法兰克福厨房</a>）；Hilberseimer：高层化/工业化城市（Vertical City）。</td><td>“housing as policy” 题的三张面孔。</td></tr>
     <tr><td><b>Mies vs Le Corbusier vs Aalto</b></td><td>Mies：<b>骨架+玻璃+虚空</b>（“less”）；LC-I：<b>五要点+自由平面+漫步</b>（机器）；Aalto：<b>砖/木/光/场地</b>（有机）。</td><td>识图与“现代性多义”论述题的核心三角。</td></tr>
     <tr><td><b>Italy vs USSR（极权）</b></td><td>意大利：<b>理性主义</b>（Terragni、Gardella、Moretti）+ 帝国古典（EUR）；苏联：<b>先锋派</b>（Tatlin、Ginzburg、Melnikov）→ 1930s <b>社会主义现实主义</b>（Iofan、地铁、莫大）。</td><td>同题“极权建筑”要答 heterogeneity，不是单一风格。</td></tr>
     <tr><td><b>Nervi vs Aalto</b></td><td>Nervi：<b>structure = form</b>（预制+抗力）；Aalto：<b>material = experience</b>（砖木、光、身体）。</td><td>“How is modernity rooted in a place?” → Aalto；“How is structure an image?” → Nervi。</td></tr>
@@ -989,7 +1076,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
         <b>Building:</b> [name], [city].<br>
         <b>Country:</b> [country].<br>
         <b>Why it matters:</b> It is a key example of [theme], characterised by [one formal feature].<br><br>
-        <i>Example:</i> Architect: Walter Gropius. Building: The Bauhaus Building, Dessau. Country: Germany. It is the school’s second home, designed as a pinwheel plan with a glazed workshop wing, a bridge and a dormitory wing—an icon of the Neue Sachlichkeit.</p>
+        <i>Example:</i> Architect: Walter Gropius. Building: The <a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">Bauhaus Building, Dessau</a>. Country: Germany. It is the school’s second home, designed as a pinwheel plan with a glazed workshop wing, a bridge and a dormitory wing—an icon of the Neue Sachlichkeit.</p>
       </div>
       <h4>2. 描述平面 / 空间的句型</h4>
       <ul class="tight">
@@ -1026,8 +1113,8 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
         <p><b>form-resistance / ferrocemento</b> 形态抗力 / 钢丝网水泥</p>
         <p><b>béton brut</b> 原始（清水）混凝土</p>
         <p><b>brise-soleil</b> 遮阳板</p>
-        <p><b>superquadra / Plano Piloto</b> 超级街区 / 试点规划</p>
-        <p><b>garden city vs garden suburb</b> 田园城市 / 花园郊区</p>
+        <p><b>superquadra / <a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p5" title="打开 PPT 逐页双语讲解 · P.5 · 科斯塔：Plano Piloto（1957）与纪念轴">Plano Piloto</a></b> 超级街区 / <a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p5" title="打开 PPT 逐页双语讲解 · P.5 · 科斯塔：Plano Piloto（1957）与纪念轴">试点规划</a></p>
+        <p><b>garden city vs garden suburb</b> <a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 霍华德《明天的田园城市》（1902）">田园城市</a> / 花园郊区</p>
         <p><b>organic architecture</b> 有机建筑</p>
         <p><b>socialist realism</b> 社会主义现实主义</p>
         <p><b>heterogeneity</b> 异质性（极权建筑）</p>
@@ -1063,13 +1150,13 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
       ★1 The Five Points（Q2 已考，换问法仍会考）<br>
       ★2 Polysignificant modernism：现代性何时开始？<br>
       ★3 Kernform / Kunstform 与芝加哥框架<br>
-      ★4 Crystal Palace 的意义（预制 / 模数 / 玻璃）<br>
-      ★5 Bauhaus Dessau 与包豪斯教育<br>
+      ★4 <a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a> 的意义（预制 / 模数 / 玻璃）<br>
+      ★5 <a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">Bauhaus Dessau</a> 与包豪斯教育<br>
       ★6 Soviet avant-garde：social condenser<br>
-      ★7 Villa Savoye 如何体现五要点<br>
-      ★8 Barcelona Pavilion 的 free plan / flowing space<br>
-      ★9 Mies：Farnsworth / Crown Hall / Seagram<br>
-      ★10 Taut 的 Hufeisensiedlung 与住宅政策<br>
+      ★7 <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a> 如何体现五要点<br>
+      ★8 <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a> 的 free plan / flowing space<br>
+      ★9 Mies：<a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth</a> / <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p2" title="打开 PPT 逐页双语讲解 · P.2 · 克朗楼（IIT 校园，芝加哥）">Crown Hall</a> / <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p30" title="打开 PPT 逐页双语讲解 · P.30 · 西格拉姆大厦（1958）">Seagram</a><br>
+      ★10 Taut 的 <a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">Hufeisensiedlung</a> 与住宅政策<br>
       次高频：Nervi form-resistance · Aalto organic · Brasília · 极权国家 · Team X vs CIAM
       </p>
     </div>
@@ -1080,56 +1167,56 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
     <div class="def">
       <div class="term">Polysignificant modernism<span>多义的现代主义</span></div>
       <div class="en">Modernism is not a single unified movement with one origin, style or date. It is a multivalent, even contradictory category: depending on which theme we observe—language, technique, space, tectonics or function—modernity appears to begin at a different historical moment. The course therefore treats it as a set of historical issues and debates rather than an encyclopaedic survey.</div>
-      <div class="zh">原卷 Q1 的出处。答“何时开始”的任何题都先抬出这个词，再举例（Barcelona Pavilion 既可是 beginning 也可是 conclusion）。</div>
+      <div class="zh">原卷 Q1 的出处。答“何时开始”的任何题都先抬出这个词，再举例（<a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a> 既可是 beginning 也可是 conclusion）。</div>
     </div>
     <div class="def">
       <div class="term">The Five Points of a New Architecture<span>新建筑五要点</span></div>
       <div class="en"><b>Pilotis</b> lift the building on columns; the <b>roof garden</b> returns to the city the ground occupied by the house; the <b>free plan</b> is made possible by a load-bearing frame that frees the walls; the <b>horizontal ribbon window</b> lights the rooms evenly; the <b>free façade</b> is independent of structure. Together they separate skeleton from envelope and treat architecture as a set of elements.</div>
-      <div class="zh">写的时候务必跟一个建筑：Villa Savoye（最完整）、Villa Stein、Pavillon de l'Esprit Nouveau。</div>
+      <div class="zh">写的时候务必跟一个建筑：<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a>（最完整）、<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p77" title="打开 PPT 逐页双语讲解 · P.77 · 图版：雕塑与建筑的形式对照">Villa Stein</a>、Pavillon de l'Esprit Nouveau。</div>
     </div>
     <div class="def">
       <div class="term">Kernform / Kunstform<span>核心形式 / 艺术形式</span></div>
-      <div class="en">Introduced by Karl Bötticher (Tektonik der Hellenen, 1844–52): <b>Kernform</b> is the core, load-bearing form of a building; <b>Kunstform</b> is the art form—the envelope and ornament that expresses it. Nineteenth-century architecture is troubled by the gap between them: how can the skeleton acquire a language? The Chicago frame and Terragni's Casa del Fascio are answers.</div>
+      <div class="en">Introduced by Karl Bötticher (Tektonik der Hellenen, 1844–52): <b>Kernform</b> is the core, load-bearing form of a building; <b>Kunstform</b> is the art form—the envelope and ornament that expresses it. Nineteenth-century architecture is troubled by the gap between them: how can the skeleton acquire a language? The Chicago frame and Terragni's <a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p60" title="打开 PPT 逐页双语讲解 · P.60 · 图版：具体艺术与几何抽象（一）">Casa del Fascio</a> are answers.</div>
       <div class="zh">直接对应原卷 Q5 F“giving a language to the skeleton structure”。Bötticher 拼写别错。</div>
     </div>
     <div class="def">
       <div class="term">Promenade architecturale<span>建筑漫步</span></div>
-      <div class="en">Le Corbusier's idea that architecture is experienced as a sequence of movements and changing views organised by the plan—ramps, stairs, bridges and changes of level—rather than as one frontal composition. The ramp of Villa Savoye and the stair/bridge sequence of Villa La Roche are the classic examples.</div>
+      <div class="en">Le Corbusier's idea that architecture is experienced as a sequence of movements and changing views organised by the plan—ramps, stairs, bridges and changes of level—rather than as one frontal composition. The ramp of <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a> and the stair/bridge sequence of <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 拉罗什别墅：建筑漫步与空间序列">Villa La Roche</a> are the classic examples.</div>
       <div class="zh">关键词：movement, sequence, changing views；“plan is the generator”。</div>
     </div>
     <div class="def">
       <div class="term">Plan libre / free plan<span>自由平面</span></div>
-      <div class="en">A plan in which the frame (columns) carries all loads, so walls no longer bear weight and can be placed freely or omitted. Space becomes a continuous field that can be opened, subdivided or linked to the outside—seen in the Barcelona Pavilion's independent planes and Villa Savoye's free interior.</div>
+      <div class="en">A plan in which the frame (columns) carries all loads, so walls no longer bear weight and can be placed freely or omitted. Space becomes a continuous field that can be opened, subdivided or linked to the outside—seen in the <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a>'s independent planes and <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a>'s free interior.</div>
       <div class="zh">不要写成“开放厨房”；要点是“墙不承重”。</div>
     </div>
     <div class="def">
       <div class="term">Social condenser<span>社会冷凝器</span></div>
-      <div class="en">A Soviet avant-garde concept: architecture is not a style but an instrument to reshape everyday life and produce collective subjects. Workers' clubs, communal houses and factory-kitchens concentrate previously private services into shared spaces—Melnikov's Rusakov Club and Ginzburg's Narkomfin are the clearest examples.</div>
+      <div class="en">A Soviet avant-garde concept: architecture is not a style but an instrument to reshape everyday life and produce collective subjects. Workers' clubs, communal houses and factory-kitchens concentrate previously private services into shared spaces—Melnikov's <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov Club</a> and Ginzburg's <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin</a> are the clearest examples.</div>
       <div class="zh">答题结构：定义（collectivise daily life）→ 两类建筑（club / communal house）→ 两个例子。</div>
     </div>
     <div class="def">
       <div class="term">Form-resistance / resistenza per forma<span>形态抗力</span></div>
-      <div class="en">Pier Luigi Nervi's principle that architectural form must emerge from the path of resisting forces instead of being applied afterwards. With reinforced concrete, prefabricated ribs and ferrocemento, structure itself becomes the image—the ribbed dome of the Palazzetto dello Sport and the sixteen mushroom pillars of the Palazzo del Lavoro.</div>
+      <div class="en">Pier Luigi Nervi's principle that architectural form must emerge from the path of resisting forces instead of being applied afterwards. With reinforced concrete, prefabricated ribs and ferrocemento, structure itself becomes the image—the ribbed dome of the <a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 罗马小体育宫（1958-60）">Palazzetto dello Sport</a> and the sixteen mushroom pillars of the <a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 都灵劳动宫（1959-61）">Palazzo del Lavoro</a>.</div>
       <div class="zh">一句英文背法：structure is not hidden or decorated; it is the form.</div>
     </div>
     <div class="def">
       <div class="term">Mat-building<span>织物式建筑</span></div>
-      <div class="en">A term promoted by Team X for a low, dense, open building organised as a continuous matrix of repeated elements: pedestrian routes, patios and flexible cells that can extend and change over time. It replaces the tower-in-the-park and the fixed master plan with growth and interaction—Candilis-Josic-Woods' Free University Berlin and Le Corbusier's Venice hospital.</div>
+      <div class="en">A term promoted by Team X for a low, dense, open building organised as a continuous matrix of repeated elements: pedestrian routes, patios and flexible cells that can extend and change over time. It replaces the tower-in-the-park and the fixed master plan with growth and interaction—Candilis-Josic-Woods' <a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p38" title="打开 PPT 逐页双语讲解 · P.38 · 柏林自由大学">Free University Berlin</a> and Le Corbusier's Venice hospital.</div>
       <div class="zh">对比记忆：CIAM = tower in the park + zoning；Team X = mat + cluster + pedestrian deck + growth。</div>
     </div>
     <div class="def">
       <div class="term">Organic architecture (Aalto)<span>有机建筑（阿尔托）</span></div>
-      <div class="en">For Aalto, organic architecture is not literal imitation of nature: form and construction grow out of site, climate, local materials (brick, timber, stone) and the human body. His Karelian-house model—a cell that grows—informs works as different as Paimio, Viipuri, Villa Mairea, Saynatsalo and Baker House.</div>
+      <div class="en">For Aalto, organic architecture is not literal imitation of nature: form and construction grow out of site, climate, local materials (brick, timber, stone) and the human body. His Karelian-house model—a cell that grows—informs works as different as <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 帕伊米奥结核病疗养院（1929-33）">Paimio</a>, <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p13" title="打开 PPT 逐页双语讲解 · P.13 · 维堡市图书馆（1927-35）">Viipuri</a>, <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 迈拉别墅（诺尔马克，1938-39）">Villa Mairea</a>, <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p80" title="打开 PPT 逐页双语讲解 · P.80 · 赛奈约基市政厅（1948-52）">Saynatsalo</a> and <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House</a>.</div>
       <div class="zh">强调“回应场地/材料/光”，不是曲线造型；“grows like a biological cell”。</div>
     </div>
     <div class="def">
-      <div class="term">Garden city<span>田园城市</span></div>
-      <div class="en">Ebenezer Howard's proposal (Garden Cities of To-morrow, 1902) for a self-contained, limited-size town combining the advantages of city and country: a central garden and public buildings, a ring of housing and an agricultural belt limiting growth. It is a social and economic diagram, not just a plan; Welwyn (1920) is the built example, while Hampstead Garden Suburb is only a garden suburb.</div>
-      <div class="zh">对比：Unwin 的 Hampstead（1907）不是田园城市，只是“花园郊区”。</div>
+      <div class="term">Garden city<span><a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 霍华德《明天的田园城市》（1902）">田园城市</a></span></div>
+      <div class="en">Ebenezer Howard's proposal (<a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 霍华德《明天的田园城市》（1902）">Garden Cities of To-morrow</a>, 1902) for a self-contained, limited-size town combining the advantages of city and country: a central garden and public buildings, a ring of housing and an agricultural belt limiting growth. It is a social and economic diagram, not just a plan; Welwyn (1920) is the built example, while Hampstead Garden Suburb is only a garden suburb.</div>
+      <div class="zh">对比：Unwin 的 Hampstead（1907）不是<a class="blink" href="PPT逐页双语讲解/06_早期城市规划.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 霍华德《明天的田园城市》（1902）">田园城市</a>，只是“花园郊区”。</div>
     </div>
     <div class="def">
       <div class="term">Neue Sachlichkeit / Neues Bauen<span>新客观主义 / 新建筑</span></div>
-      <div class="en">The German turn after the Weimar crisis toward function, standardisation, economy, unornamented surfaces and industrial building methods. It links the Weimar housing estates to the Bauhaus at Dessau: Taut's Britz, Gropius's Törten, Meyer's ADGB school at Bernau and Hilberseimer's industrial housing all belong to it.</div>
+      <div class="en">The German turn after the Weimar crisis toward function, standardisation, economy, unornamented surfaces and industrial building methods. It links the Weimar housing estates to the Bauhaus at Dessau: Taut's Britz, Gropius's <a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p82" title="打开 PPT 逐页双语讲解 · P.82 · 托尔滕住宅区（德绍-托尔滕）">Törten</a>, Meyer's ADGB school at Bernau and Hilberseimer's industrial housing all belong to it.</div>
       <div class="zh">用于描述 1923 年后魏玛德国建筑的总方向；与表现主义（Taut 早期）相对。</div>
     </div>
   </div>
@@ -1137,7 +1224,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
   <h3><span class="num">B.</span>建筑简答 15 题 <span class="small">“Why is X important / How does X embody the theme?”</span></h3>
 
   <div class="sa">
-    <p class="q"><span class="star">★</span>1. Why is the Crystal Palace (1851) considered a landmark of modernity?<span class="cn">水晶宫为什么是现代性的标志？</span></p>
+    <p class="q"><span class="star">★</span>1. Why is the <a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a> (1851) considered a landmark of modernity?<span class="cn"><a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">水晶宫</a>为什么是现代性的标志？</span></p>
     <p class="a">Built by <b>Joseph Paxton</b> for the Great Exhibition in London, it was the first large building conceived as an assembly of <b>prefabricated, standardised cast-iron and glass components</b>. Its modular grid allowed a vast interior to be erected quickly and taken down again, and its transparent, continuous space organised the flow of a mass public. It showed that industry, not the classical orders, could produce a new architecture.</p>
     <p class="zhans">三个采分点：prefabricated/modular、iron+glass、new public programme（exhibition/flow）。别只写“很大的玻璃房”。</p>
   </div>
@@ -1150,79 +1237,79 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 
   <div class="sa">
     <p class="q">3. What made the Chicago skyscraper possible, and how did Louis Sullivan give it a language?<span class="cn">芝加哥摩天楼的條件是什么？沙利文给了它什么语言？</span></p>
-    <p class="a">After the 1871 fire, Chicago rebuilt on a grid with the safety elevator and the <b>steel skeleton frame</b>, first fully developed by <b>William Le Baron Jenney</b> (Home Insurance Building, 1884–85): walls became a curtain, allowing large windows and light office floors, as in Burnham &amp; Root's Reliance Building. <b>Louis Sullivan</b> gave the type expression at Carson, Pirie, Scott (1899): a clear tripartite composition, large plate-glass shop windows and ornamental ironwork, with ornament growing out of the material—“form follows function”.</p>
+    <p class="a">After the 1871 fire, Chicago rebuilt on a grid with the safety elevator and the <b>steel skeleton frame</b>, first fully developed by <b>William Le Baron Jenney</b> (<a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p33" title="打开 PPT 逐页双语讲解 · P.33 · 住宅保险大楼（詹尼，1884–1885）">Home Insurance Building</a>, 1884–85): walls became a curtain, allowing large windows and light office floors, as in Burnham &amp; Root's <a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p45" title="打开 PPT 逐页双语讲解 · P.45 · 伯纳姆与鲁特：信赖大楼（1899）">Reliance Building</a>. <b>Louis Sullivan</b> gave the type expression at <a class="blink" href="PPT逐页双语讲解/07_芝加哥.html#p87" title="打开 PPT 逐页双语讲解 · P.87 · 沙利文：卡森·皮里·斯科特百货大楼（芝加哥，1899）">Carson, Pirie, Scott</a> (1899): a clear tripartite composition, large plate-glass shop windows and ornamental ironwork, with ornament growing out of the material—“form follows function”.</p>
     <p class="zhans">技术三件套：steel frame / elevator / fireproofing；语言：tripartite + Chicago window + organic ornament。</p>
   </div>
 
   <div class="sa">
     <p class="q">4. What are the main features of Wright's Prairie architecture? Name one later work.<span class="cn">赖特草原住宅的特征？举一后期作品。</span></p>
-    <p class="a">Wright's Prairie houses—<b>Robie House</b> (1908–10) is the finest—have low, broadly projecting hipped roofs, long horizontal window bands, brick masses and a central hearth, with an open plan that frees the interior from box-rooms. He pushed the idea further in <b>Unity Temple</b> (poured-concrete cube, top light), <b>Fallingwater</b> (1934–37, cantilevered over the waterfall) and <b>Johnson Wax</b> (1936–39, dendriform columns).</p>
-    <p class="zhans">“草原”不是风格装饰，而是 horizontal / open plan / hearth / site 的关系；原卷 Q4 D 已考 Robie。</p>
+    <p class="a">Wright's Prairie houses—<b><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 罗比住宅（二）：沿街外观">Robie House</a></b> (1908–10) is the finest—have low, broadly projecting hipped roofs, long horizontal window bands, brick masses and a central hearth, with an open plan that frees the interior from box-rooms. He pushed the idea further in <b><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 联合教堂（二）：外观">Unity Temple</a></b> (poured-concrete cube, top light), <b><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 考夫曼住宅／流水别墅（二）">Fallingwater</a></b> (1934–37, cantilevered over the waterfall) and <b><a class="blink" href="PPT逐页双语讲解/08_赖特.html#p82" title="打开 PPT 逐页双语讲解 · P.82 · 约翰逊制蜡公司行政楼（二）">Johnson Wax</a></b> (1936–39, dendriform columns).</p>
+    <p class="zhans">“草原”不是风格装饰，而是 horizontal / open plan / hearth / site 的关系；原卷 Q4 D 已考 <a class="blink" href="PPT逐页双语讲解/08_赖特.html#p24" title="打开 PPT 逐页双语讲解 · P.24 · 罗比住宅（二）：沿街外观">Robie</a>。</p>
   </div>
 
   <div class="sa">
-    <p class="q"><span class="star">★</span>5. How does Villa Savoye (1928–31) realise the Five Points?<span class="cn">萨伏伊别墅如何体现五要点？</span></p>
+    <p class="q"><span class="star">★</span>5. How does <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a> (1928–31) realise the Five Points?<span class="cn"><a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">萨伏伊别墅</a>如何体现五要点？</span></p>
     <p class="a">The house is <b>lifted on pilotis</b>; the ground lost by the footprint returns as a <b>roof garden</b>; the frame frees the <b>plan</b> and the <b>façade</b>; the piano nobile is wrapped in <b>horizontal ribbon windows</b>. A ramp rises through the centre—from the glazed entrance hall to the hanging garden and up to the curved solarium—turning the house into an <b>architectural promenade</b> and a “box in the air”.</p>
-    <p class="zhans">这题必须能配原卷 Q10：底层 B（入口+车库）→ 二层 A（起居+露台）→ 屋顶 C（solarium）。</p>
+    <p class="zhans">这题必须能配原卷 Q10：底层 C（入口+车库）→ 二层 A（起居+露台）→ 屋顶 B（solarium）。</p>
   </div>
 
   <div class="sa">
-    <p class="q"><span class="star">★</span>6. What is new in Mies's Barcelona Pavilion (1929)?<span class="cn">巴塞罗那德国馆新在哪里？</span></p>
+    <p class="q"><span class="star">★</span>6. What is new in Mies's <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a> (1929)?<span class="cn"><a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">巴塞罗那德国馆</a>新在哪里？</span></p>
     <p class="a">It is a <b>free plan</b>: eight cruciform chrome columns carry the roof, so the onyx, marble and glass walls need not enclose—they are independent planes that guide and separate space without closing it. Water, glass and polished stone reflect one another and the site, and the interior flows out to the platform and reflecting pool. It is architecture made of <b>space, light and material</b> rather than a closed volume.</p>
     <p class="zhans">原卷 Q3：8 根 cruciform 柱；Q7 A：平面“小服务块+长墙+网格铺地+水池”。</p>
   </div>
 
   <div class="sa">
-    <p class="q"><span class="star">★</span>7. Explain the significance of the Bauhaus building at Dessau (1925–26).<span class="cn">德绍包豪斯校舍的意义。</span></p>
+    <p class="q"><span class="star">★</span>7. Explain the significance of the Bauhaus building at Dessau (1925–26).<span class="cn"><a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">德绍包豪斯校舍</a>的意义。</span></p>
     <p class="a">It is the school's second home and a manifesto in itself: a <b>pinwheel plan</b> of wings—glazed workshop block, north wing, dormitory wing and canteen/auditorium—joined by a bridge over a public road. Gropius uses steel, glass and reinforced concrete to make function visible, embodying the Bauhaus programme of joining art, craft and industry. The school moved to Dessau in 1925, was led by Gropius, Meyer and Mies, and closed in 1933.</p>
-    <p class="zhans">原卷 Q9 的标准答案：Gropius / Bauhaus Building, Dessau / Germany；平面是 pinwheel + bridge。</p>
+    <p class="zhans">原卷 Q9 的标准答案：Gropius / <a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p57" title="打开 PPT 逐页双语讲解 · P.57 · 格罗皮乌斯：德绍包豪斯校舍（1925-26）">Bauhaus Building, Dessau</a> / Germany；平面是 pinwheel + bridge。</p>
   </div>
 
   <div class="sa">
     <p class="q"><span class="star">★</span>8. What is a “social condenser”? Use one Soviet building to explain.<span class="cn">什么是“社会冷凝器”？用一座苏联建筑说明。</span></p>
-    <p class="a">A social condenser is a building designed to <b>collectivise everyday life</b>: it concentrates services previously private (dining, laundry, childcare, education) into shared space. Melnikov's <b>Rusakov Club</b> (1927–28) projects three fan-shaped auditoria from a central volume so different audiences can use them together or separately; Ginzburg and Milinis's <b>Narkomfin</b> (1928–30) separates private flats from communal kitchens, laundry and roof gardens—a “transitional house” toward collective living.</p>
-    <p class="zhans">“不是风格，而是纲领”；Rusakov = 扇形礼堂，Narkomfin = 长板楼 + 公共服务块。</p>
+    <p class="a">A social condenser is a building designed to <b>collectivise everyday life</b>: it concentrates services previously private (dining, laundry, childcare, education) into shared space. Melnikov's <b><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov Club</a></b> (1927–28) projects three fan-shaped auditoria from a central volume so different audiences can use them together or separately; Ginzburg and Milinis's <b><a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin</a></b> (1928–30) separates private flats from communal kitchens, laundry and roof gardens—a “transitional house” toward collective living.</p>
+    <p class="zhans">“不是风格，而是纲领”；<a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov</a> = 扇形礼堂，<a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin</a> = 长板楼 + 公共服务块。</p>
   </div>
 
   <div class="sa">
-    <p class="q"><span class="star">★</span>9. Why is the Hufeisensiedlung Britz (1925–30) important?<span class="cn">布里茨马蹄形住宅区的重要性。</span></p>
+    <p class="q"><span class="star">★</span>9. Why is the <a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">Hufeisensiedlung Britz</a> (1925–30) important?<span class="cn"><a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">布里茨</a><a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">马蹄形住宅区</a>的重要性。</span></p>
     <p class="a">Designed by <b>Bruno Taut</b> with Martin Wagner in Berlin-Neukölln, it uses a <b>horseshoe plan</b> around a central green, rows of terraced houses and apartment blocks, and carefully composed colour on façades, doors and shutters. Landscape, threshold and public/private green make a collective neighbourhood out of mass housing at the moment when the Weimar Republic made housing public policy. It became a UNESCO World Heritage site in 2008.</p>
-    <p class="zhans">原卷 Q4 A：Hufeisensiedlung→Taut；与 Frankfurt Kitchen（效率）形成“色彩/社区 vs 标准化/流程”的对比。</p>
+    <p class="zhans">原卷 Q4 A：<a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p25" title="打开 PPT 逐页双语讲解 · P.25 · 案例细读提纲：九个关键词">Hufeisensiedlung</a>→Taut；与 <a class="blink" href="PPT逐页双语讲解/13_陶特与魏玛德国.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 许特-利霍茨基：法兰克福厨房">Frankfurt Kitchen</a>（效率）形成“色彩/社区 vs 标准化/流程”的对比。</p>
   </div>
 
   <div class="sa">
     <p class="q">10. How did Fascist Italy use architecture as a language of power?<span class="cn">法西斯意大利如何把建筑当作权力语言？</span></p>
-    <p class="a">The regime invented a modern <b>imperial classicism</b>: Rome's Via dell'Impero (1932) cut through antiquity to stage the empire; new towns such as Littoria and Sabaudia reclaimed land; EUR (1938–42) and the <b>Palazzo della Civiltà Italiana</b> (1938–40) abstract the Roman arch into a square “Colosseum”. Yet rationalists such as Terragni (Casa del Fascio, Como, 1932–36) and Gardella used steel, glass and concrete for party, health and sports buildings—so totalitarian architecture was <b>heterogeneous</b>, not one style.</p>
+    <p class="a">The regime invented a modern <b>imperial classicism</b>: Rome's Via dell'Impero (1932) cut through antiquity to stage the empire; new towns such as Littoria and Sabaudia reclaimed land; EUR (1938–42) and the <b><a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p73" title="打开 PPT 逐页双语讲解 · P.73 · 阿尔比尼等，意大利文明宫方案（图版）">Palazzo della Civiltà Italiana</a></b> (1938–40) abstract the Roman arch into a square “Colosseum”. Yet rationalists such as Terragni (<a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p60" title="打开 PPT 逐页双语讲解 · P.60 · 图版：具体艺术与几何抽象（一）">Casa del Fascio</a>, Como, 1932–36) and Gardella used steel, glass and concrete for party, health and sports buildings—so totalitarian architecture was <b>heterogeneous</b>, not one style.</p>
     <p class="zhans">必写 heterogeneity：Terragni 的理性主义 vs EUR 的帝国古典，同属一个政权。</p>
   </div>
 
   <div class="sa">
     <p class="q">11. How did Soviet architecture change in the 1930s?<span class="cn">1930 年代苏联建筑发生了什么转向？</span></p>
-    <p class="a">After the avant-garde experiments of <b>Vkhutemas</b> (1920–27), the internationalist years of the revolution gave way to “Socialism in one country”. From the <b>Palace of Soviets</b> competition (1931; Iofan's 415 m tower with a Lenin statue, never built) to the Moscow Metro (Mayakovskaya, 1935–38), Lomonosov University (1949–53) and VDNKh, architecture adopted historicist, classical forms—<b>Socialist Realism</b>—to celebrate the state in stone and scale. The shift turned the avant-garde's social mission into a monumental national language.</p>
-    <p class="zhans">转折词：avant-garde → Socialist Realism；对照：Tatlin/Narkomfin/Rusakov vs Palace of Soviets/Metro/莫大。</p>
+    <p class="a">After the avant-garde experiments of <b>Vkhutemas</b> (1920–27), the internationalist years of the revolution gave way to “Socialism in one country”. From the <b>Palace of Soviets</b> competition (1931; Iofan's 415 m tower with a Lenin statue, never built) to the Moscow Metro (<a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p147" title="打开 PPT 逐页双语讲解 · P.147 · 马雅可夫斯基地铁站，A. 杜什金">Mayakovskaya</a>, 1935–38), <a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p157" title="打开 PPT 逐页双语讲解 · P.157 · 莫斯科罗蒙诺索夫大学（莫斯科大学主楼）">Lomonosov University</a> (1949–53) and VDNKh, architecture adopted historicist, classical forms—<b>Socialist Realism</b>—to celebrate the state in stone and scale. The shift turned the avant-garde's social mission into a monumental national language.</p>
+    <p class="zhans">转折词：avant-garde → Socialist Realism；对照：Tatlin/<a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin</a>/<a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov</a> vs Palace of Soviets/Metro/莫大。</p>
   </div>
 
   <div class="sa">
     <p class="q">12. What does Nervi mean by “form-resistance”, and how does it appear in his buildings?<span class="cn">内尔维的“形态抗力”是什么？</span></p>
-    <p class="a">For Nervi, form must follow the <b>path of forces</b>: structure is not a hidden frame but the generator of architectural shape. <b>Prefabricated reinforced concrete</b> and <b>ferrocemento</b> let him build thin, ribbed surfaces at large span—the ribbed dome of the <b>Palazzetto dello Sport</b> (1958–60) and the sixteen mushroom-like pillars of the <b>Palazzo del Lavoro</b> (1959–61) are structural, spatial and aesthetic facts at once.</p>
+    <p class="a">For Nervi, form must follow the <b>path of forces</b>: structure is not a hidden frame but the generator of architectural shape. <b>Prefabricated reinforced concrete</b> and <b>ferrocemento</b> let him build thin, ribbed surfaces at large span—the ribbed dome of the <b><a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p22" title="打开 PPT 逐页双语讲解 · P.22 · 罗马小体育宫（1958-60）">Palazzetto dello Sport</a></b> (1958–60) and the sixteen mushroom-like pillars of the <b><a class="blink" href="PPT逐页双语讲解/16_内尔维.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 都灵劳动宫（1959-61）">Palazzo del Lavoro</a></b> (1959–61) are structural, spatial and aesthetic facts at once.</p>
     <p class="zhans">一句话：structure is not hidden or decorated—it is the form；与 Mies（骨架被玻璃包起来）形成对照。</p>
   </div>
 
   <div class="sa">
     <p class="q"><span class="star">★</span>13. How does Alvar Aalto represent an “organic” alternative to the machine aesthetic?<span class="cn">阿尔托如何代表“有机”现代性？</span></p>
-    <p class="a">Aalto draws on the <b>Karelian farmhouse</b>—a building that grows cell by cell—rather than on a single geometric diagram. His architecture responds to site, climate, light and the body with brick, timber and stone: Paimio's sun balconies and wave ceilings, Viipuri's circular skylights, Villa Mairea's courtyard and pool, and <b>Baker House</b>'s serpentine brick slab whose saw-tooth ends give every room a view. Modernity for him is local, material and psychological, not only technical.</p>
-    <p class="zhans">原卷 Q8 的楼（Baker House）正好当例子；不要写成“模仿自然”，要写 site / climate / material / body。</p>
+    <p class="a">Aalto draws on the <b>Karelian farmhouse</b>—a building that grows cell by cell—rather than on a single geometric diagram. His architecture responds to site, climate, light and the body with brick, timber and stone: <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 帕伊米奥结核病疗养院（1929-33）">Paimio</a>'s sun balconies and wave ceilings, <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p13" title="打开 PPT 逐页双语讲解 · P.13 · 维堡市图书馆（1927-35）">Viipuri</a>'s circular skylights, <a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 迈拉别墅（诺尔马克，1938-39）">Villa Mairea</a>'s courtyard and pool, and <b><a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House</a></b>'s serpentine brick slab whose saw-tooth ends give every room a view. Modernity for him is local, material and psychological, not only technical.</p>
+    <p class="zhans">原卷 Q8 的楼（<a class="blink" href="PPT逐页双语讲解/17_阿尔托.html#p72" title="打开 PPT 逐页双语讲解 · P.72 · 贝克宿舍（MIT，剑桥，1946-49）">Baker House</a>）正好当例子；不要写成“模仿自然”，要写 site / climate / material / body。</p>
   </div>
 
   <div class="sa">
     <p class="q">14. Why is Brasília described as “modernity becoming a global phenomenon”?<span class="cn">为什么巴西利亚是“现代性成为全球现象”的标志？</span></p>
-    <p class="a">Brasília, planned by <b>Lúcio Costa</b> (Plano Piloto, 1957) and built with <b>Oscar Niemeyer</b>, turns the CIAM/Le Corbusier idea of a planned capital into the image of a new nation. Its cross-shaped plan—a monumental axis of government buildings and curved residential wings of <b>superquadras</b>—and Niemeyer's free curves (Cathedral, Congress, Alvorada) show modernism exported, nationalised and used for development. Built in 1957–60, it became the model of modernism as a state project beyond Europe and the USA.</p>
-    <p class="zhans">采分点：Costa's Plano Piloto + Niemeyer's curves + 1957–60 state project；“exported + nationalised”。</p>
+    <p class="a">Brasília, planned by <b>Lúcio Costa</b> (<a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p5" title="打开 PPT 逐页双语讲解 · P.5 · 科斯塔：Plano Piloto（1957）与纪念轴">Plano Piloto</a>, 1957) and built with <b>Oscar Niemeyer</b>, turns the CIAM/Le Corbusier idea of a planned capital into the image of a new nation. Its cross-shaped plan—a monumental axis of government buildings and curved residential wings of <b>superquadras</b>—and Niemeyer's free curves (Cathedral, Congress, <a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p27" title="打开 PPT 逐页双语讲解 · P.27 · 黎明宫（总统官邸，1957）">Alvorada</a>) show modernism exported, nationalised and used for development. Built in 1957–60, it became the model of modernism as a state project beyond Europe and the USA.</p>
+    <p class="zhans">采分点：Costa's <a class="blink" href="PPT逐页双语讲解/18_巴西利亚.html#p5" title="打开 PPT 逐页双语讲解 · P.5 · 科斯塔：Plano Piloto（1957）与纪念轴">Plano Piloto</a> + Niemeyer's curves + 1957–60 state project；“exported + nationalised”。</p>
   </div>
 
   <div class="sa">
-    <p class="q">15. How does Le Corbusier's postwar work (Ronchamp, Maisons Jaoul) differ from Villa Savoye?<span class="cn">战后柯布（朗香、若尔住宅）与萨伏伊有何不同？</span></p>
-    <p class="a">After 1945 Le Corbusier turned from the machine-age white box to rough material and sculptural form: <b>Maisons Jaoul</b> (1954–56) use brick and <b>béton brut</b> with vaults, and <b>Ronchamp</b> (1950–55) has thick curved walls, deep-set windows and a heavy, light-sculpted roof. The pilotis, ribbon windows and free planar plan of the 1920s yield to tactile surfaces, light and the body—though the idea of a promenade remains.</p>
+    <p class="q">15. How does Le Corbusier's postwar work (<a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 朗香教堂">Ronchamp</a>, <a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p1" title="打开 PPT 逐页双语讲解 · P.1 · 两副面孔：新精神馆与若尔住宅">Maisons Jaoul</a>) differ from <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a>?<span class="cn">战后柯布（<a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 朗香教堂">朗香</a>、<a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p1" title="打开 PPT 逐页双语讲解 · P.1 · 两副面孔：新精神馆与若尔住宅">若尔住宅</a>）与<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">萨伏伊</a>有何不同？</span></p>
+    <p class="a">After 1945 Le Corbusier turned from the machine-age white box to rough material and sculptural form: <b><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p1" title="打开 PPT 逐页双语讲解 · P.1 · 两副面孔：新精神馆与若尔住宅">Maisons Jaoul</a></b> (1954–56) use brick and <b>béton brut</b> with vaults, and <b><a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p51" title="打开 PPT 逐页双语讲解 · P.51 · 朗香教堂">Ronchamp</a></b> (1950–55) has thick curved walls, deep-set windows and a heavy, light-sculpted roof. The pilotis, ribbon windows and free planar plan of the 1920s yield to tactile surfaces, light and the body—though the idea of a promenade remains.</p>
     <p class="zhans">对比句：from “machine aesthetic / white box” to “sculptural, tactile, light”. 可供论述题结尾用。</p>
   </div>
 
@@ -1230,37 +1317,37 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 
   <div class="sa">
     <p class="q">1. “Modernity in architecture begins with Le Corbusier.” Discuss.<span class="cn">“现代性从柯布开始”——请讨论（对应原卷 Q1）。</span></p>
-    <p class="a">This statement is too narrow. Although Le Corbusier gave the new architecture its clearest formulation in <i>Vers une architecture</i> (1923) and the Five Points (1927), other themes place the beginning elsewhere: Piranesi and Ledoux shift architecture from fixed proportion to perception and form-as-function; Paxton's Crystal Palace and the engineers (Eiffel, Labrouste) industrialise construction; the Chicago School invents the commercial skeleton frame; the Bauhaus and Vkhutemas make architecture a social programme. Modernity is therefore <b>polysignificant</b>: it appears to begin at different moments depending on whether we observe language, technique, space or society.</p>
+    <p class="a">This statement is too narrow. Although Le Corbusier gave the new architecture its clearest formulation in <i>Vers une architecture</i> (1923) and the Five Points (1927), other themes place the beginning elsewhere: Piranesi and Ledoux shift architecture from fixed proportion to perception and form-as-function; Paxton's <a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a> and the engineers (Eiffel, Labrouste) industrialise construction; the Chicago School invents the commercial skeleton frame; the Bauhaus and Vkhutemas make architecture a social programme. Modernity is therefore <b>polysignificant</b>: it appears to begin at different moments depending on whether we observe language, technique, space or society.</p>
     <div class="outline"><b>Outline：</b>① 立场：too narrow → ② 承认 LC（1923/五要点 examples）→ ③ 三个“更早的起点”各一句 → ④ 结论 polysignificant / different themes, different beginnings。</div>
   </div>
 
   <div class="sa">
     <p class="q">2. Compare Piranesi and Ledoux as two ways out of classicism.<span class="cn">比较皮拉内西与勒杜：走出古典主义的两种方式。</span></p>
-    <p class="a">Piranesi dissolves the classical order from within: in the <i>Carceri</i> (1750) and <i>Campo Marzio</i> (1762) perspective and axial centrality collapse into movement, sensation and a decomposed, endless space—experience replaces the ideal view. Ledoux rebuilds order on a new basis: the Royal Saltworks at Arc-et-Senans (1774–79) and the Paris <i>Barrières</i> (1785–87) derive form from function, symbol and pure geometry, using light and shadow as architectural material. One is a crisis of perception, the other a utopian rationalism; together they mark the <b>end of classicism</b>.</p>
+    <p class="a">Piranesi dissolves the classical order from within: in the <i><a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p33" title="打开 PPT 逐页双语讲解 · P.33 · 《想象的牢狱》（一）">Carceri</a></i> (1750) and <i>Campo Marzio</i> (1762) perspective and axial centrality collapse into movement, sensation and a decomposed, endless space—experience replaces the ideal view. Ledoux rebuilds order on a new basis: the <a class="blink" href="PPT逐页双语讲解/05_皮拉内西与勒杜.html#p64" title="打开 PPT 逐页双语讲解 · P.64 · 阿尔克-塞南皇家盐场">Royal Saltworks at Arc-et-Senans</a> (1774–79) and the Paris <i>Barrières</i> (1785–87) derive form from function, symbol and pure geometry, using light and shadow as architectural material. One is a crisis of perception, the other a utopian rationalism; together they mark the <b>end of classicism</b>.</p>
     <div class="outline"><b>Outline：</b>Piranesi = sensism / loss of centre / image as theory；Ledoux = form=function/symbol/geometry / Enlightenment utopia；结论：both dismantle type &amp; proportion, but one by dissolving, one by rebuilding。</div>
   </div>
 
   <div class="sa">
     <p class="q">3. Compare Le Corbusier's and Mies's concepts of space.<span class="cn">比较柯布与密斯的空间观念。</span></p>
-    <p class="a">Le Corbusier's space is <b>dynamic and programmed</b>: the free plan, pilotis, roof garden and ramp organise a promenade through light and view (Villa Savoye, La Roche), with the machine as a model of precision. Mies's space is <b>continuous and universal</b>: “form is result, not aim”; the skeleton and glass skin free the plan, independent walls guide rather than enclose (Barcelona Pavilion), and space becomes a single measurable field (Crown Hall, Farnsworth). If LC designs the <b>movement</b> through space, Mies designs the <b>field</b> itself.</p>
+    <p class="a">Le Corbusier's space is <b>dynamic and programmed</b>: the free plan, pilotis, roof garden and ramp organise a promenade through light and view (<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a>, <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p50" title="打开 PPT 逐页双语讲解 · P.50 · 拉罗什别墅：建筑漫步与空间序列">La Roche</a>), with the machine as a model of precision. Mies's space is <b>continuous and universal</b>: “form is result, not aim”; the skeleton and glass skin free the plan, independent walls guide rather than enclose (<a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a>), and space becomes a single measurable field (<a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p2" title="打开 PPT 逐页双语讲解 · P.2 · 克朗楼（IIT 校园，芝加哥）">Crown Hall</a>, <a class="blink" href="PPT逐页双语讲解/14b_密斯下.html#p11" title="打开 PPT 逐页双语讲解 · P.11 · 范斯沃斯住宅（1946-51）">Farnsworth</a>). If LC designs the <b>movement</b> through space, Mies designs the <b>field</b> itself.</p>
     <div class="outline"><b>Outline：</b>LC = five points / promenade / programme / light；Mies = skin+skeleton / universal space / almost nothing；结论：both free the plan, but one is motion and programme, the other stillness and field。</div>
   </div>
 
   <div class="sa">
     <p class="q">4. Compare the Bauhaus and Vkhutemas as laboratories of modernity.<span class="cn">比较包豪斯与呼捷玛斯：现代性的两个实验室。</span></p>
-    <p class="a">Both were state art schools of the 1920s that turned the <b>foundation course</b> into a laboratory for a new architecture: Itten's <i>Vorkurs</i> at Weimar and Ladovsky's “Space” course at Vkhutemas trained perception through colour, material, volume and rhythm. The Bauhaus combined <b>craft with industry</b> (Gropius, Meyer, Mies; Dessau building, Törten, Breuer's furniture), while Vkhutemas pursued <b>constructivism and the social condenser</b> (Tatlin, Lissitzky, Melnikov's Rusakov, Ginzburg's Narkomfin). Both were ended by politics—the Bauhaus closed in 1933, the Soviet avant-garde under Socialist Realism.</p>
+    <p class="a">Both were state art schools of the 1920s that turned the <b>foundation course</b> into a laboratory for a new architecture: Itten's <i>Vorkurs</i> at Weimar and Ladovsky's “Space” course at Vkhutemas trained perception through colour, material, volume and rhythm. The Bauhaus combined <b>craft with industry</b> (Gropius, Meyer, Mies; Dessau building, <a class="blink" href="PPT逐页双语讲解/11_包豪斯.html#p82" title="打开 PPT 逐页双语讲解 · P.82 · 托尔滕住宅区（德绍-托尔滕）">Törten</a>, Breuer's furniture), while Vkhutemas pursued <b>constructivism and the social condenser</b> (Tatlin, Lissitzky, Melnikov's <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov</a>, Ginzburg's <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p40" title="打开 PPT 逐页双语讲解 · P.40 · 图版：纳尔科姆芬住宅图纸">Narkomfin</a>). Both were ended by politics—the Bauhaus closed in 1933, the Soviet avant-garde under Socialist Realism.</p>
     <div class="outline"><b>Outline：</b>common = foundation course + new pedagogy + art/society；difference = craft+industry (Germany) vs space+constructivism (USSR)；ending = Nazi closure 1933 / Stalinist turn。</div>
   </div>
 
   <div class="sa">
     <p class="q">5. How was architecture used as an instrument of the state in Fascist Italy and the USSR?<span class="cn">极权意大利与苏联如何把建筑当作国家工具？</span></p>
-    <p class="a">Both regimes used building to produce myth and consent, but with different aesthetics. Italy staged an <b>imperial Roman continuity</b>—Via dell'Impero, Littoria and Sabaudia, EUR and the square Colosseum—while allowing a rationalist wing (Terragni, Gardella) to work in concrete and glass. The USSR moved from the avant-garde's <b>social condenser</b> to <b>Socialist Realism</b>: the Palace of Soviets, the Metro, Lomonosov University and VDNKh turned state power into stone, gold and height. The comparison shows the <b>heterogeneity</b> of totalitarian architecture: politics was common, style was not.</p>
+    <p class="a">Both regimes used building to produce myth and consent, but with different aesthetics. Italy staged an <b>imperial Roman continuity</b>—Via dell'Impero, Littoria and Sabaudia, EUR and the square Colosseum—while allowing a rationalist wing (Terragni, Gardella) to work in concrete and glass. The USSR moved from the avant-garde's <b>social condenser</b> to <b>Socialist Realism</b>: the Palace of Soviets, the Metro, <a class="blink" href="PPT逐页双语讲解/15_极权主义建筑.html#p157" title="打开 PPT 逐页双语讲解 · P.157 · 莫斯科罗蒙诺索夫大学（莫斯科大学主楼）">Lomonosov University</a> and VDNKh turned state power into stone, gold and height. The comparison shows the <b>heterogeneity</b> of totalitarian architecture: politics was common, style was not.</p>
     <div class="outline"><b>Outline：</b>common = myth / territory / consent；Italy = imperial classicism + rationalist heterogeneity；USSR = avant-garde → Socialist Realism；结论 heterogeneity。</div>
   </div>
 
   <div class="sa">
     <p class="q">6. How did Team X criticise CIAM and Le Corbusier's urban model?<span class="cn">Team X 如何批判 CIAM 与柯布的城市模型？</span></p>
-    <p class="a">CIAM's functional city—zoning, <b>towers in the park</b>, large scale and the master plan (Ville Contemporaine, Plan Voisin, later Brasília)—was accused of ignoring real life, identity and growth. Team X (the Smithsons, Candilis-Josic-Woods, van Eyck) proposed the <b>cluster</b>, the <b>pedestrian deck</b> and the <b>mat-building</b>: dense low networks of streets, courtyards and repeated cells that can change over time (Hauptstadt Berlin 1956–57; Free University Berlin 1964–73). It is a critique <b>from inside modernism</b>—not a rejection of modernity, but a demand that it be open, urban and human.</p>
+    <p class="a">CIAM's functional city—zoning, <b>towers in the park</b>, large scale and the master plan (<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p16" title="打开 PPT 逐页双语讲解 · P.16 · 图版：高层城市与交通分层">Ville Contemporaine</a>, <a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 瓦赞规划：巴黎中心改造方案（1922-25）">Plan Voisin</a>, later Brasília)—was accused of ignoring real life, identity and growth. Team X (the Smithsons, Candilis-Josic-Woods, van Eyck) proposed the <b>cluster</b>, the <b>pedestrian deck</b> and the <b>mat-building</b>: dense low networks of streets, courtyards and repeated cells that can change over time (Hauptstadt Berlin 1956–57; <a class="blink" href="PPT逐页双语讲解/19_战后勒柯布西耶.html#p38" title="打开 PPT 逐页双语讲解 · P.38 · 柏林自由大学">Free University Berlin</a> 1964–73). It is a critique <b>from inside modernism</b>—not a rejection of modernity, but a demand that it be open, urban and human.</p>
     <div class="outline"><b>Outline：</b>CIAM = zoning / tower in park / fixed master plan；Team X = cluster / deck / mat / growth / participation；结论：modernity critiqued from within → polysignificant。</div>
   </div>
 
@@ -1288,20 +1375,20 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
     <div>
       <ol class="tight" style="font-size:13.6px">
         <li>Which three "old certainties" does Lecture 1–5 show loosening? <span class="small">（theory, materials, perception）</span></li>
-        <li>Who was the architect-engineer of the Crystal Palace, and what were its three key features? <span class="small">（Paxton; modular/prefabricated/iron-glass）</span></li>
-        <li>Which 1889 structure used a three-hinged arch of 115 m? <span class="small">（Galerie des Machines, Dutert &amp; Contamin）</span></li>
+        <li>Who was the architect-engineer of the <a class="blink" href="PPT逐页双语讲解/02_19世纪的诸种现代性.html#p9" title="打开 PPT 逐页双语讲解 · P.9 · 水晶宫：材料与结构">Crystal Palace</a>, and what were its three key features? <span class="small">（Paxton; modular/prefabricated/iron-glass）</span></li>
+        <li>Which 1889 structure used a three-hinged arch of 115 m? <span class="small">（<a class="blink" href="PPT逐页双语讲解/03_铁器建筑.html#p55" title="打开 PPT 逐页双语讲解 · P.55 · 机器馆，巴黎，1889：迪泰尔与康塔曼">Galerie des Machines</a>, Dutert &amp; Contamin）</span></li>
         <li>What did Camillo Sitte criticise, and what did he propose instead? <span class="small">（straight boulevards; enclosure &amp; irregular squares）</span></li>
         <li>Name two technical innovations that made the Chicago skyscraper possible. <span class="small">（steel skeleton frame, elevator, fireproofing; Chicago window）</span></li>
         <li>What is the difference between Ledoux's and Piranesi's modernity? <span class="small">（form=function/symbol/geometry vs movement/sensation）</span></li>
-        <li>Why is the Barcelona Pavilion called a "free plan"? <span class="small">（8 cruciform columns carry roof; walls only guide space, not enclose it）</span></li>
+        <li>Why is the <a class="blink" href="PPT逐页双语讲解/14a_密斯上.html#p36" title="打开 PPT 逐页双语讲解 · P.36 · 图版：砖宅/独立墙图纸">Barcelona Pavilion</a> called a "free plan"? <span class="small">（8 cruciform columns carry roof; walls only guide space, not enclose it）</span></li>
       </ol>
     </div>
     <div>
       <ol class="tight" start="8" style="font-size:13.6px">
         <li>What are the five points, in Le Corbusier's own order? <span class="small">（pilotis, roof garden, free plan, ribbon window, free façade）</span></li>
-        <li>Which building is the best "manifesto" of the five points, and which two of its levels are "in the air"? <span class="small">（Villa Savoye; first floor/hanging garden, roof solarium）</span></li>
+        <li>Which building is the best "manifesto" of the five points, and which two of its levels are "in the air"? <span class="small">（<a class="blink" href="PPT逐页双语讲解/10_勒柯布西耶下.html#p89" title="打开 PPT 逐页双语讲解 · P.89 · 萨伏伊别墅：屋顶花园与日光浴室">Villa Savoye</a>; first floor/hanging garden, roof solarium）</span></li>
         <li>Name the three directors of the Bauhaus and one building/project for each. <span class="small">（Gropius: Dessau 1926 / Meyer: Bernau 1930 / Mies: no building; IIT later）</span></li>
-        <li>Who designed the Rusakov Club, and how does its plan work as a "social condenser"? <span class="small">（Melnikov; three fan-shaped auditoria serving workers' collective）</span></li>
+        <li>Who designed the <a class="blink" href="PPT逐页双语讲解/12_苏联先锋派.html#p53" title="打开 PPT 逐页双语讲解 · P.53 · 鲁萨科夫俱乐部：三叉平面">Rusakov Club</a>, and how does its plan work as a "social condenser"? <span class="small">（Melnikov; three fan-shaped auditoria serving workers' collective）</span></li>
         <li>What does "form-resistance" mean for Nervi? <span class="small">（form arises from the path of resisting forces, using prefab concrete/ferrocemento）</span></li>
         <li>Why is Brasília described as "modernity becoming a global phenomenon"? <span class="small">（CIAM/LC ideas exported, nationalised with Niemeyer's curves and colour, 1957–60）</span></li>
         <li>How did Team X criticise CIAM? <span class="small">（zoning/tower-in-park vs cluster, mat, pedestrian deck, growth）</span></li>
@@ -1312,9 +1399,368 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 46px;colo
 </div></section>
 
 <footer><div class="wrap">
-  <p><b>资料来源：</b>本手册依据工作区 <i>PPT/</i> 中 20 个课程 PDF 的文字与图像整理，所有图片均取自课堂讲义（仅作个人复习用）；“上届原卷”答案依据试卷照片与课程内容对照给出。</p>
+  <p><b>资料来源：</b>本手册依据工作区 <i>PPT/</i> 中 20 个课程 PDF 的文字与图像整理，所有图片均取自课堂讲义（仅作个人复习用）；“上届原卷”答案已按《外国建筑史期末考试试卷（含参考答案）》官方答案逐题核对。</p>
   <p>Made for the 12·29 final. 记住主线：<b>crisis → response → new language → diffusion</b>。Good luck.</p>
 </div></footer>
+
+
+<!-- ===== 本页搜索 ===== -->
+<button class="sfab" id="fabSearch" type="button" aria-label="搜索本页">
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.7-3.7"></path></svg>
+  搜索 <kbd>/</kbd>
+</button>
+
+<div class="smodal" id="smodal" aria-hidden="true">
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="本页搜索">
+    <div class="sbar">
+      <span class="sic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.7-3.7"></path></svg></span>
+      <input id="sinput" type="search" placeholder="搜索建筑 / 建筑师 / 城市 / 年份 / 概念…" autocomplete="off" spellcheck="false" aria-label="搜索关键词">
+      <button class="sclose" id="sclose" type="button" aria-label="关闭搜索">Esc</button>
+    </div>
+    <div class="smeta" id="smeta"></div>
+    <div class="sbody"><div class="sres" id="sres" role="listbox" aria-label="搜索结果"></div></div>
+    <div class="sfoot">
+      <span><kbd>/</kbd> 或 <kbd>Ctrl</kbd>+<kbd>K</kbd> 打开 · <kbd>↑</kbd><kbd>↓</kbd> 选择 · <kbd>Enter</kbd> 跳转 · <kbd>Esc</kbd> 关闭</span>
+      <span>点击结果：滚动定位并高亮</span>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ===== 两天冲刺复习手册 · 本页搜索 =====
+   索引：建筑卡、定义、简答/论述、论点、要点框、考试提示、背诵句、原卷题、速查表行、大节/章节/小节、正文段落。
+   功能：按建筑名 / 建筑师 / 城市 / 年份 / 概念检索；中文、英文、去变音符匹配；多词 AND；↑↓ Enter 跳转并高亮定位。 */
+(function () {
+  'use strict';
+
+  var modal = document.getElementById('smodal');
+  var input = document.getElementById('sinput');
+  var sres = document.getElementById('sres');
+  var smeta = document.getElementById('smeta');
+  var fab = document.getElementById('fabSearch');
+  var navBtn = document.getElementById('navSearch');
+  if (!modal || !input || !sres) return;
+
+  /* ---------- 文本工具 ---------- */
+  function txt(el) { return (el ? (el.innerText || el.textContent || '') : '').replace(/\s+/g, ' ').trim(); }
+  function clip(s, n) { s = String(s || '').replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+  function norm(s) {
+    return String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/ß/g, 'ss').replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/[’‘`]/g, "'")
+      .toLowerCase();
+  }
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, function (m) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m];
+    });
+  }
+  function tidy(s) {
+    return String(s || '').replace(/\s+/g, ' ')
+      .replace(/([\)\]])(?=[\u3400-\u9fff])/g, '$1 ')
+      .replace(/([A-Za-z0-9])(?=[\u3400-\u9fff])/g, '$1 ')
+      .replace(/([0-9])(?=[A-Z])/g, '$1 ')
+      .replace(/([\u3400-\u9fff])(?=[A-Za-z0-9])/g, '$1 ')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function hl(s, tokens) {
+    var e = esc(s);
+    if (!tokens || !tokens.length) return e;
+    var pat = tokens.map(function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); })
+      .filter(Boolean).sort(function (a, b) { return b.length - a.length; }).join('|');
+    if (!pat) return e;
+    try { return e.replace(new RegExp('(' + pat + ')', 'gi'), '<mark>$1</mark>'); } catch (err) { return e; }
+  }
+
+  /* ---------- 建立索引（仅限 section 正文，避开弹层自身） ---------- */
+  var ENT = [];
+  var NO_NEST = '.card, .def, .sa, .thesis, .box, .exam, .recall, .qa';
+  var TYPEW = { '建筑': 26, '定义': 24, '简答': 22, '大节': 20, '自测': 16, '章节': 16, '论点': 14, '表格': 14, '小节': 12, '要点': 8, '背诵': 8, '提示': 6, '正文': 4 };
+
+  function ctxOf(el) {
+    var sec = el.closest('section'); if (!sec) return '';
+    var heads = sec.querySelectorAll('.sec-head h2, h3, h4');
+    var last = '';
+    for (var i = 0; i < heads.length; i++) {
+      var h = heads[i];
+      if (h === el || h.contains(el)) break;
+      if (h.compareDocumentPosition(el) & 4) last = txt(h);
+    }
+    if (!last) { var h2 = sec.querySelector('.sec-head h2'); if (h2 && h2 !== el) last = txt(h2); }
+    return last;
+  }
+
+  function ctxChapter(el) {
+    var sec = el.closest('section'); if (!sec) return '';
+    var heads = sec.querySelectorAll('.sec-head h2, h3');
+    var last = '';
+    for (var i = 0; i < heads.length; i++) {
+      var h = heads[i];
+      if (h === el || h.contains(el)) break;
+      if (h.compareDocumentPosition(el) & 4) last = txt(h);
+    }
+    return last;
+  }
+
+  function add(type, cls, el, title, sub, body, prefix) {
+    title = tidy(title || '');
+    body = body == null ? txt(el) : String(body).replace(/\s+/g, ' ').trim();
+    sub = tidy(sub || '');
+    if (!title && !body) return;
+    if (!title) title = clip(body, 96);
+    ENT.push({
+      type: type, cls: cls, el: el, title: title, sub: sub, body: body, prefix: !!prefix,
+      nt: norm(title), ns: norm(sub), nb: norm(body), order: ENT.length
+    });
+  }
+
+  var sections = [].slice.call(document.querySelectorAll('section'));
+  sections.forEach(function (sec) {
+    var nodes = sec.querySelectorAll('.card, .def, .sa, .thesis, .box, .exam, .recall, .qa, table tr, .sec-head, h3, h4, p, li');
+    [].slice.call(nodes).forEach(function (el) {
+      var tag = el.tagName;
+      var isBlock = el.matches(NO_NEST);
+      if (el.matches('.card')) {
+        var nm = el.querySelector('.name'), mt = el.querySelector('.meta'), p = el.querySelector('.body p') || el.querySelector('p');
+        add('建筑', 't-card', el, txt(nm) || clip(txt(el), 80), txt(mt) || '建筑卡', txt(p) || txt(el), false);
+      } else if (el.matches('.def')) {
+        var term = el.querySelector('.term');
+        var bodyEn = txt(el.querySelector('.en')) + ' ' + txt(el.querySelector('.zh'));
+        add('定义', 't-def', el, txt(term) || clip(txt(el), 70), '必背定义 · Define the term', bodyEn || txt(el), false);
+      } else if (el.matches('.sa')) {
+        var q = el.querySelector('.q'), full = txt(el), qt = txt(q);
+        var rest = qt && full.indexOf(qt) === 0 ? full.slice(qt.length).trim() : full;
+        add('简答', 't-sa', el, qt || clip(full, 80), '简答 / 论述 · Short answer & essay', rest, false);
+      } else if (el.matches('.thesis')) {
+        var en = txt(el.querySelector('.en')) || txt(el);
+        add('论点', 't-thesis', el, clip(en, 118), '章节论点 · ' + clip(ctxOf(el), 44), txt(el), true);
+      } else if (el.matches('.box')) {
+        var hh = el.querySelector('h3, h4'), bt = hh ? txt(hh) : '';
+        if (!bt) { var bb = el.querySelector('b'); bt = bb ? clip(txt(bb), 48) : ''; }
+        if (!bt) bt = clip(txt(el), 78);
+        add('要点', 't-box', el, bt, '要点框 · ' + clip(ctxOf(el), 40), txt(el), true);
+      } else if (el.matches('.exam')) {
+        add('提示', 't-exam', el, clip(txt(el), 98), '考试提示', txt(el), true);
+      } else if (el.matches('.recall')) {
+        add('背诵', 't-recall', el, clip(txt(el), 104), '背诵句 · 可直接引用', txt(el), true);
+      } else if (el.matches('.qa')) {
+        add('自测', 't-qa', el, txt(el.querySelector('.q')) || clip(txt(el), 90), '原卷答案 / 自测题', txt(el), true);
+      } else if (tag === 'TR') {
+        if (!el.querySelector('td')) return;
+        var cells = [].slice.call(el.querySelectorAll('td')).map(txt).filter(Boolean);
+        if (!cells.length) return;
+        add('表格', 't-tr', el, clip(cells.join(' → '), 122), '速查表 · ' + clip(ctxOf(el), 42), txt(el), true);
+      } else if (el.matches('.sec-head')) {
+        var h2 = txt(el.querySelector('h2')) || txt(el), en2 = txt(el.querySelector('.en'));
+        add('大节', 't-sec', el, h2, '大节 · Section' + (en2 ? ' · ' + clip(en2, 46) : ''), txt(el), true);
+      } else if (tag === 'H3') {
+        if (el.parentElement && el.parentElement.closest(NO_NEST + ', table')) return;
+        add('章节', 't-h', el, txt(el), '章节 · Section', txt(el), true);
+      } else if (tag === 'H4') {
+        if (el.parentElement && el.parentElement.closest(NO_NEST + ', table')) return;
+        add('小节', 't-h', el, txt(el), '小节 · ' + clip(ctxChapter(el), 36), txt(el), true);
+      } else if (tag === 'P' || tag === 'LI') {
+        if (!isBlock && el.parentElement && el.parentElement.closest(NO_NEST + ', table')) return;
+        var pt = txt(el);
+        if (pt.length < 6) return;
+        add('正文', 't-p', el, clip(pt, 96), '正文 · ' + clip(ctxOf(el), 40), pt, true);
+      }
+    });
+  });
+
+  /* ---------- 检索 ---------- */
+  function search(raw) {
+    var q = norm(raw).trim();
+    if (!q) return { tokens: [], list: [] };
+    var tokens = q.split(/\s+/).filter(Boolean);
+    var out = [];
+    for (var i = 0; i < ENT.length; i++) {
+      var r = ENT[i];
+      var hay = r.nt + ' \u0001 ' + r.ns + ' \u0001 ' + r.nb;
+      var ok = true, sc = 0;
+      for (var j = 0; j < tokens.length; j++) {
+        var t = tokens[j], k;
+        if (hay.indexOf(t) < 0) { ok = false; break; }
+        k = r.nt.indexOf(t);
+        if (k >= 0) sc += 120 + (k === 0 ? 40 : 0);
+        else if (r.ns.indexOf(t) >= 0) sc += 55;
+        else sc += 14;
+      }
+      if (!ok) continue;
+      if (tokens.length > 1 && hay.indexOf(q) >= 0) sc += 70;
+      if (r.nt === q) sc += 90;
+      sc += (TYPEW[r.type] || 0);
+      out.push({ r: r, sc: sc });
+    }
+    out.sort(function (a, b) { return b.sc - a.sc || (a.r.order - b.r.order); });
+    return { tokens: tokens, list: out.slice(0, 40).map(function (x) { return x.r; }) };
+  }
+
+  function snippet(r, tokens) {
+    var body = r.body || '';
+    if (!body) return '';
+    var idx = -1;
+    for (var i = 0; i < tokens.length; i++) {
+      var k = r.nb.indexOf(tokens[i]);
+      if (k >= 0 && (idx < 0 || k < idx)) idx = k;
+    }
+    if (idx < 0) return '';
+    if (r.prefix && idx < r.nt.length + 8) return '';
+    var start = Math.max(0, idx - 34), end = Math.min(body.length, idx + 84);
+    return (start > 0 ? '…' : '') + hl(body.slice(start, end), tokens) + (end < body.length ? '…' : '');
+  }
+
+  /* ---------- 状态与渲染 ---------- */
+  var cur = { tokens: [], list: [] }, active = 0, quickChips = ['Villa Savoye', 'Barcelona Pavilion', 'Taut', 'Aalto', 'social condenser', 'Five Points', '1929', 'Team X', 'Nervi', 'Brasília'];
+
+  function counts() {
+    var m = {}, parts = [];
+    ENT.forEach(function (r) { m[r.type] = (m[r.type] || 0) + 1; });
+    ['建筑', '大节', '章节', '小节', '定义', '简答', '论点', '要点', '表格', '自测', '正文'].forEach(function (k) {
+      if (m[k]) parts.push(k + ' ' + m[k]);
+    });
+    return { total: ENT.length, text: parts.join(' · ') };
+  }
+
+  function quickHtml() {
+    var c = counts();
+    return '<div class="squick">' +
+      '<p><b>快捷搜索</b>点一个直接看结果</p>' +
+      '<div class="qchips">' + quickChips.map(function (x) { return '<button type="button" class="qchip" data-q="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>' +
+      '<p><b>可搜什么</b>建筑名（中 / 英）、建筑师、城市与国家、年份、概念术语；多个词用空格隔开（同时命中），如 <code>taut berlin</code>、<code>aalto baker</code>；变音符可省略（<code>saynatsalo</code> → Säynätsalo）。</p>' +
+      '<p class="sstat">已索引 <b>' + c.total + '</b> 条：' + esc(c.text) + '</p></div>';
+  }
+
+  function render() {
+    var raw = input.value;
+    if (!raw.trim()) {
+      cur = { tokens: [], list: [] }; active = 0;
+      smeta.innerHTML = '<span>输入关键词开始搜索</span><span class="keys">支持中文 / 英文 · 建筑师 · 年份 · 概念</span>';
+      sres.innerHTML = quickHtml();
+      return;
+    }
+    cur = search(raw);
+    active = 0;
+    if (!cur.list.length) {
+      smeta.innerHTML = '<span><b>0</b> 条结果</span><span class="keys">Esc 关闭</span>';
+      sres.innerHTML = '<div class="sempty">没有找到「<b>' + esc(clip(raw.trim(), 40)) + '</b>」<br>试试：建筑名（<code>Savoye</code>）、建筑师（<code>Aalto</code>）、城市（<code>Chicago</code>）、年份（<code>1929</code>）或概念（<code>social condenser</code> / <code>pilotis</code> / <code>Five Points</code>）。</div>';
+      return;
+    }
+    smeta.innerHTML = '<span>找到 <b>' + cur.list.length + '</b> 条' + (cur.list.length >= 40 ? '（显示前 40 条，可加词缩小范围）' : '') + '</span><span class="keys">↑↓ 选择 · Enter 跳转 · Esc 关闭</span>';
+    var toks = cur.tokens;
+    sres.innerHTML = cur.list.map(function (r, i) {
+      var sn = snippet(r, toks);
+      return '<div class="sitem' + (i === 0 ? ' act' : '') + '" data-i="' + i + '" role="option" aria-selected="' + (i === 0) + '">' +
+        '<span class="stype ' + r.cls + '">' + r.type + '</span>' +
+        '<div class="smain"><div class="stitle">' + hl(r.title, toks) + '</div>' +
+        (r.sub ? '<div class="ssub">' + hl(r.sub, toks) + '</div>' : '') +
+        (sn ? '<div class="ssnip">' + sn + '</div>' : '') +
+        '</div></div>';
+    }).join('');
+  }
+
+  function markActive() {
+    var items = sres.querySelectorAll('.sitem');
+    if (!items.length) return;
+    [].slice.call(items).forEach(function (el, i) {
+      el.classList.toggle('act', i === active);
+      el.setAttribute('aria-selected', i === active ? 'true' : 'false');
+    });
+    var a = items[active];
+    if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest' });
+  }
+
+  /* ---------- 打开 / 关闭 / 跳转 ---------- */
+  function isOpen() { return modal.classList.contains('on'); }
+  function openModal() {
+    modal.classList.add('on');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('smodal-open');
+    input.value = '';
+    render();
+    setTimeout(function () { try { input.focus(); } catch (e) {} }, 30);
+  }
+  function closeModal() {
+    modal.classList.remove('on');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('smodal-open');
+  }
+
+  function go(r) {
+    if (!r) return;
+    closeModal();
+    var el = r.el;
+    setTimeout(function () {
+      var h = el.getBoundingClientRect().height;
+      var block = (h > window.innerHeight * 0.84) ? 'start' : 'center';
+      try { el.scrollIntoView({ behavior: 'smooth', block: block }); } catch (e) { el.scrollIntoView(); }
+      el.classList.remove('hitflash');
+      void el.offsetWidth;
+      el.classList.add('hitflash');
+      setTimeout(function () { el.classList.remove('hitflash'); }, 2400);
+    }, 90);
+  }
+
+  /* ---------- 事件 ---------- */
+  input.addEventListener('input', render);
+
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      if (!cur.list.length) return;
+      e.preventDefault();
+      active = (active + (e.key === 'ArrowDown' ? 1 : -1) + cur.list.length) % cur.list.length;
+      markActive();
+    } else if (e.key === 'Enter') {
+      if (!cur.list.length) return;
+      e.preventDefault();
+      go(cur.list[Math.max(0, active)]);
+    }
+  });
+
+  sres.addEventListener('click', function (e) {
+    var chip = e.target.closest ? e.target.closest('.qchip') : null;
+    if (chip) {
+      input.value = chip.getAttribute('data-q') || '';
+      render();
+      try { input.focus(); } catch (err) {}
+      return;
+    }
+    var it = e.target.closest ? e.target.closest('.sitem') : null;
+    if (it) {
+      var i = parseInt(it.getAttribute('data-i'), 10);
+      if (!isNaN(i) && cur.list[i]) go(cur.list[i]);
+    }
+  });
+
+  sres.addEventListener('mousemove', function (e) {
+    var it = e.target.closest ? e.target.closest('.sitem') : null;
+    if (!it) return;
+    var i = parseInt(it.getAttribute('data-i'), 10);
+    if (!isNaN(i) && i !== active) { active = i; markActive(); }
+  });
+
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  var closeBtn = document.getElementById('sclose');
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  if (fab) fab.addEventListener('click', openModal);
+  if (navBtn) navBtn.addEventListener('click', function (e) { e.preventDefault(); openModal(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen()) { e.preventDefault(); closeModal(); return; }
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) {
+      e.preventDefault();
+      if (isOpen()) closeModal(); else openModal();
+      return;
+    }
+    if (e.key === '/' && !isOpen()) {
+      var t = e.target, tag = t && t.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+      e.preventDefault();
+      openModal();
+    }
+  });
+})();
+
+</script>
 
 </body>
 </html>

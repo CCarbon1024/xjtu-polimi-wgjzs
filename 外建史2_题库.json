@@ -6,7 +6,7 @@
    "kind": "单选",
    "name": "课程立场",
    "en": "Course position",
-   "desc": "polysignificant modernism、五个主题、Piranesi 的先驱线；识别“唯一起点 / 单一风格”干扰项"
+   "desc": "polysignificant modernism、五个主题、Piranesi 的先驱线；含原卷 Q1 原题（答案 C）与干扰项识别"
   },
   {
    "key": "list",
@@ -14,7 +14,7 @@
    "kind": "填空",
    "name": "Five Points 与列举",
    "en": "List / recall",
-   "desc": "五要点英文 + 法文、Chicago 四条件、包豪斯三城、Sullivan 三元素"
+   "desc": "五要点英文（原卷 Q2 答案表写法）、法文、Chicago 四条件、包豪斯三城、Sullivan 三元素"
   },
   {
    "key": "two",
@@ -22,7 +22,7 @@
    "kind": "双选",
    "name": "数字与事实双选",
    "en": "Choose TWO",
-   "desc": "8 柱 / 16 柱 / 16 肋、Mies、Aalto、Nervi、苏联先锋派、芝加哥"
+   "desc": "8 柱 / 16 柱 / 16 肋、Mies、Aalto、Nervi、苏联先锋派、芝加哥；含原卷 Q3 原题（8 根 cruciform）"
   },
   {
    "key": "who",
@@ -30,7 +30,7 @@
    "kind": "配对",
    "name": "建筑 ↔ 建筑师",
    "en": "Who designed it",
-   "desc": "6 组配对齐过 30 栋 + 6 道易混单选；重点 Gropius / Muche / Schütte-Lihotzky / Iofan"
+   "desc": "6 组配对齐过 30 栋 + 6 道易混单选 + 原卷 Q4 原题组；重点 Gropius / Muche / Schütte-Lihotzky / Iofan"
   },
   {
    "key": "theme",
@@ -38,7 +38,7 @@
    "kind": "配对",
    "name": "主题 ↔ 作品",
    "en": "Theme ↔ work",
-   "desc": "17 条主题句配作品；看到 movement / skeleton / objectivity / mat-building 就选它"
+   "desc": "主题句配作品 + 原卷 Q5 官方配对：End of classicism → Piranesi；movement & sensorial → Ledoux"
   },
   {
    "key": "material",
@@ -46,31 +46,31 @@
    "kind": "单选",
    "name": "材料与结构",
    "en": "Material & structure",
-   "desc": "砖木、钢、玻璃、钢筋混凝土、肋壳、蘑菇柱、古铜幕墙、béton brut"
+   "desc": "砖木、钢、玻璃、钢筋混凝土、肋壳、蘑菇柱、古铜幕墙、béton brut；含原卷 Q6 原题"
   },
   {
    "key": "image",
-   "no": "Q7",
+   "no": "补",
    "kind": "识图",
-   "name": "小图与平面辨认",
-   "en": "Plan & image ID",
-   "desc": "12 张必认平面 / 图像：Barcelona、Dessau、Tugendhat、Viipuri、Baker、La Roche、Savoye…"
+   "name": "小图与平面辨认（补充）",
+   "en": "Plan & image ID (extra)",
+   "desc": "18 道小图 / 平面单选（Q8、Q9 辅助）。原卷 Q7 实际是年代排序，见「排序与标注」"
   },
   {
    "key": "bigid",
    "no": "Q8–9",
    "kind": "识图",
-   "name": "大图三连",
-   "en": "Building · Architect · Country",
-   "desc": "12 张照片，每张连问 建筑 / 建筑师 / 国家 —— 对应原卷 Q8、Q9"
+   "name": "大图识图",
+   "en": "Image ID · choice + write-in",
+   "desc": "12 道选择版（三连问）+ 12 道五栏填空版 + 原卷 Q8 / Q9 三道栏真题（Baker House / Bauhaus Dessau）"
   },
   {
    "key": "plan",
-   "no": "Q10",
+   "no": "Q7 · Q10",
    "kind": "排序",
-   "name": "判层与年代排序",
-   "en": "Order",
-   "desc": "Savoye 三层平面 B → A → C，另有 6 组年代排序（排年代变体）"
+   "name": "排序与标注",
+   "en": "Order & label",
+   "desc": "原卷 Q7 四图年代排序（D → C → A → B）；原卷 Q10 Savoye 三层平面（C → A → B）+ E/T/L/R/S/G 标号配对；另有 6 组年代排序"
   },
   {
    "key": "short",
@@ -85,21 +85,39 @@
   {
    "type": "single",
    "title": "When does modernity in architecture begin?",
-   "sub": "上届原卷 Q1 同款。凡给出<b>单一日期</b>或<b>单一风格</b>的选项，基本都错。",
+   "sub": "上届原卷 Q1 原题（8 分）。四个选项都给出“某一个起点”——只有“按主题不同”才符合多义的现代性。",
    "opts": [
-    "In 1945, with the reconstruction of postwar Europe.",
-    "At different historical moments, depending on the themes we observe.",
-    "In 1890, with the first steel-frame skyscrapers in Chicago.",
-    "In 1923, with Le Corbusier's Vers une architecture."
+    "It starts with Le Corbusier and his revolution in architectural language.",
+    "It starts with the industrial revolution and the introduction of new materials (iron, reinforced concrete).",
+    "Modernity begins in different historical periods, depending on the themes we observe it.",
+    "Modernity begins with the Renaissance period."
    ],
-   "ans": 1,
+   "ans": 2,
    "explain": {
-    "en": "Modernity is polysignificant: it has no single origin, date or style. Depending on the theme we observe, the beginning moves — perception (Piranesi, c. 1750), technique (Crystal Palace, 1851), the city (Haussmann, from 1853), space (Le Corbusier, 1923–29) or society (Bauhaus, Soviet avant-garde). Any option that offers one date, one style or one material is a trap.",
-    "zh": "课程立场是 <b>polysignificant modernism</b>：现代性没有唯一起点。按主题看，起点各不相同 —— 感知：Piranesi 的 Carceri（约 1750）；技术：Paxton 的水晶宫（1851）；城市：Haussmann 的巴黎（1853 起）；空间：Le Corbusier（1923–29）；社会：包豪斯与苏联先锋派（1919–30s）。"
+    "en": "Exam answer: C. Modernity is polysignificant: it has no single origin, date or style. Depending on the theme we observe, the beginning moves — perception (Piranesi, c. 1750), technique (Crystal Palace, 1851), the city (Haussmann, from 1853), space (Le Corbusier, 1923–29) or society (Bauhaus, Soviet avant-garde). A, B and D each fix one single origin (a master, materials/industry, or the Renaissance), so they miss the course's position.",
+    "zh": "原卷答案 <b>C</b>：modernity 是 multi-significant 的（polysignificant），没有唯一起点。按主题看，起点不同——感知：Piranesi 的 Carceri（约 1750）；技术：Paxton 的水晶宫（1851）；城市：Haussmann 的巴黎（1853 起）；空间：Le Corbusier（1923–29）；社会：包豪斯与苏联先锋派（1919–30s）。A 把起点归给一位大师，B 归给工业革命 / 新材料，D 归给文艺复兴，都是“单一固定起点”的错项。"
    },
    "img": null,
    "id": "stance-01",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "A single master (Le Corbusier, 1923) is the classic trap: modernity has no single origin.",
+     "zh": "把起点归给一位大师（Le Corbusier，1923）是典型陷阱：现代性没有唯一起源。"
+    },
+    {
+     "en": "Materials and the Industrial Revolution support the technique theme only; other themes begin at other dates.",
+     "zh": "材料与工业革命只支撑技术线，其他主题各有别的起点。"
+    },
+    {
+     "en": "Correct (exam key): different themes give different historical beginnings — polysignificant modernity.",
+     "zh": "正确（原卷答案）：不同主题对应不同历史起点——多义的现代性。"
+    },
+    {
+     "en": "The Renaissance is not a starting date for architectural modernity in this course.",
+     "zh": "文艺复兴不是本课程所说的建筑现代性起点。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -118,7 +136,25 @@
    },
    "img": null,
    "id": "stance-02",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "Single-material determinism is rejected: iron, glass and concrete are means, not a definition.",
+     "zh": "课程反对单一材料决定论：铁、玻璃、混凝土是手段，不是定义。"
+    },
+    {
+     "en": "Modernism is not one style spreading after 1923; it has many centres and dates before and after.",
+     "zh": "现代主义不是 1923 年后向外传播的单一风格，此前此后都有多条线索。"
+    },
+    {
+     "en": "Modernism as a set of answers to crises, read through language, technique, space, programme and tectonics.",
+     "zh": "现代主义是对危机的回答集合，经由语言、技术、空间、纲领、建构去读。"
+    },
+    {
+     "en": "The course works through themes and collective forces, not a biography of individual geniuses.",
+     "zh": "课程按主题与集体力量推进，不是大师传记史。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -137,7 +173,25 @@
    },
    "img": null,
    "id": "stance-03",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "Mies completed many works (Seagram, Crown Hall, Farnsworth); 'the only building' is factually false.",
+     "zh": "Mies 作品众多（Seagram、Crown Hall、Farnsworth），‘唯一建成’不实。"
+    },
+    {
+     "en": "Reinforced concrete predates 1929 (Perret, Garnier); the pavilion's frame is cruciform steel columns.",
+     "zh": "钢筋混凝土早于 1929 年（Perret、Garnier 等），且亭子用的是十字形钢柱。"
+    },
+    {
+     "en": "Read through space and free plan it begins modernism; read through classical proportion and stone it closes the classical tradition.",
+     "zh": "按流动空间读是现代主义开端；按古典比例、石材与墙体秩序读是古典传统的结论。"
+    },
+    {
+     "en": "Other 1929 exposition buildings survive too; survival has nothing to do with the double reading.",
+     "zh": "1929 年世博另有多座建筑留存；‘仍存’与双读无关。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -156,7 +210,25 @@
    },
    "img": null,
    "id": "stance-04",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "Kaufmann (1933) read Piranesi's Carceri — movement, sensory shock, loss of centre — as a forerunner of modernity.",
+     "zh": "Kaufmann（1933）把 Piranesi 的 Carceri——运动、感官冲击、中心丧失——读成现代主义先驱。"
+    },
+    {
+     "en": "Labrouste belongs to the iron/technique line (Sainte-Geneviève, 1843–50), not to Kaufmann's argument.",
+     "zh": "Labrouste 属铁与技术的线索（圣热讷维耶芙，1843–50），不在 Kaufmann 的论证里。"
+    },
+    {
+     "en": "Paxton's Crystal Palace (1851) is the technique line, not the forerunner Kaufmann names.",
+     "zh": "Paxton 的水晶宫（1851）属技术线，不是 Kaufmann 所指的先驱。"
+    },
+    {
+     "en": "Ledoux is read as 'the end of classicism', the opposite line — not the forerunner of modernity.",
+     "zh": "Ledoux 被读作‘the end of classicism’，属于另一条线，不是现代主义先驱。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -175,7 +247,25 @@
    },
    "img": null,
    "id": "stance-05",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "Language / form is one of the course's themes (the discipline's own language).",
+     "zh": "Language / form 是课程主题之一（建筑语言本身）。"
+    },
+    {
+     "en": "Technique / construction is one of the course's themes (iron, glass, concrete, structure).",
+     "zh": "Technique / construction 是课程主题之一（铁、玻璃、混凝土、结构）。"
+    },
+    {
+     "en": "Space is one of the course's themes (flowing space, free plan, promenade).",
+     "zh": "Space 是课程主题之一（流动空间、自由平面、漫游）。"
+    },
+    {
+     "en": "The biography of individual genius is deliberately NOT a theme — the course is thematic, not biographical.",
+     "zh": "个人天才传记被明确排除在主题之外——课程是主题史，不是传记史。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -194,7 +284,25 @@
    },
    "img": null,
    "id": "stance-06",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "A true course position: modernity is polysignificant, with no single origin, style or date.",
+     "zh": "课程立场：现代性多义，没有唯一起源、风格或日期。"
+    },
+    {
+     "en": "A standard course example: the pavilion works as both beginning and conclusion.",
+     "zh": "课程常用例证：亭子既可读作开端也可读作结论。"
+    },
+    {
+     "en": "The classic trap: one International Style, one date (1923). It denies polysignificance, so it is the LEAST likely correct answer.",
+     "zh": "典型陷阱：单一 International Style + 单一日期（1923），否认多义性——最不可能是正确项。"
+    },
+    {
+     "en": "A core course idea: modernity as a set of responses to crises.",
+     "zh": "课程核心观念：现代性是对危机的回答集合。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -213,7 +321,25 @@
    },
    "img": null,
    "id": "stance-07",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "Perception reaches Piranesi's Carceri (c. 1750); technique reaches the Crystal Palace (1851) — a century apart.",
+     "zh": "感知线上溯到 Carceri（约 1750），技术线到水晶宫（1851）——相差一个世纪。"
+    },
+    {
+     "en": "Villa La Roche (1923) and Savoye (1928) both fall in Le Corbusier's 1920s, only a few years apart.",
+     "zh": "La Roche（1923）与 Savoye（1928）都在 Le Corbusier 1920 年代，相差几年而已。"
+    },
+    {
+     "en": "Barcelona Pavilion (1929) and Tugendhat (1928–30) are neighbouring works of Mies, the same moment.",
+     "zh": "Barcelona Pavilion（1929）与 Tugendhat（1928–30）是 Mies 同一时期的相邻作品。"
+    },
+    {
+     "en": "Seagram (1958) and Crown Hall (1950–56) both belong to Mies's American years, close in time.",
+     "zh": "Seagram（1958）与 Crown Hall（1950–56）都在 Mies 美国时期，时间接近。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -232,7 +358,25 @@
    },
    "img": null,
    "id": "stance-08",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "Bauhaus Dessau (1925–26) answers the theme of programme and technique, not 'the end of classicism'.",
+     "zh": "德绍包豪斯（1925–26）回答的是纲领与技术主题，不是‘古典的终结’。"
+    },
+    {
+     "en": "Crystal Palace (1851) is the technique theme — prefabricated iron and glass — not the end of classicism.",
+     "zh": "水晶宫（1851）属技术主题（预制铁与玻璃），不是古典的终结。"
+    },
+    {
+     "en": "Sullivan's Carson, Pirie, Scott belongs to the commercial/structural theme, not the end of classicism.",
+     "zh": "Sullivan 的 CPS 属商业与结构主题，不是古典的终结。"
+    },
+    {
+     "en": "Ledoux's Royal Saltworks (1774–79) leaves classical types through pure geometry, symbol and form = function.",
+     "zh": "Ledoux 的盐场（1774–79）以纯几何、象征与 form = function 走出古典类型。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -251,7 +395,25 @@
    },
    "img": null,
    "id": "stance-09",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "1923 is not even the pavilion's year (1929); and a mere date swap is not the reason.",
+     "zh": "1923 甚至不是亭子的年份（1929），且这种理由不成立。"
+    },
+    {
+     "en": "Polysignificance is the reason: perception (c. 1750), technique (1851), city (1853), space (1923–29), society (1919–) each give a different start.",
+     "zh": "多义性才是理由：感知约 1750、技术 1851、城市 1853、空间 1923–29、社会 1919 起，各有起点。"
+    },
+    {
+     "en": "Replacing one single date with another (1851) repeats the same mistake instead of refuting it.",
+     "zh": "用另一个单一日期（1851）取代它，是重复同类错误而非反驳。"
+    },
+    {
+     "en": "The Bauhaus (1919) is another line's beginning; it does not by itself refute 1923.",
+     "zh": "包豪斯（1919）只是另一条线的起点，本身不能构成反驳 1923 的理由。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -270,7 +432,25 @@
    },
    "img": null,
    "id": "stance-10",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "Revival of classical orders belongs to historicism, not the 1920s avant-garde's agenda.",
+     "zh": "古典柱式复兴属历史主义，不是 1920 年代先锋派的议题。"
+    },
+    {
+     "en": "The social condenser and the programme of collective life: workers' clubs, communal houses, factory kitchens.",
+     "zh": "社会冷凝器与集体生活纲领：工人俱乐部、公社住宅、工厂厨房。"
+    },
+    {
+     "en": "The flying buttress is Gothic technique, irrelevant to the 1920s avant-garde.",
+     "zh": "飞扶壁是哥特技术，与 1920 年代先锋派无关。"
+    },
+    {
+     "en": "The garden suburb is a planning/commodity theme (Letchworth, 1903), not the avant-garde's core.",
+     "zh": "花园郊区的商品住宅属规划 / 商品主题（Letchworth，1903），不是先锋派核心。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -289,7 +469,25 @@
    },
    "img": null,
    "id": "stance-11",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "The wars are part of the story, not the whole explanation; crises are thematic and concrete.",
+     "zh": "两次大战是故事的一部分而非全部解释；危机是按主题具体的。"
+    },
+    {
+     "en": "'Crisis' does not mean designing for emergencies; it means the problems each theme faces.",
+     "zh": "‘危机’不是为紧急情况设计，而是每个主题面临的难题。"
+    },
+    {
+     "en": "The course studies built answers and projects, not only ruins.",
+     "zh": "课程研究的是建成的回答与方案，不只是废墟。"
+    },
+    {
+     "en": "Each architecture answers a specific problem (perception, technique, city, space, society) rather than decorating a style.",
+     "zh": "每座建筑回答一个具体问题（感知 / 技术 / 城市 / 空间 / 社会），而不是装饰某种风格。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -308,7 +506,25 @@
    },
    "img": null,
    "id": "stance-12",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "The 1986 reconstruction is a fact, not an argument about polysignificance.",
+     "zh": "1986 年重建是事实，与多义性的论证无关。"
+    },
+    {
+     "en": "Space, material and classical proportion each give the pavilion a different historical placement — that is polysignificance.",
+     "zh": "空间、材料、古典比例各给亭子不同的历史定位——这正是多义性。"
+    },
+    {
+     "en": "It is a 1929 modernist landmark, not nineteenth-century historicism.",
+     "zh": "它是 1929 年的现代主义地标，不是 19 世纪历史主义。"
+    },
+    {
+     "en": "'One meaning only' directly contradicts polysignificance; the pavilion has several readings.",
+     "zh": "‘只有一个意义’直接违背多义性；亭子有多种读法。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -327,7 +543,25 @@
    },
    "img": null,
    "id": "stance-13",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "Piranesi (1720–1778) predates Le Corbusier; he was never his pupil.",
+     "zh": "Piranesi（1720–1778）早于 Le Corbusier，不可能是他的学生。"
+    },
+    {
+     "en": "Kaufmann reads the Carceri as turning space into movement, sensory shock and loss of centre.",
+     "zh": "Kaufmann 把 Carceri 读成把空间变成运动、感官冲击与中心丧失。"
+    },
+    {
+     "en": "Piranesi designed no railway station; he was an engraver and theorist of the Carceri.",
+     "zh": "Piranesi 没有设计火车站；他是版画家、《监狱》的作者。"
+    },
+    {
+     "en": "The Carceri (c. 1750) are etchings, not concrete structures.",
+     "zh": "Carceri（约 1750）是铜版画，不是混凝土建筑。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -346,71 +580,109 @@
    },
    "img": null,
    "id": "stance-14",
-   "cat": "stance"
+   "cat": "stance",
+   "optEx": [
+    {
+     "en": "Style labels do not share one date; the point is that they flatten different projects.",
+     "zh": "风格标签并无共同日期；问题在于它把不同项目压成一张外观。"
+    },
+    {
+     "en": "Style names unify very different projects and hide the problems, techniques and programmes each building answers.",
+     "zh": "风格标签把迥异的项目归为一类，掩盖每栋楼回答的问题、技术与纲领。"
+    },
+    {
+     "en": "The label was coined by Hitchcock and Johnson in 1932, not after 2000.",
+     "zh": "International Style 由 Hitchcock 与 Johnson 于 1932 年提出，不是 2000 年后。"
+    },
+    {
+     "en": "Modern buildings do have styles; the course only questions whether style names explain them.",
+     "zh": "现代建筑当然有风格；课程只是质疑风格名称能否解释它们。"
+    }
+   ]
   },
   {
    "type": "fill",
    "title": "List Le Corbusier's Five Points of a New Architecture (English terms).",
-   "sub": "上届原卷 Q2 原题（10 分）。写五个英文术语 + 各一句解释；这里只查术语。大小写、连字符不计。",
+   "sub": "上届原卷 Q2 原题（10 分）。原卷答案表：1 Pilotis (supporting columns) · 2 Roof gardens · 3 Free plan · 4 Horizontal ribbon windows · 5 Free façade；写英文术语，单复数、大小写、连字符、重音不算错。",
    "blanks": [
     {
      "label": "1",
      "ph": "Point 1",
      "ans": [
+      "Pilotis (supporting columns)",
       "pilotis",
       "the pilotis",
-      "pilotis columns"
+      "pilotis columns",
+      "pilotis column",
+      "supporting columns",
+      "pilotis supporting columns",
+      "pilotis (supporting column)"
      ]
     },
     {
      "label": "2",
      "ph": "Point 2",
      "ans": [
+      "Roof gardens",
       "roof garden",
       "the roof garden",
       "roof-garden",
       "roofgarden",
-      "roof garden / toit-jardin"
+      "roofgardens",
+      "roof garden / toit-jardin",
+      "roof gardens (toit-jardin)"
      ]
     },
     {
      "label": "3",
      "ph": "Point 3",
      "ans": [
+      "Free plan",
       "free plan",
       "the free plan",
       "free-plan",
       "freeplan",
-      "plan libre"
+      "plan libre",
+      "free plan (plan libre)"
      ]
     },
     {
      "label": "4",
      "ph": "Point 4",
      "ans": [
-      "ribbon window",
+      "Horizontal ribbon windows",
       "horizontal ribbon window",
-      "the ribbon window",
+      "horizontal ribbon windows",
+      "ribbon window",
       "ribbon windows",
+      "the ribbon window",
       "long horizontal ribbon window",
+      "long horizontal ribbon windows",
       "horizontal window",
-      "ribbon window (horizontal)"
+      "horizontal windows",
+      "ribbon window (horizontal)",
+      "horizontal ribbon windows (fenetre en longueur)"
      ]
     },
     {
      "label": "5",
      "ph": "Point 5",
      "ans": [
+      "Free façade",
+      "Free facade",
       "free facade",
       "the free facade",
       "free-facade",
-      "freefacade"
+      "freefacade",
+      "facade libre",
+      "façade libre",
+      "free facade (facade libre)"
      ]
     }
    ],
    "explain": {
-    "en": "The five terms are pilotis, roof garden, free plan, ribbon window (horizontal) and free façade. In the exam, give each term with one sentence of explanation, then add: 'Villa Savoye (1928–31) realises all five.'",
-    "zh": "标准答案：<b>pilotis / roof garden / free plan / ribbon window / free façade</b>。每点 2 分；最后加一句 <i>Villa Savoye (1928–31) realises all five.</i>"
+    "en": "Exam answer table: 1 Pilotis (supporting columns); 2 Roof gardens; 3 Free plan; 4 Horizontal ribbon windows; 5 Free façade. Give these five items; in the exam add one sentence for each and finish with 'Villa Savoye (1928–31) realises all five.'",
+    "zh": "原卷 Q2 答案表：<b>1 Pilotis (supporting columns) / 2 Roof gardens / 3 Free plan / 4 Horizontal ribbon windows / 5 Free façade</b>。按这五条给分（10 分，每点 2 分）；每条补一句解释，最后写 Villa Savoye (1928–31) 完整实现五要点。以上均指 <i>Le Corbusier 的五个要点</i>，不是“转角窗”。"
    },
    "id": "list-01",
    "cat": "list"
@@ -726,7 +998,29 @@
     "zh": "Barcelona Pavilion：<b>8 根十字形钢柱</b>承重，墙不承重，所以 onyx / marble / glass 墙成为<b>独立墙片</b>，配两片水面。没有穹顶，也没有 pilotis。"
    },
    "id": "two-01",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "There is no dome: the pavilion is a flat-roofed composition of planes and columns.",
+     "zh": "亭子没有穹顶：它是平屋顶的墙片与柱的构成。"
+    },
+    {
+     "en": "The pavilion sits on a low podium at ground level, not on pilotis — pilotis belong to Villa Savoye.",
+     "zh": "亭子落在低矮台基上，不在 pilotis 上——架空柱是 Villa Savoye 的特征。"
+    },
+    {
+     "en": "Eight cruciform steel columns carry the roof — the classic count '8'.",
+     "zh": "8 根十字形钢柱承托屋顶——‘8’这个数字要记牢。"
+    },
+    {
+     "en": "The walls do not bear load; they are independent planes, so the plan is free.",
+     "zh": "墙体不承重，是独立墙片，所以平面自由——不是承重砖墙。"
+    },
+    {
+     "en": "Onyx, marble and glass walls stand as independent planes beside two pools.",
+     "zh": "缟玛瑙、大理石与玻璃墙作为独立墙片立在两片水池旁。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -749,7 +1043,29 @@
     "zh": "五要点：<b>pilotis · roof garden · free plan · ribbon window · free façade</b>。承重外墙和坡屋顶恰好是它反对的。"
    },
    "id": "two-02",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "A pitched roof is the opposite of the flat roof + roof garden the Five Points propose.",
+     "zh": "坡屋顶恰与五要点的平屋顶 + 屋顶花园相反。"
+    },
+    {
+     "en": "Roof garden (toit-jardin) is Point 2: the ground lost to the building is regained on the roof.",
+     "zh": "屋顶花园（toit-jardin）是第 2 点：建筑占用的地面在屋顶归还。"
+    },
+    {
+     "en": "Pilotis (free-standing columns) is Point 1: the house is lifted off the ground.",
+     "zh": "pilotis（独立柱）是第 1 点：住宅被架离地面。"
+    },
+    {
+     "en": "The corner window is NOT one of the Five Points (it belongs to the ribbon-window family of ideas, but is not listed).",
+     "zh": "转角窗不在五要点之内（它与横向长窗同族，但未被列入）。"
+    },
+    {
+     "en": "A load-bearing façade is what Point 5 (free façade) removes.",
+     "zh": "承重立面正是第 5 点（自由立面）要取消的东西。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -772,7 +1088,29 @@
     "zh": "Mies：Farnsworth（1946–51）、Crown Hall（1950–56）、Seagram（1958）、Barcelona（1929）、Tugendhat（1928–30）、Neue Nationalgalerie（1968）。Baker House / Villa Mairea 是 Aalto；Palazzo del Lavoro 是 Nervi。"
    },
    "id": "two-03",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "Baker House (MIT, 1946–49) is by Alvar Aalto, not Mies.",
+     "zh": "Baker House（MIT，1946–49）是 Aalto 的作品，不是 Mies。"
+    },
+    {
+     "en": "Villa Mairea (1938–39) is by Alvar Aalto, not Mies.",
+     "zh": "Villa Mairea（1938–39）是 Aalto 的作品，不是 Mies。"
+    },
+    {
+     "en": "Palazzo del Lavoro (1959–61) is by Pier Luigi Nervi, not Mies.",
+     "zh": "Palazzo del Lavoro（1959–61）是 Nervi 的作品，不是 Mies。"
+    },
+    {
+     "en": "Crown Hall, IIT (1950–56) is Mies van der Rohe — a clear-span steel hall.",
+     "zh": "Crown Hall（IIT，1950–56）是 Mies 的钢构无柱大厅。"
+    },
+    {
+     "en": "Farnsworth House (1946–51) is Mies van der Rohe — eight steel columns, glass walls.",
+     "zh": "Farnsworth House（1946–51）是 Mies 的作品——8 根钢柱 + 玻璃墙。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -795,7 +1133,29 @@
     "zh": "Aalto：Viipuri（1927–35）、Paimio（1929–33）、Villa Mairea（1938–39）、Baker House（1946–49）、Säynätsalo（1948–52）、Muuratsalo（1952–53）。Narkomfin 是 Ginzburg；Palace of Soviets 是 Iofan；Haus am Horn 是 Georg Muche。"
    },
    "id": "two-04",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "Säynätsalo Town Hall (1948–52) is Aalto — brick around a raised courtyard.",
+     "zh": "Säynätsalo 市政厅（1948–52）是 Aalto 的作品——砖砌、抬高庭院。"
+    },
+    {
+     "en": "Haus am Horn (1923) is by Georg Muche (Bauhaus Weimar exhibition), not Aalto.",
+     "zh": "Haus am Horn（1923）是 Georg Muche 的作品（魏玛包豪斯展），不是 Aalto。"
+    },
+    {
+     "en": "Palace of Soviets (1931 competition) is by Boris Iofan, not Aalto.",
+     "zh": "苏维埃宫（1931 竞赛）是 Boris Iofan 的方案，不是 Aalto。"
+    },
+    {
+     "en": "Viipuri Municipal Library (1927–35) is Aalto — the wave ceiling and round skylights.",
+     "zh": "Viipuri 图书馆（1927–35）是 Aalto 的作品——波浪天花与圆天窗。"
+    },
+    {
+     "en": "Narkomfin Communal House is Ginzburg & Milinis (Soviet avant-garde), not Aalto.",
+     "zh": "Narkomfin 公社住宅是 Ginzburg & Milinis（苏联先锋派），不是 Aalto。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -818,7 +1178,29 @@
     "zh": "Nervi：Palazzetto dello Sport（罗马，1958–60）用预制钢筋混凝土肋 + ferrocemento；Palazzo del Lavoro（都灵，1959–61）16 根蘑菇柱撑起大厅。他主要用<b>钢筋混凝土</b>，不在 Barcelona，也没设计巴西利亚大教堂。"
    },
    "id": "two-05",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "Palazzetto dello Sport (1958–60): prefabricated concrete ribs and ferrocemento form a dome — form-resistance.",
+     "zh": "Palazzetto dello Sport（1958–60）：预制混凝土肋 + 钢丝网水泥穹顶——形态抗力。"
+    },
+    {
+     "en": "Nervi worked mainly in reinforced concrete, not brick and timber.",
+     "zh": "Nervi 主要用钢筋混凝土，不是砖与木。"
+    },
+    {
+     "en": "Brasília Cathedral is Oscar Niemeyer's, not Nervi's.",
+     "zh": "巴西利亚大教堂是 Niemeyer 的作品，不是 Nervi。"
+    },
+    {
+     "en": "Palazzo del Lavoro stands in Turin (Italy), not Barcelona.",
+     "zh": "Palazzo del Lavoro 在都灵（意大利），不在巴塞罗那。"
+    },
+    {
+     "en": "Palazzo del Lavoro (1959–61): the hall rests on 16 mushroom-shaped concrete columns.",
+     "zh": "Palazzo del Lavoro（1959–61）：大厅由 16 根蘑菇形混凝土柱支撑。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -841,7 +1223,29 @@
     "zh": "Rusakov（Melnikov, 1927–28）与 Narkomfin（Ginzburg & Milinis, 1928–30）是苏联先锋派 / social condenser 的代表。Casa del Fascio 是意大利 Terragni；Plan Voisin 是柯布的巴黎方案；Britz 是德国 Taut。"
    },
    "id": "two-06",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "Narkomfin Communal House (Ginzburg & Milinis, 1928–30) is the Soviet social-condenser block.",
+     "zh": "Narkomfin 公社住宅（Ginzburg & Milinis，1928–30）是苏联‘社会冷凝器’住宅。"
+    },
+    {
+     "en": "Rusakov Workers' Club (Melnikov, 1927–28) is a Soviet workers' club — the classic condenser.",
+     "zh": "Rusakov 工人俱乐部（Melnikov，1927–28）是苏联工人俱乐部——典型社会冷凝器。"
+    },
+    {
+     "en": "Plan Voisin (1925) is Le Corbusier's Paris proposal — French, not Soviet.",
+     "zh": "Plan Voisin（1925）是 Le Corbusier 的巴黎方案——法国的，不是苏联的。"
+    },
+    {
+     "en": "Casa del Fascio (1932–36) is Terragni's in Como, Italy.",
+     "zh": "Casa del Fascio（1932–36）是 Terragni 在意大利科莫的作品。"
+    },
+    {
+     "en": "Hufeisensiedlung Britz (1925–31) is a German Siedlung by Bruno Taut, not Soviet.",
+     "zh": "Britz 马蹄形住宅（1925–31）是 Bruno Taut 的德国住区，不是苏联的。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -864,7 +1268,29 @@
     "zh": "16：Palazzo del Lavoro（16 根蘑菇柱）、Cathedral of Brasília（16 根曲肋向心）。8：Barcelona（8 十字柱）、Farnsworth（8 钢柱）、Neue Nationalgalerie（8 柱）。"
    },
    "id": "two-07",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "The Barcelona Pavilion has EIGHT cruciform columns, not sixteen.",
+     "zh": "Barcelona Pavilion 是 8 根十字柱，不是 16。"
+    },
+    {
+     "en": "Cathedral of Brasília: 16 curved concrete ribs converge to the hyperboloid.",
+     "zh": "巴西利亚大教堂：16 根曲肋向心收拢成双曲面。"
+    },
+    {
+     "en": "Crown Hall's roof hangs from steel plate girders — no '16' count, and it is column-free inside.",
+     "zh": "Crown Hall 屋顶挂在钢板梁上——没有‘16’这个数，室内无柱。"
+    },
+    {
+     "en": "Palazzo del Lavoro: 16 mushroom-shaped concrete columns carry the hall.",
+     "zh": "Palazzo del Lavoro：16 根蘑菇柱托起大厅。"
+    },
+    {
+     "en": "Farnsworth House stands on EIGHT steel columns, not sixteen.",
+     "zh": "Farnsworth House 立在 8 根钢柱上，不是 16。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -887,7 +1313,29 @@
     "zh": "Chicago School 两件：Reliance（Burnham & Root, 1890–94，全玻璃幕墙先声）、CPS（Sullivan, 1899–1904，三段式 + Chicago window + 铸铁花饰）。Unity Temple / Robie 是 Wright 的住宅线（虽也在芝加哥），Crystal Palace 在伦敦。"
    },
    "id": "two-08",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "The Crystal Palace (1851) is in London, not Chicago — and it is not a Chicago-school work.",
+     "zh": "水晶宫（1851）在伦敦，不在芝加哥，也不属芝加哥学派。"
+    },
+    {
+     "en": "Unity Temple (1905–08) is Frank Lloyd Wright's — concrete, top-lit; not part of the Chicago-school answer here.",
+     "zh": "Unity Temple（1905–08）是 Wright 的作品——混凝土、顶部采光；不属本题的芝加哥学派答案。"
+    },
+    {
+     "en": "Robie House (1908–09) is Wright's prairie house, not a Chicago-school commercial block.",
+     "zh": "Robie House（1908–09）是 Wright 的草原住宅，不是芝加哥学派商业楼。"
+    },
+    {
+     "en": "Carson, Pirie, Scott (Sullivan, 1899–1904): tripartite composition, Chicago window, iron ornament.",
+     "zh": "Carson, Pirie, Scott（Sullivan，1899–1904）：三段式、芝加哥窗、铁饰。"
+    },
+    {
+     "en": "Reliance Building (Burnham & Root, 1890–94): an early all-glass curtain-wall scheme.",
+     "zh": "Reliance Building（Burnham & Root，1890–94）：早期全玻璃幕墙先声。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -910,7 +1358,29 @@
     "zh": "Aalto 的“有机”= 场地、气候、光、人体与材料，不是照抄自然形状；原型是“像细胞一样生长”的卡累利阿农舍。"
    },
    "id": "two-09",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "Organic = growing like a biological cell from the Karelian farmhouse model — not literal copying.",
+     "zh": "有机 = 像生物细胞一样从 Karelian 农舍模型生长——不是字面模仿自然。"
+    },
+    {
+     "en": "Aalto's organic architecture breaks with symmetrical classical composition, it does not depend on it.",
+     "zh": "Aalto 的有机建筑要打破对称古典构图，而不是依赖它。"
+    },
+    {
+     "en": "It does not copy natural forms literally; it grows from site, climate, materials and the body.",
+     "zh": "它不是字面照搬自然形态，而是从场地、气候、材料与人体生长。"
+    },
+    {
+     "en": "It responds to site, climate, light, local materials and the human body, as in Paimio and Villa Mairea.",
+     "zh": "它回应场地、气候、光线、地方材料与人体（Paimio、Villa Mairea）。"
+    },
+    {
+     "en": "Aalto used timber and brick as living local materials; he never rejected them as old-fashioned.",
+     "zh": "Aalto 把木材与砖当作地方性材料使用，从未视其为过时。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -933,7 +1403,29 @@
     "zh": "mat-building = 低而密、开放网格、可生长的“织物”；例子是柏林自由大学与柯布的威尼斯医院。Seagram 是塔楼，Narkomfin 是板楼，水晶宫是单一玻璃大厅。"
    },
    "id": "two-10",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "Le Corbusier's Venice Hospital (1964–65) is a mat-building: low, dense, growing cells and patios.",
+     "zh": "Le Corbusier 的威尼斯医院（1964–65）是 mat-building：低矮密集、可生长的单元与庭院。"
+    },
+    {
+     "en": "Narkomfin is a linear communal slab (Ginzburg), not a mat-building.",
+     "zh": "Narkomfin 是线形公社板楼（Ginzburg），不是 mat-building。"
+    },
+    {
+     "en": "Seagram is a 38-storey tower, the opposite of a low dense mat.",
+     "zh": "Seagram 是 38 层塔楼，与低矮密集的‘垫’相反。"
+    },
+    {
+     "en": "Free University Berlin (Candilis, Josic & Woods, 1964–73) is a mat-building of repeated cells and routes.",
+     "zh": "柏林自由大学（Candilis、Josic & Woods，1964–73）是由重复单元与步道构成的 mat-building。"
+    },
+    {
+     "en": "The Crystal Palace is one single glass hall, not a low dense matrix that grows.",
+     "zh": "水晶宫是单一玻璃大厅，不是可生长的低密矩阵。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -956,7 +1448,29 @@
     "zh": "法西斯意大利同时有“帝国古典”（Via dell'Impero、EUR、方形斗兽场）与“理性主义”（Terragni、Gardella）；关键词是 heterogeneity，不是单一风格。"
    },
    "id": "two-11",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "Fascist Italy did not ban reinforced concrete; rationalists built in it openly.",
+     "zh": "法西斯意大利并未禁用钢筋混凝土；理性主义者在政权内公开使用。"
+    },
+    {
+     "en": "Le Corbusier worked from Paris and was not directing Italian architecture.",
+     "zh": "Le Corbusier 在巴黎，并未领导意大利建筑。"
+    },
+    {
+     "en": "Heterogeneity is the key word: one politics, several languages (classicism and rationalism).",
+     "zh": "关键词是异质性：一种政治、多种语言（古典主义与理性主义并存）。"
+    },
+    {
+     "en": "Rationalists Terragni (Casa del Fascio) and Gardella built in steel, glass and concrete within the regime.",
+     "zh": "理性主义者 Terragni、Gardella 在政权内用钢、玻璃、混凝土建造。"
+    },
+    {
+     "en": "Imperial classicism produced Via dell'Impero, Littoria, EUR and the Palazzo della Civiltà Italiana.",
+     "zh": "帝国古典主义留下 Via dell'Impero、Littoria、EUR 与‘方形斗兽场’。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -979,7 +1493,29 @@
     "zh": "Villa Savoye（法国 Poissy）是五要点的完整示范：架空柱、屋顶花园、自由平面、横向长窗、自由立面加中轴坡道；无穹顶、非砖木、不在德国。"
    },
    "id": "two-12",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "No dome, no load-bearing stone walls: the house is a white prism on pilotis with a roof garden.",
+     "zh": "没有穹顶与承重石墙：它是架空在 pilotis 上的白色棱体 + 屋顶花园。"
+    },
+    {
+     "en": "Villa Savoye is in Poissy, France — not Germany.",
+     "zh": "Villa Savoye 在法国 Poissy，不在德国。"
+    },
+    {
+     "en": "It is lifted on pilotis and topped by a roof garden — Points 1 and 2.",
+     "zh": "它架在 pilotis 上、顶部是屋顶花园——第 1、2 点。"
+    },
+    {
+     "en": "A load-bearing frame frees the plan and the façade; the walls no longer carry load.",
+     "zh": "承重框架解放了平面与立面，墙体不再承重。"
+    },
+    {
+     "en": "It is reinforced concrete, not brick and timber (that is Melnikov House).",
+     "zh": "它是钢筋混凝土，不是砖木（砖木是 Melnikov House）。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -1002,7 +1538,29 @@
     "zh": "Plan Voisin（1925，巴黎中心重建方案）与 Iofan 的苏维埃宫（1931 竞赛中标，415 m 塔）都未建成；其余三件均建成。"
    },
    "id": "two-13",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "Säynätsalo Town Hall (1948–52) was built — Aalto's brick town hall in Finland.",
+     "zh": "Säynätsalo 市政厅（1948–52）已建成——Aalto 在芬兰的砖砌市政厅。"
+    },
+    {
+     "en": "Casa del Fascio (1932–36) was built — Terragni's Como building.",
+     "zh": "Casa del Fascio（1932–36）已建成——Terragni 在科莫的作品。"
+    },
+    {
+     "en": "Farnsworth House (1946–51) was built — Mies's steel-and-glass house in Plano, Illinois.",
+     "zh": "Farnsworth House（1946–51）已建成——Mies 在伊利诺伊的钢玻璃住宅。"
+    },
+    {
+     "en": "Plan Voisin (1925) was never built: it stayed a proposal to rebuild central Paris.",
+     "zh": "Plan Voisin（1925）从未建成，只是重建巴黎中心的纸面方案。"
+    },
+    {
+     "en": "Iofan's Palace of Soviets won the 1931 competition (415 m) but was never built.",
+     "zh": "Iofan 的苏维埃宫赢得 1931 年竞赛（415 m），但从未建成。"
+    }
+   ]
   },
   {
    "type": "multi",
@@ -1025,7 +1583,80 @@
     "zh": "Gropius 的德绍校舍（1925–26）：风车形四翼 + 跨街桥 + 玻璃幕墙车间翼 + 立面 BAUHAUS 字样；Hannes Meyer / Mies 是后来的校长，魏玛是第一阶段。"
    },
    "id": "two-14",
-   "cat": "two"
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "The Dessau building is in Dessau (1925–26); Weimar was the first school home (Haus am Horn, 1923).",
+     "zh": "德绍校舍在德绍（1925–26）；魏玛是包豪斯第一站（Haus am Horn，1923）。"
+    },
+    {
+     "en": "The workshop wing has a glass curtain wall and the lettering 'BAUHAUS' on its façade.",
+     "zh": "车间翼是玻璃幕墙，立面上有‘BAUHAUS’字样。"
+    },
+    {
+     "en": "It was designed by Walter Gropius; Hannes Meyer was a later director (1928–30).",
+     "zh": "设计者是 Walter Gropius；Hannes Meyer 是后来的校长（1928–30）。"
+    },
+    {
+     "en": "It is a reinforced-concrete frame with non-bearing glass and brick infill, not load-bearing brick.",
+     "zh": "它是钢筋混凝土框架 + 非承重玻璃、砖填充，不是承重砖。"
+    },
+    {
+     "en": "Pinwheel plan; wings are joined by a bridge over a public road.",
+     "zh": "风车形平面；各翼通过跨公共道路的桥相连。"
+    }
+   ]
+  },
+  {
+   "type": "multi",
+   "title": "How many pillars do we find in the Barcelona Pavilion by Mies van der Rohe? And what is their shape?",
+   "sub": "上届原卷 Q3 原题（8 分）：原卷分两列各圈一个字母（数量 + 形状）；这里合并成 6 个选项，选出 <b>2 项</b>：1 个数量 + 1 个形状。",
+   "opts": [
+    "4 pillars",
+    "8 pillars",
+    "12 pillars",
+    "The columns are squared",
+    "The columns are circular",
+    "The columns are cruciform"
+   ],
+   "ans": [
+    1,
+    5
+   ],
+   "pick": 2,
+   "explain": {
+    "en": "Exam answer: B and F — eight cruciform columns. Eight cross-shaped steel columns carry the roof; the walls are independent planes and do not bear load. 4 / 12 pillars and squared / circular columns are wrong for the Barcelona Pavilion.",
+    "zh": "原卷答案 <b>B and F</b>：8 根十字形（cruciform）钢柱。8 根十字钢柱承托屋顶，墙不承重、是独立墙片。4 根 / 12 根以及方形、圆柱都错。（别与 Palazzo del Lavoro 的 16 根蘑菇柱混。）"
+   },
+   "img": null,
+   "id": "two-15",
+   "cat": "two",
+   "optEx": [
+    {
+     "en": "The pavilion has eight columns, not four.",
+     "zh": "亭子是 8 根柱，不是 4 根。"
+    },
+    {
+     "en": "Correct: 8 cruciform steel columns carry the roof.",
+     "zh": "正确：8 根十字形钢柱承托屋顶。"
+    },
+    {
+     "en": "Twelve belongs to nothing here; the count is eight.",
+     "zh": "12 根不对；数量是 8。"
+    },
+    {
+     "en": "The columns are not squared — their section is a cross (cruciform).",
+     "zh": "柱截面不是方形，而是十字形（cruciform）。"
+    },
+    {
+     "en": "The columns are not circular; the eight are cruciform.",
+     "zh": "不是圆柱；8 根是十字柱。"
+    },
+    {
+     "en": "Correct: cruciform (cross-shaped) section — the count is 8.",
+     "zh": "正确：截面为十字形（cruciform）——数量是 8。"
+    }
+   ]
   },
   {
    "type": "pairs",
@@ -1254,7 +1885,25 @@
    },
    "img": null,
    "id": "who-07",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Niemeyer designed Brasília's buildings (Cathedral, Congress), not the Roman sports hall.",
+     "zh": "Niemeyer 设计的是巴西利亚的建筑（大教堂、国会），不是罗马的体育馆。"
+    },
+    {
+     "en": "Aalto worked in Finland (Viipuri, Paimio, Säynätsalo), not on Rome's 1950s sports halls.",
+     "zh": "Aalto 在芬兰创作（Viipuri、Paimio、Säynätsalo），不是罗马 1950s 体育馆。"
+    },
+    {
+     "en": "Pier Luigi Nervi (1958–60): prefabricated ribbed dome in reinforced concrete and ferrocemento — form-resistance.",
+     "zh": "Nervi（1958–60）：预制混凝土肋壳 + 钢丝网水泥穹顶——形态抗力。"
+    },
+    {
+     "en": "Terragni is the 1930s rationalist of Casa del Fascio, not the designer of this 1958 dome.",
+     "zh": "Terragni 是 1930s 理性主义者（Casa del Fascio），不是这座 1958 年穹顶的作者。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1273,7 +1922,25 @@
    },
    "img": null,
    "id": "who-08",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Oscar Niemeyer (1958–70): 16 curved concrete ribs converging to a hyperboloid, glass between them.",
+     "zh": "Niemeyer（1958–70）：16 根曲肋收拢成双曲面，肋间为玻璃。"
+    },
+    {
+     "en": "Lúcio Costa designed the Plano Piloto master plan; the building itself is Niemeyer's.",
+     "zh": "Lúcio Costa 负责 Plano Piloto 总图；单体建筑归 Niemeyer。"
+    },
+    {
+     "en": "Nervi was the Italian structural engineer, not the architect of Brasília's cathedral.",
+     "zh": "Nervi 是意大利结构大师，不是巴西利亚大教堂的建筑师。"
+    },
+    {
+     "en": "Aalto worked in Finland; he had no role in Brasília.",
+     "zh": "Aalto 在芬兰创作，与巴西利亚无关。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1292,7 +1959,25 @@
    },
    "img": null,
    "id": "who-09",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Hannes Meyer was the Bauhaus's second director (1928–30), not the author of Britz.",
+     "zh": "Hannes Meyer 是包豪斯第二任校长（1928–30），不是 Britz 的作者。"
+    },
+    {
+     "en": "Bruno Taut (with Martin Wagner), 1925–30: a horseshoe around a central green, coloured façades.",
+     "zh": "Bruno Taut（与 Martin Wagner），1925–30：马蹄形围合中央绿地，立面施彩。"
+    },
+    {
+     "en": "Schütte-Lihotzky designed the Frankfurt Kitchen (1926), not the Britz estate.",
+     "zh": "Schütte-Lihotzky 设计的是法兰克福厨房（1926），不是 Britz 住区。"
+    },
+    {
+     "en": "Gropius designed the Dessau Bauhaus and Törten estate, not the Britz horseshoe.",
+     "zh": "Gropius 设计德绍包豪斯与 Törten 住区，不是 Britz 马蹄形。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1311,7 +1996,25 @@
    },
    "img": null,
    "id": "who-10",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Boris Iofan won the 1931 competition with a 415 m tower topped by a Lenin statue — never built.",
+     "zh": "Boris Iofan 以 415 m 塔楼 + 列宁像赢得 1931 年竞赛——未建。"
+    },
+    {
+     "en": "Tatlin's Tower (Third International, 1919–20) is an earlier avant-garde monument, not the 1931 winner.",
+     "zh": "Tatlin 的第三国际纪念塔（1919–20）是更早的先锋派纪念物，不是 1931 年赢家。"
+    },
+    {
+     "en": "Melnikov built the Rusakov Workers' Club and his own house; he did not win the Palace of Soviets.",
+     "zh": "Melnikov 建了 Rusakov 工人俱乐部与自宅；并未赢得苏维埃宫竞赛。"
+    },
+    {
+     "en": "Ginzburg designed Narkomfin; the Palace of Soviets competition was won by Iofan.",
+     "zh": "Ginzburg 设计 Narkomfin；苏维埃宫竞赛赢家是 Iofan。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1330,7 +2033,25 @@
    },
    "img": null,
    "id": "who-11",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Hannes Meyer became director in 1928, after Haus am Horn (1923).",
+     "zh": "Hannes Meyer 1928 年才任校长，晚于 Haus am Horn（1923）。"
+    },
+    {
+     "en": "Georg Muche designed Haus am Horn (1923); the kitchen was by Benita Koch-Otte.",
+     "zh": "Georg Muche 设计 Haus am Horn（1923），厨房由 Benita Koch-Otte 设计。"
+    },
+    {
+     "en": "Gropius was the Bauhaus director, but the 1923 sample house was Muche's design.",
+     "zh": "Gropius 是包豪斯校长，但 1923 年样板房的设计者是 Muche。"
+    },
+    {
+     "en": "Mies van der Rohe was the third director (1930–33), not the designer of Haus am Horn.",
+     "zh": "Mies 是第三任校长（1930–33），不是 Haus am Horn 的设计者。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1349,7 +2070,25 @@
    },
    "img": null,
    "id": "who-12",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Hannes Meyer was an architect-director of the Bauhaus; the kitchen is not his.",
+     "zh": "Hannes Meyer 是包豪斯第二任校长，不设计法兰克福厨房。"
+    },
+    {
+     "en": "Bruno Taut designed Britz; the Frankfurt Kitchen belongs to Schütte-Lihotzky.",
+     "zh": "Bruno Taut 设计 Britz；法兰克福厨房属 Schütte-Lihotzky。"
+    },
+    {
+     "en": "Marcel Breuer designed tubular steel furniture (Wassily chair), not the Frankfurt Kitchen.",
+     "zh": "Marcel Breuer 设计钢管家具（Wassily 椅），不是法兰克福厨房。"
+    },
+    {
+     "en": "Margarete Schütte-Lihotzky (1926): 6.5 m², standardised work sequence — the rationalised home.",
+     "zh": "Margarete Schütte-Lihotzky（1926）：6.5 ㎡、标准化流程——理性化住宅的象征。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1368,7 +2107,25 @@
    },
    "img": null,
    "id": "who-13",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Alvar Aalto (1938–39): a forest site, timber and steel, grass roof, courtyard and pool.",
+     "zh": "Alvar Aalto（1938–39）：森林场地、木与钢、草顶、内院与水池。"
+    },
+    {
+     "en": "Le Corbusier's 1930s houses (e.g. Villa Savoye) follow the Five Points in white concrete, not this timber language.",
+     "zh": "Le Corbusier 1930 年代住宅（如 Savoye）是白色混凝土的五要点，不是这种木构语言。"
+    },
+    {
+     "en": "Mies's houses of the period (Tugendhat, Farnsworth) are steel-and-glass boxes, not Villa Mairea.",
+     "zh": "Mies 同期住宅（Tugendhat、Farnsworth）是钢玻璃盒子，不是 Villa Mairea。"
+    },
+    {
+     "en": "Niemeyer was working in Brazil; Villa Mairea is Finnish.",
+     "zh": "Niemeyer 在巴西创作；Villa Mairea 是芬兰住宅。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1387,7 +2144,25 @@
    },
    "img": null,
    "id": "who-14",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Oscar Niemeyer (1958): twin towers between a bowl (Chamber) and a dome (Senate).",
+     "zh": "Oscar Niemeyer（1958）：双子塔 + 碗（众议院）+ 穹顶（参议院）。"
+    },
+    {
+     "en": "Nervi was an Italian engineer; the Congress is Niemeyer's design.",
+     "zh": "Nervi 是意大利工程师；国会大厦是 Niemeyer 的设计。"
+    },
+    {
+     "en": "Le Corbusier had no part in the National Congress building.",
+     "zh": "Le Corbusier 未参与巴西利亚国会大厦。"
+    },
+    {
+     "en": "Lúcio Costa designed the Plano Piloto plan, not the Congress building itself.",
+     "zh": "Lúcio Costa 设计的是 Plano Piloto 总图，不是国会大厦单体。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1406,7 +2181,25 @@
    },
    "img": null,
    "id": "who-15",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Le Corbusier's late work includes the Venice Hospital, not Berlin's Free University.",
+     "zh": "Le Corbusier 的晚期作品有威尼斯医院，不是柏林自由大学。"
+    },
+    {
+     "en": "Aalto was Finnish; he did not design Free University Berlin.",
+     "zh": "Aalto 是芬兰人，未设计柏林自由大学。"
+    },
+    {
+     "en": "Mies designed Crown Hall and the Neue Nationalgalerie, not the Free University mat.",
+     "zh": "Mies 设计 Crown Hall 与 Neue Nationalgalerie，不是自由大学的‘垫’。"
+    },
+    {
+     "en": "Candilis, Josic & Woods (Team X, 1964–73): a mat-building of cells, courtyards and paths.",
+     "zh": "Candilis、Josic & Woods（Team X，1964–73）：单元 + 院落 + 路径构成的 mat-building。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1425,7 +2218,25 @@
    },
    "img": null,
    "id": "who-16",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Oscar Niemeyer (1957): a glass box behind thin white columns — the presidential residence.",
+     "zh": "Oscar Niemeyer（1957）：白色细柱后的玻璃盒——总统府。"
+    },
+    {
+     "en": "Le Corbusier was not involved in Brasília; his 1950s work is Chandigarh.",
+     "zh": "Le Corbusier 未参与巴西利亚；他 1950 年代的作品在昌迪加尔。"
+    },
+    {
+     "en": "Mies's towers and pavilions are steel-and-glass; the Alvorada is Niemeyer's.",
+     "zh": "Mies 的塔楼与亭子是钢玻璃；Alvorada 是 Niemeyer 的。"
+    },
+    {
+     "en": "Lúcio Costa's role in Brasília was the Plano Piloto master plan, not this palace.",
+     "zh": "Lúcio Costa 在巴西利亚的角色是总图，不是这座总统府。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1444,7 +2255,25 @@
    },
    "img": null,
    "id": "who-17",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Frank Lloyd Wright (1905–08): poured-in-place concrete, top-lit cube, Unity Temple.",
+     "zh": "Frank Lloyd Wright（1905–08）：整体浇筑混凝土、顶部采光、立方体量。"
+    },
+    {
+     "en": "Mies's concrete work is later (e.g. Barcelona Pavilion, 1929); Unity Temple is Wright's.",
+     "zh": "Mies 的混凝土作品更晚（如 1929 年亭子）；Unity Temple 是 Wright 的。"
+    },
+    {
+     "en": "Sullivan was Wright's teacher (and designed the CPS building), but not Unity Temple.",
+     "zh": "Sullivan 是 Wright 的老师（设计了 CPS），但不是 Unity Temple 的作者。"
+    },
+    {
+     "en": "Gropius founded the Bauhaus (1919); Unity Temple predates it and is Wright's.",
+     "zh": "Gropius 创立包豪斯（1919）；Unity Temple 更早，属 Wright。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1463,7 +2292,25 @@
    },
    "img": null,
    "id": "who-18",
-   "cat": "who"
+   "cat": "who",
+   "optEx": [
+    {
+     "en": "Le Corbusier's late museums are in India and Tokyo; the Neue Nationalgalerie is Mies's.",
+     "zh": "Le Corbusier 的晚期博物馆在印度与东京；Neue Nationalgalerie 是 Mies 的。"
+    },
+    {
+     "en": "Aalto's late works are in Finland (e.g. Finlandia Hall); not this Berlin hall.",
+     "zh": "Aalto 的晚期作品在芬兰（如 Finlandia Hall），不是这座柏林大厅。"
+    },
+    {
+     "en": "Nervi's work is structural concrete (Palazzetto, Palazzo del Lavoro); the Neue Nationalgalerie is steel.",
+     "zh": "Nervi 做的是混凝土结构（Palazzetto、Palazzo del Lavoro）；Neue Nationalgalerie 是钢结构。"
+    },
+    {
+     "en": "Mies van der Rohe (1968): eight cruciform columns carry a square steel roof over one glazed hall.",
+     "zh": "Mies（1968）：8 根十字柱托起方形钢屋顶，下为一整个玻璃大厅。"
+    }
+   ]
   },
   {
    "type": "pairs",
@@ -1537,39 +2384,75 @@
   },
   {
    "type": "pairs",
-   "title": "Match each theme to the work it describes (1).",
-   "sub": "看到 movement / end of classicism / skeleton / space，就直接连。",
+   "title": "Match each building with its architect (original paper Q4).",
+   "sub": "上届原卷 Q4 原题（10 分）：五组全对才拿满；重点区分 Taut 的马蹄形住宅与 Wright / Mies 的两栋住宅。",
    "pairs": [
     {
-     "l": "Architecture of movement and sensory experience",
-     "r": "Le Carceri d'invenzione — Piranesi"
+     "l": "Housing Horseshoe (Hufeisensiedlung) Berlin",
+     "r": "Bruno Taut"
+    },
+    {
+     "l": "Club Rusakov",
+     "r": "Konstantin Melnikov"
+    },
+    {
+     "l": "Crystal Palace",
+     "r": "Joseph Paxton"
+    },
+    {
+     "l": "Robie House",
+     "r": "Frank Lloyd Wright"
+    },
+    {
+     "l": "Farnsworth House",
+     "r": "Mies van der Rohe"
+    }
+   ],
+   "lh": "Building",
+   "rh": "Architect",
+   "explain": {
+    "en": "Exam key: A–4 Bruno Taut's Horseshoe (Britz, Berlin, 1925–30); B–1 Konstantin Melnikov's Rusakov Club (1927–28); C–5 Joseph Paxton's Crystal Palace (1851); D–2 Frank Lloyd Wright's Robie House (1908–10); E–3 Mies van der Rohe's Farnsworth House (1946–51).",
+    "zh": "原卷答案：A–4 Taut 的马蹄形住宅（Hufeisensiedlung Britz，柏林，1925–30）；B–1 Melnikov 的 Rusakov 俱乐部（1927–28）；C–5 Paxton 的水晶宫（1851）；D–2 Wright 的 Robie House（1908–10）；E–3 Mies 的 Farnsworth House（1946–51）。"
+   },
+   "img": null,
+   "id": "who-21",
+   "cat": "who"
+  },
+  {
+   "type": "pairs",
+   "title": "Match each topic to the architect / architecture (original paper Q5).",
+   "sub": "上届原卷 Q5 原题（12 分）。⚠️ 官方答案：<b>End of classicism → Piranesi</b>；<b>movement & sensorial experience → Ledoux</b>（题库旧版把这两条记反了，已按原卷答案更正）。",
+   "pairs": [
+    {
+     "l": "Modernity becomes a global phenomenon",
+     "r": "Brasília (Plano Piloto)"
+    },
+    {
+     "l": "Architecture of movement and sensorial experience",
+     "r": "Claude-Nicolas Ledoux"
     },
     {
      "l": "The end of classicism",
-     "r": "Royal Saltworks — Ledoux"
-    },
-    {
-     "l": "Iron and glass as a new prefabricated system",
-     "r": "Crystal Palace — Paxton"
-    },
-    {
-     "l": "The language of commercial architecture",
-     "r": "Carson, Pirie, Scott — Sullivan"
-    },
-    {
-     "l": "Giving a language to the skeleton structure",
-     "r": "Casa del Fascio — Terragni"
+     "r": "Giovanni Battista Piranesi"
     },
     {
      "l": "A new concept of architectural space",
-     "r": "Villa La Roche — Le Corbusier"
+     "r": "Le Corbusier, Villa La Roche"
+    },
+    {
+     "l": "The language of commercial architecture",
+     "r": "Louis Sullivan, Carson, Pirie, Scott Building"
+    },
+    {
+     "l": "Giving a language to the skeleton structure",
+     "r": "Casa del Fascio, Giuseppe Terragni"
     }
    ],
-   "lh": "Theme（卷面英文）",
-   "rh": "作品 — 建筑师",
+   "lh": "Topic（原卷 A–F）",
+   "rh": "Architect / work（原卷 1–6）",
    "explain": {
-    "en": "movement/sensory → Piranesi's Carceri; end of classicism → Ledoux's Saltworks; prefabricated iron and glass → Paxton's Crystal Palace; commercial language → Sullivan's Carson, Pirie, Scott; language for the skeleton → Terragni's Casa del Fascio; new concept of space → Le Corbusier's Villa La Roche.",
-    "zh": "movement & sensory → Piranesi 的 Carceri；end of classicism → Ledoux 盐场；prefabricated iron & glass → Paxton 水晶宫；commercial → Sullivan 的 CPS；language to the skeleton → Terragni 的 Casa del Fascio；new space → LC 的 La Roche。"
+    "en": "Exam answers: A–2 Brasília; B–5 Ledoux; C–4 Piranesi; D–3 Le Corbusier, Villa La Roche; E–6 Sullivan, Carson, Pirie, Scott; F–1 Casa del Fascio, Terragni. Source note in the paper: introduction p.35 links Piranesi to the end of classicism; the Ledoux lectures (pp.59, 80) stress walking and sensation; La Roche organises space by ramp, void and cross-level sightlines.",
+    "zh": "原卷答案 <b>A–2 / B–5 / C–4 / D–3 / E–6 / F–1</b>：A 巴西利亚；B Ledoux；C Piranesi；D Le Corbusier 的 Villa La Roche；E Sullivan 的 Carson, Pirie, Scott；F Terragni 的 Casa del Fascio。依据（卷面备注）：导论第 35 页把 Piranesi 与古典主义的终结相连；Ledoux 讲义第 59、80 页强调行走与感知；La Roche 靠坡道、挑空与跨层视线组织空间。"
    },
    "id": "theme-01",
    "cat": "theme"
@@ -1724,22 +2607,45 @@
   },
   {
    "type": "single",
-   "title": "What materials did Konstantin Melnikov use for his own house (1927–29)?",
-   "sub": "“混凝土时代反其道”：双圆柱 + 六边形蜂窝窗。",
+   "title": "The House Melnikov, by Konstantin Melnikov, has been built with the following materials.",
+   "sub": "上届原卷 Q6 原题（8 分）：原卷 A–E 五选一。Melnikov 在钢筋混凝土时代“反其道”：砖墙承重 + 木楼盖 + 六边形蜂窝窗。",
    "opts": [
-    "Reinforced concrete and glass",
+    "Reinforced concrete",
+    "Reinforced concrete and bricks",
     "Bricks and timber",
-    "Steel frame and travertine",
-    "Cast iron and prefabricated glass"
+    "Iron and timber",
+    "Reinforced concrete and timber"
    ],
-   "ans": 1,
+   "ans": 2,
    "explain": {
-    "en": "Melnikov House is bricks and timber with hexagonal honeycomb windows — a deliberate return to brick and wood in the age of reinforced concrete.",
-    "zh": "Melnikov House：<b>bricks and timber</b>（砖墙 + 木楼板）+ hexagonal (honeycomb) windows。在钢筋混凝土时代刻意回到砖与木。"
+    "en": "Exam answer: C — bricks and timber. Melnikov House (1927–29) has load-bearing brick walls and timber floors with hexagonal honeycomb windows: a deliberate return to brick and wood in the age of reinforced concrete.",
+    "zh": "原卷答案 <b>C. Bricks and timber</b>：砖砌承重墙 + 木梁楼盖 + 六边形蜂窝窗。在钢筋混凝土时代刻意回到砖与木——这是 Melnikov 对“混凝土决定论”的反抗。"
    },
    "img": null,
    "id": "material-01",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Reinforced concrete alone is the mainstream 'machine age' answer; Melnikov deliberately avoided it.",
+     "zh": "只用钢筋混凝土是‘机器时代’的主流答案；Melnikov 刻意避开它。"
+    },
+    {
+     "en": "Concrete and bricks still assumes a concrete system; Melnikov House is brick + timber with no concrete frame.",
+     "zh": "钢筋混凝土 + 砖仍以混凝土体系为前提；Melnikov 住宅是砖 + 木，没有混凝土框架。"
+    },
+    {
+     "en": "Correct (exam key): load-bearing brick walls + timber floors + hexagonal honeycomb windows.",
+     "zh": "正确（原卷答案）：砖砌承重墙 + 木楼板/梁 + 六边形蜂窝窗。"
+    },
+    {
+     "en": "No iron frame is used; the structure is brick and timber.",
+     "zh": "没有使用铁框架；结构是砖与木。"
+    },
+    {
+     "en": "Still wrong: the house uses no reinforced concrete at all.",
+     "zh": "仍不对：这座住宅完全不用钢筋混凝土。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1758,7 +2664,25 @@
    },
    "img": null,
    "id": "material-02",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Steel frame, glass and a travertine terrace: eight white steel columns stand inside, clear of the glazing.",
+     "zh": "钢框架 + 玻璃 + 洞石平台：8 根白色钢柱在室内、与玻璃脱开。"
+    },
+    {
+     "en": "Concrete on pilotis is Villa Savoye's system, not Farnsworth's.",
+     "zh": "钢筋混凝土 + pilotis 是 Villa Savoye 的做法，不是 Farnsworth。"
+    },
+    {
+     "en": "Prefabricated cast iron and glass belong to the Crystal Palace (1851).",
+     "zh": "预制铸铁与玻璃属于水晶宫（1851）。"
+    },
+    {
+     "en": "Bricks, timber and honeycomb windows describe Melnikov House (1927–29).",
+     "zh": "砖、木与蜂窝窗描述的是 Melnikov 自宅（1927–29）。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1777,7 +2701,25 @@
    },
    "img": null,
    "id": "material-03",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Sixteen mushroom columns belong to Nervi's Palazzo del Lavoro, not the pavilion.",
+     "zh": "16 根蘑菇柱属于 Nervi 的 Palazzo del Lavoro，不是这座亭子。"
+    },
+    {
+     "en": "The onyx and marble walls do NOT carry load; they are independent planes.",
+     "zh": "缟玛瑙与大理石墙不承重，是独立墙片。"
+    },
+    {
+     "en": "Pilotis and concrete frame belong to Villa Savoye; the pavilion's frame is steel.",
+     "zh": "pilotis 与混凝土框架属于 Villa Savoye；亭子是钢柱。"
+    },
+    {
+     "en": "Eight cruciform steel columns carry the roof — that is what frees the walls.",
+     "zh": "8 根十字形钢柱承托屋顶——这正是墙得以自由的原因。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1796,7 +2738,25 @@
    },
    "img": null,
    "id": "material-04",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Wrought-iron three-hinged arches belong to the Galerie des Machines (1889), not 1851.",
+     "zh": "三铰铁拱属于机器馆（1889），不是 1851 年水晶宫。"
+    },
+    {
+     "en": "Prefabricated cast iron and glass on a modular grid — components assembled quickly and taken down again.",
+     "zh": "预制铸铁与玻璃 + 模数网格——构件可快速装配并拆卸。"
+    },
+    {
+     "en": "Brick piers and timber roof would be traditional masonry construction, the opposite of Paxton's system.",
+     "zh": "砖墩 + 木屋顶是传统砌体做法，与 Paxton 体系相反。"
+    },
+    {
+     "en": "Reinforced-concrete ribs come later (Nervi, 1950s), not 1851.",
+     "zh": "钢筋混凝土肋更晚（Nervi，1950s），不在 1851 年。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1815,7 +2775,25 @@
    },
    "img": null,
    "id": "material-05",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "A ribbed concrete dome is Nervi's Palazzetto dello Sport (1958–60), not 1889.",
+     "zh": "混凝土肋壳穹顶是 Nervi 的 Palazzetto（1958–60），不是 1889。"
+    },
+    {
+     "en": "A 115 m span of iron/steel three-hinged arches (Dutert & Contamin, 1889) — forces made visible.",
+     "zh": "115 m 铁/钢三铰拱（Dutert & Contamin，1889）——受力可见。"
+    },
+    {
+     "en": "A steel skeleton with glass curtain wall describes Chicago towers (Reliance, 1890s), not the Galerie.",
+     "zh": "钢框架 + 玻璃幕墙描述的是芝加哥高层（Reliance，1890s），不是机器馆。"
+    },
+    {
+     "en": "Load-bearing brick and stone dressings is historicist masonry, the opposite of an iron arch hall.",
+     "zh": "承重砖墙 + 石饰面是历史主义砌体，与铁拱大厅相反。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1834,7 +2812,25 @@
    },
    "img": null,
    "id": "material-06",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "A 415 m tower with a statue is Iofan's Palace of Soviets (1931), never built.",
+     "zh": "415 m 塔楼 + 雕像的是 Iofan 的苏维埃宫（1931），未建。"
+    },
+    {
+     "en": "A prefabricated iron and glass hall is the Crystal Palace (1851).",
+     "zh": "预制铁玻璃大厅是水晶宫（1851）。"
+    },
+    {
+     "en": "Brick and timber with hexagonal windows is Melnikov House (1927–29).",
+     "zh": "砖木 + 六边形窗是 Melnikov 自宅（1927–29）。"
+    },
+    {
+     "en": "A 33 × 33 m concrete-frame cube with a strict grid façade — Terragni's 'glass house' in Como.",
+     "zh": "33 × 33 m 混凝土框架立方体 + 严格格网立面——Terragni 在科莫的‘玻璃宅’。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1853,7 +2849,25 @@
    },
    "img": null,
    "id": "material-07",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Sixteen mushroom columns belong to Nervi's Palazzo del Lavoro.",
+     "zh": "16 根蘑菇柱属于 Nervi 的 Palazzo del Lavoro。"
+    },
+    {
+     "en": "Column-free 36.6 × 67 m hall hung from steel plate girders — Mies's universal space, services below.",
+     "zh": "36.6 × 67 m 无柱大厅，屋顶挂在钢板梁上——Mies 的通用空间，服务置于地下。"
+    },
+    {
+     "en": "A 115 m three-hinged arch is the Galerie des Machines (1889).",
+     "zh": "115 m 三铰拱是机器馆（1889）。"
+    },
+    {
+     "en": "Load-bearing brick with Catalan vaults belongs to Maisons Jaoul (Le Corbusier, 1954–56).",
+     "zh": "承重砖 + 加泰罗尼亚拱属于 Maisons Jaoul（Le Corbusier，1954–56）。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1872,7 +2886,25 @@
    },
    "img": null,
    "id": "material-08",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Sixteen prefabricated concrete mushroom columns — Nervi's Palazzo del Lavoro, Turin.",
+     "zh": "16 根预制混凝土蘑菇柱——Nervi 的都灵劳动宫。"
+    },
+    {
+     "en": "Brick piers and timber trusses are traditional construction, not Nervi's concrete.",
+     "zh": "砖墩与木桁架是传统做法，不是 Nervi 的混凝土。"
+    },
+    {
+     "en": "Eight cruciform steel columns belong to Mies (Barcelona Pavilion, Neue Nationalgalerie).",
+     "zh": "8 根十字钢柱属于 Mies（Barcelona Pavilion、Neue Nationalgalerie）。"
+    },
+    {
+     "en": "Hyperboloid ribs belong to the Cathedral of Brasília; do not mix the two '16's.",
+     "zh": "双曲面肋属于巴西利亚大教堂；别把两个‘16’混在一起。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1891,7 +2923,25 @@
    },
    "img": null,
    "id": "material-09",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Timber and brick vaults are not Nervi's material; he worked in reinforced concrete.",
+     "zh": "木与砖拱不是 Nervi 的材料，他做钢筋混凝土。"
+    },
+    {
+     "en": "Cast-iron three-hinged arches belong to the 1889 Galerie des Machines.",
+     "zh": "铸铁三铰拱属于 1889 年机器馆。"
+    },
+    {
+     "en": "Prefabricated reinforced-concrete ribs and ferrocemento — a thin ribbed dome, form-resistance.",
+     "zh": "预制混凝土肋 + 钢丝网水泥——薄肋壳穹顶，形态抗力。"
+    },
+    {
+     "en": "Steel plate girders and glass describe Mies's Crown Hall, not a Nervi dome.",
+     "zh": "钢板梁 + 玻璃描述 Mies 的 Crown Hall，不是 Nervi 的穹顶。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1910,7 +2960,25 @@
    },
    "img": null,
    "id": "material-10",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Sixteen mushroom columns under a square roof is the Palazzo del Lavoro / Neue Nationalgalerie mix-up.",
+     "zh": "方形屋顶 + 16 根蘑菇柱是 Palazzo del Lavoro 与 Neue Nationalgalerie 的混淆。"
+    },
+    {
+     "en": "38 storeys, bronze-toned steel and amber glass curtain wall, set back to form a plaza.",
+     "zh": "38 层、古铜色钢与琥珀色玻璃幕墙、后退形成广场。"
+    },
+    {
+     "en": "A 33 m concrete cube with grid façade is Terragni's Casa del Fascio.",
+     "zh": "33 m 混凝土立方体 + 格网立面是 Terragni 的 Casa del Fascio。"
+    },
+    {
+     "en": "A 115 m glass hall with three-hinged arches is the Galerie des Machines.",
+     "zh": "115 m 三铰拱玻璃大厅是机器馆。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1929,7 +2997,25 @@
    },
    "img": null,
    "id": "material-11",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Sixteen concrete ribs (hyperboloid) with glass between them.",
+     "zh": "16 根混凝土曲肋（双曲面），肋间夹玻璃。"
+    },
+    {
+     "en": "Load-bearing stone walls and timber roof are traditional masonry, not Niemeyer's structure.",
+     "zh": "承重石墙 + 木屋顶是传统砌体，不是 Niemeyer 的结构。"
+    },
+    {
+     "en": "Bricks and timber describe Melnikov House, not the cathedral.",
+     "zh": "砖与木描述的是 Melnikov 自宅，不是大教堂。"
+    },
+    {
+     "en": "Prefabricated cast iron and glass belong to 19th-century halls (Crystal Palace).",
+     "zh": "预制铸铁与玻璃属于 19 世纪大厅（水晶宫）。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1948,7 +3034,25 @@
    },
    "img": null,
    "id": "material-12",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Steel frame and travertine belong to Mies's Farnsworth House (1946–51).",
+     "zh": "钢框架与洞石属于 Mies 的 Farnsworth House（1946–51）。"
+    },
+    {
+     "en": "Concrete ribs and ferrocemento are Nervi's Palazzetto (1958–60), not Jaoul.",
+     "zh": "混凝土肋 + 钢丝网水泥是 Nervi 的 Palazzetto（1958–60），不是 Jaoul。"
+    },
+    {
+     "en": "Béton brut, brick and Catalan vaults — Le Corbusier's postwar return to rough, tactile material.",
+     "zh": "粗混凝土、砖与加泰罗尼亚拱——柯布战后回到粗粝、可触的材料。"
+    },
+    {
+     "en": "Prefabricated cast iron and glass belong to the Crystal Palace (1851).",
+     "zh": "预制铸铁与玻璃属于水晶宫（1851）。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1967,7 +3071,25 @@
    },
    "img": null,
    "id": "material-13",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "A poured-in-place concrete building with top lighting — an early major use of concrete.",
+     "zh": "整体浇筑混凝土 + 顶部采光——混凝土的早期重要运用。"
+    },
+    {
+     "en": "A prefabricated iron and glass hall is the Crystal Palace (1851).",
+     "zh": "预制铁玻璃大厅是水晶宫（1851）。"
+    },
+    {
+     "en": "A 38-storey bronze curtain-wall tower is the Seagram Building (1958).",
+     "zh": "38 层古铜色幕墙塔楼是 Seagram Building（1958）。"
+    },
+    {
+     "en": "Masonry with flying buttresses is Gothic construction, not Unity Temple.",
+     "zh": "砌体 + 飞扶壁是哥特做法，不是 Unity Temple。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -1986,7 +3108,25 @@
    },
    "img": null,
    "id": "material-14",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Cast iron panels are not the pavilion's wall material; its frame is steel, its walls are stone and glass.",
+     "zh": "铸铁板不是亭子的墙面材料；柱是钢，墙是石材与玻璃。"
+    },
+    {
+     "en": "Onyx, marble and glass — the independent wall planes beside two pools.",
+     "zh": "缟玛瑙、大理石与玻璃——两片水池旁的独立墙片。"
+    },
+    {
+     "en": "Rough concrete and timber belong to postwar Le Corbusier / Aalto, not the 1929 pavilion.",
+     "zh": "粗混凝土与木属于战后柯布 / Aalto，不是 1929 年的亭子。"
+    },
+    {
+     "en": "Red brick is Melnikov's and Aalto's material here, not Mies's pavilion.",
+     "zh": "红砖是 Melnikov 与 Aalto 的材料，不是 Mies 的亭子。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2005,7 +3145,25 @@
    },
    "img": null,
    "id": "material-15",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Steel columns, a polished onyx wall and floor-to-ceiling plate glass — the pavilion's vocabulary inside a house.",
+     "zh": "钢柱、抛光缟玛瑙墙与落地平板玻璃——把亭子的语汇放进住宅。"
+    },
+    {
+     "en": "Sixteen concrete ribs and glass belong to the Cathedral of Brasília.",
+     "zh": "16 根混凝土肋 + 玻璃属于巴西利亚大教堂。"
+    },
+    {
+     "en": "Cast iron and glass on a modular grid belong to the Crystal Palace.",
+     "zh": "模数网格上的铸铁与玻璃属于水晶宫。"
+    },
+    {
+     "en": "Bricks, timber and hexagonal windows belong to Melnikov House.",
+     "zh": "砖、木与六边形窗属于 Melnikov 自宅。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2024,7 +3182,25 @@
    },
    "img": null,
    "id": "material-16",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "A 33 m concrete cube with grid façade is Terragni's Casa del Fascio.",
+     "zh": "33 m 混凝土立方体 + 格网立面是 Terragni 的 Casa del Fascio。"
+    },
+    {
+     "en": "Brick walls carrying a collage of ceramic tiles around a square courtyard — a material experiment.",
+     "zh": "砖墙 + 方形庭院四周的瓷砖拼贴——一次材料实验。"
+    },
+    {
+     "en": "A 115 m three-hinged arch is the Galerie des Machines (1889).",
+     "zh": "115 m 三铰拱是机器馆（1889）。"
+    },
+    {
+     "en": "Steel frame with travertine terrace is Farnsworth House (Mies).",
+     "zh": "钢框架 + 洞石平台是 Farnsworth House（Mies）。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2043,7 +3219,25 @@
    },
    "img": null,
    "id": "material-17",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "A rose window is Gothic/ecclesiastical glazing, not the Chicago window.",
+     "zh": "玫瑰窗是哥特教堂的花窗，不是芝加哥窗。"
+    },
+    {
+     "en": "A corner window belongs to Le Corbusier's Five Points vocabulary, not the Chicago window.",
+     "zh": "转角窗属于柯布五要点的语汇，不是芝加哥窗。"
+    },
+    {
+     "en": "A large fixed central pane flanked by two narrow operable sashes — maximum light, minimum structure.",
+     "zh": "中间大固定玻璃 + 两侧窄开启扇——最大采光、最少结构。"
+    },
+    {
+     "en": "A semicircular bay window is a residential type, not the Chicago School's commercial window.",
+     "zh": "半圆凸窗是住宅类型，不是芝加哥学派的商业窗。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2062,7 +3256,25 @@
    },
    "img": null,
    "id": "material-18",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "It made upper floors usable and rentable, so buildings could grow upward profitably.",
+     "zh": "它让高层可用可租，建筑才可能向上生长并获利。"
+    },
+    {
+     "en": "The elevator did not replace the steel frame; structure and vertical transport are separate conditions.",
+     "zh": "电梯没有取代钢框架；结构与垂直交通是两个独立条件。"
+    },
+    {
+     "en": "Fireproof cladding (terracotta, tile) is a separate fire-protection requirement, not the elevator.",
+     "zh": "防火包覆（陶土、面砖）是另一项消防要求，与电梯无关。"
+    },
+    {
+     "en": "Foundations carry loads; the elevator carries people — it is not a structural system.",
+     "zh": "基础承重；电梯运人——它不是结构体系。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2081,7 +3293,25 @@
    },
    "img": null,
    "id": "material-19",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "The Royal Saltworks (1774–79) is masonry with classical planning, not a concrete frame.",
+     "zh": "皇家盐场（1774–79）是砌体 + 古典布局，不是混凝土框架。"
+    },
+    {
+     "en": "The Crystal Palace is a cast-iron and glass prefabricated hall, not a concrete frame.",
+     "zh": "水晶宫是铸铁与玻璃的预制大厅，不是混凝土框架。"
+    },
+    {
+     "en": "Villa Savoye: a reinforced-concrete frame on pilotis frees partitions and façade.",
+     "zh": "Villa Savoye：钢筋混凝土框架 + pilotis 解放了隔墙与立面。"
+    },
+    {
+     "en": "Melnikov House is brick and timber with honeycomb windows, not a concrete frame.",
+     "zh": "Melnikov 自宅是砖木 + 蜂窝窗，不是混凝土框架。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2100,7 +3330,25 @@
    },
    "img": null,
    "id": "material-20",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Villa La Roche (1923–25) is a concrete house but not the first exposed frame in Paris; Perret's 1903 block precedes it.",
+     "zh": "Villa La Roche（1923–25）是混凝土住宅，但巴黎最早的裸露框架是 Perret 1903 年的公寓。"
+    },
+    {
+     "en": "Casa del Fascio (1932–36) is in Como, built decades after Perret's Paris block.",
+     "zh": "Casa del Fascio（1932–36）在科莫，比 Perret 的巴黎公寓晚几十年。"
+    },
+    {
+     "en": "Seagram (1958) is a New York steel tower, far later and not concrete.",
+     "zh": "Seagram（1958）是纽约钢塔，更晚且不是混凝土。"
+    },
+    {
+     "en": "Perret's rue Franklin flats (1903–04): the concrete frame is exposed and fills the bays with large windows.",
+     "zh": "Perret 的富兰克林街公寓（1903–04）：混凝土框架裸露，开间填大窗。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2119,7 +3367,25 @@
    },
    "img": null,
    "id": "material-21",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "Paimio Sanatorium (1929–33): sun balconies, bright rooms, wave-like ceilings, patient-oriented plan.",
+     "zh": "Paimio 疗养院（1929–33）：日光阳台、明亮病房、波浪天花、面向病人的平面。"
+    },
+    {
+     "en": "Viipuri Library's signature is the fan-shaped auditorium and round skylights, not a sanatorium plan.",
+     "zh": "Viipuri 图书馆的标志是扇形报告厅与圆形天窗，不是疗养院平面。"
+    },
+    {
+     "en": "Muuratsalo (1952–53) is the brick-and-tile courtyard experiment.",
+     "zh": "Muuratsalo（1952–53）是砖与瓷砖的庭院实验住宅。"
+    },
+    {
+     "en": "Säynätsalo Town Hall (1948–52) is a brick town hall around a raised courtyard.",
+     "zh": "Säynätsalo 市政厅（1948–52）是围绕抬高庭院的砖砌市政厅。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2138,7 +3404,25 @@
    },
    "img": null,
    "id": "material-22",
-   "cat": "material"
+   "cat": "material",
+   "optEx": [
+    {
+     "en": "A 115 m three-hinged arch is the Galerie des Machines, not Mies.",
+     "zh": "115 m 三铰拱是机器馆，不是 Mies。"
+    },
+    {
+     "en": "Load-bearing brick with a central skylight is not Mies's steel-and-glass universal space.",
+     "zh": "承重砖 + 中央天窗不是 Mies 的钢玻璃通用空间。"
+    },
+    {
+     "en": "Eight cruciform columns carry one square steel roof over a column-free glazed hall.",
+     "zh": "8 根十字柱托起一片方形钢屋顶，下方为无柱玻璃大厅。"
+    },
+    {
+     "en": "Sixteen mushroom columns belong to Nervi's Palazzo del Lavoro.",
+     "zh": "16 根蘑菇柱属于 Nervi 的 Palazzo del Lavoro。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2157,7 +3441,25 @@
    },
    "img": "mock_assets/barcelona_plan.jpg",
    "id": "image-01",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Barcelona Pavilion: regular grid of eight cruciform columns, free-standing wall planes, pools — no enclosing walls.",
+     "zh": "Barcelona Pavilion：8 根十字柱规则柱网 + 独立墙片 + 水池，没有围合外墙。"
+    },
+    {
+     "en": "Villa La Roche's plan is a ramp cutting through a free plan with a curved gallery wall — an urban house, not a column grid with pools.",
+     "zh": "La Roche 的平面是穿过自由平面的坡道 + 弧形展廊墙，是城市住宅，不是柱网 + 水池。"
+    },
+    {
+     "en": "Haus am Horn's plan is a compact square lit by a central skylight, with no column grid or pools.",
+     "zh": "Haus am Horn 是中央天窗的紧凑方形平面，没有柱网与水池。"
+    },
+    {
+     "en": "Tugendhat also has columns, but its plan is a bounded house with a semicircular dining area and enclosed glass room.",
+     "zh": "Tugendhat 也有柱，但平面是封闭住宅，含半圆餐区与封闭玻璃房间。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2176,7 +3478,25 @@
    },
    "img": "mock_assets/dessau_plan.jpg",
    "id": "image-02",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Haus am Horn is a single square plan with a central skylight, not a pinwheel of wings.",
+     "zh": "Haus am Horn 是单一正方形 + 中央天窗，不是风车形多翼。"
+    },
+    {
+     "en": "Bauhaus Dessau: pinwheel of four wings, a bridge over a public road, glazed workshop wing.",
+     "zh": "德绍包豪斯：风车形四翼 + 跨街桥 + 玻璃车间翼。"
+    },
+    {
+     "en": "Narkomfin's plan is a long linear slab with communal wings, not a pinwheel.",
+     "zh": "Narkomfin 是长条形板楼 + 公共翼，不是风车形。"
+    },
+    {
+     "en": "Baker House is a serpentine brick slab with saw-tooth ends, not a pinwheel plan.",
+     "zh": "Baker House 是蛇形砖板楼 + 锯齿端头，不是风车形。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2195,7 +3515,25 @@
    },
    "img": "mock_assets/tugendhat.jpg",
    "id": "image-03",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Villa Tugendhat: steel columns, onyx wall, large plate glass, with a semicircular dining area — a house.",
+     "zh": "Villa Tugendhat：钢柱、缟玛瑙墙、大玻璃，含半圆形餐区——是住宅。"
+    },
+    {
+     "en": "Villa La Roche's plan is organised by a ramp and curved gallery wall, without the semicircular dining area.",
+     "zh": "La Roche 的平面由坡道与弧形展廊墙组织，没有半圆餐区。"
+    },
+    {
+     "en": "Haus am Horn is a square plan with a central skylight, no column grid or curved dining area.",
+     "zh": "Haus am Horn 是方形 + 中央天窗，没有柱网与弧形餐区。"
+    },
+    {
+     "en": "The Barcelona Pavilion has no semicircular dining area and no enclosed living rooms — it flows as one space.",
+     "zh": "Barcelona Pavilion 没有半圆餐区、没有封闭房间——是流动的单一空间。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2214,7 +3552,25 @@
    },
    "img": "mock_assets/viipuri_plan.jpg",
    "id": "image-04",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Viipuri Library: stacked levels, fan-shaped auditorium and circular skylights.",
+     "zh": "Viipuri 图书馆：多层叠置 + 扇形报告厅 + 圆形天窗。"
+    },
+    {
+     "en": "Paimio Sanatorium's plan is a long wing with a repeated patient-room strip and sun balconies, not a fan auditorium.",
+     "zh": "Paimio 疗养院是长翼 + 重复病房带 + 日光阳台，不是扇形报告厅。"
+    },
+    {
+     "en": "Baker House is a serpentine slab, not stacked plans with a fan-shaped auditorium.",
+     "zh": "Baker House 是蛇形板楼，不是叠置平面 + 扇形报告厅。"
+    },
+    {
+     "en": "Säynätsalo Town Hall is a square courtyard block, not the stacked levels of a library.",
+     "zh": "Säynätsalo 市政厅是方形庭院块，不是图书馆的多层叠置。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2233,7 +3589,25 @@
    },
    "img": "mock_assets/baker_plan.jpg",
    "id": "image-05",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Viipuri Library's plan shows stacked levels and a fan-shaped auditorium, not a serpentine slab.",
+     "zh": "Viipuri 图书馆是叠置平面 + 扇形报告厅，不是蛇形板楼。"
+    },
+    {
+     "en": "Baker House: serpentine brick slab with saw-tooth ends, rooms staggered to gain light and views.",
+     "zh": "Baker House：蛇形砖板楼 + 锯齿端头，房间错动争取采光与景观。"
+    },
+    {
+     "en": "Paimio's plan is a straight patient wing with sun balconies, not a serpentine slab.",
+     "zh": "Paimio 是直线病房翼 + 日光阳台，不是蛇形板楼。"
+    },
+    {
+     "en": "Muuratsalo is a small square courtyard house, not a long serpentine dormitory.",
+     "zh": "Muuratsalo 是小方形庭院住宅，不是长蛇形宿舍。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2252,7 +3626,25 @@
    },
    "img": "mock_assets/la_roche_plan.jpg",
    "id": "image-06",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Villa La Roche: ramp through a free plan, curved gallery wall — no square roof garden.",
+     "zh": "Villa La Roche：坡道穿过自由平面 + 弧形展廊墙——没有方形屋顶花园。"
+    },
+    {
+     "en": "Villa Savoye is a square structure with the square gridded roof garden and the curved ground-floor entrance.",
+     "zh": "Villa Savoye 是方形体量，带方形方格屋顶花园与底层弧形门厅。"
+    },
+    {
+     "en": "The Barcelona Pavilion is a flat roofed grid of columns and wall planes with pools, no ramp.",
+     "zh": "Barcelona Pavilion 是平屋顶柱网 + 墙片 + 水池，没有坡道。"
+    },
+    {
+     "en": "Haus am Horn is a square plan with central skylight, no ramp or curved wall.",
+     "zh": "Haus am Horn 是方形平面 + 中央天窗，没有坡道或曲墙。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2271,7 +3663,25 @@
    },
    "img": "mock_assets/haus_am_horn.jpg",
    "id": "image-07",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Farnsworth House is a narrow rectangular glass box on a raised terrace, not a square plan with skylight.",
+     "zh": "Farnsworth 是抬高平台上的狭长玻璃盒，不是带天窗的方形平面。"
+    },
+    {
+     "en": "Plan Voisin is a whole-city proposal of cruciform towers, not a single house plan.",
+     "zh": "Plan Voisin 是十字塔楼的整片城市方案，不是单栋住宅平面。"
+    },
+    {
+     "en": "Haus am Horn: compact square plan lit by a central skylight — the 1923 sample house.",
+     "zh": "Haus am Horn：紧凑方形平面 + 中央天窗——1923 年样板房。"
+    },
+    {
+     "en": "Bauhaus Dessau is a large pinwheel of school wings, not a square sample house.",
+     "zh": "德绍包豪斯是风车形校舍多翼，不是方形样板房。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2290,7 +3700,25 @@
    },
    "img": "mock_assets/plan_voisin.jpg",
    "id": "image-08",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Free University Berlin is a low, dense mat-building of cells and paths, not cruciform towers.",
+     "zh": "柏林自由大学是低矮密集的单元 + 路径‘垫’，不是十字塔楼。"
+    },
+    {
+     "en": "Plan Voisin (1925): cruciform towers on a grid of roads and park over central Paris (unbuilt).",
+     "zh": "Plan Voisin（1925）：十字塔楼 + 道路与公园网格，覆盖巴黎中心（未建）。"
+    },
+    {
+     "en": "Plano Piloto is Brasília's airplane-shaped master plan, not a grid of towers over an old city.",
+     "zh": "Plano Piloto 是巴西利亚的飞机形总图，不是覆盖旧城的塔楼网格。"
+    },
+    {
+     "en": "The Crystal Palace is one long rectangular glass hall, not an urban plan.",
+     "zh": "水晶宫是一座长方形玻璃大厅，不是城市规划图。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2309,12 +3737,30 @@
    },
    "img": "mock_assets/robie.jpg",
    "id": "image-09",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Unity Temple is a compact concrete cube for worship, not low horizontal prairie roofs.",
+     "zh": "Unity Temple 是紧凑的混凝土立方体教堂，不是低平水平屋顶。"
+    },
+    {
+     "en": "Farnsworth House is one raised steel-and-glass box with a flat roof, not hipped roofs and a hearth plan.",
+     "zh": "Farnsworth 是抬高的钢玻璃盒子 + 平屋顶，不是四坡屋顶 + 壁炉平面。"
+    },
+    {
+     "en": "Robie House: low projecting hipped roofs, horizontal window bands, central hearth, spreading plan.",
+     "zh": "Robie House：低平出挑的四坡屋顶、连续水平窗带、中央壁炉、左右展开的平面。"
+    },
+    {
+     "en": "Fallingwater is a stacked stone-and-concrete house over a waterfall, with dramatic cantilevers.",
+     "zh": "Fallingwater 是悬在瀑布上的石材混凝土叠层住宅，带大悬挑。"
+    }
+   ]
   },
   {
    "type": "single",
    "title": "Identify the building shown in this plan.",
-   "sub": "面积最小、半圆弧墙、开敞平台 —— 这是哪一层？",
+   "sub": "面积最小、半圆弧墙、开敞平台 —— 这是哪一层？（原卷 Q10 中此图为 <b>B · Third floor</b>）",
    "opts": [
     "Villa La Roche (Le Corbusier)",
     "Muuratsalo Experimental House (Aalto)",
@@ -2323,12 +3769,30 @@
    ],
    "ans": 2,
    "explain": {
-    "en": "The roof/solarium level of Villa Savoye: the smallest plan, with a semicircular curved wall enclosing the solarium S, reached by the ramp R on the central axis.",
-    "zh": "<b>Villa Savoye 屋顶层（solarium）</b>：面积最小，弧形墙围出日光浴室 S，坡道 R 在中轴线上到达。"
+    "en": "The roof/solarium level of Villa Savoye (exam Q10 figure B, 'Third floor'): the smallest plan, with a semicircular curved wall enclosing the solarium S, reached by the ramp R on the central axis.",
+    "zh": "<b>Villa Savoye 屋顶层（solarium，原卷 Q10 图 B · Third floor）</b>：面积最小，弧形墙围出日光浴室 S，坡道 R 在中轴线上到达。"
    },
    "img": "mock_assets/sav_C.png",
    "id": "image-10",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Villa La Roche's plan is an urban house plan with a ramp, not a solarium terrace.",
+     "zh": "La Roche 的平面是带坡道的城市住宅，不是日光浴室平台。"
+    },
+    {
+     "en": "Muuratsalo is a small square brick courtyard house, not a roof plan with a semicircular wall.",
+     "zh": "Muuratsalo 是小方形砖庭院住宅，不是带半圆弧墙的屋顶平面。"
+    },
+    {
+     "en": "Villa Savoye's roof/solarium level: smallest plan, semicircular curved wall enclosing S, ramp R on axis.",
+     "zh": "Villa Savoye 屋顶 / 日光浴室层：面积最小，半圆弧墙围合 S，坡道 R 在中轴。"
+    },
+    {
+     "en": "Tugendhat is a house on a slope with a rectangular plan, not this roof terrace.",
+     "zh": "Tugendhat 是坡地矩形平面住宅，不是这个屋顶平台。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2347,7 +3811,25 @@
    },
    "img": "mock_assets/galerie_machines.jpg",
    "id": "image-11",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Opéra Garnier is a Second Empire opera house, structurally masonry and iron, not a 115 m clear arch hall.",
+     "zh": "Opéra Garnier 是第二帝国歌剧院，砖石 + 铁，不是 115 m 大跨拱厅。"
+    },
+    {
+     "en": "Galerie des Machines: three-hinged arches spanning 115 m, legible in section as pure force.",
+     "zh": "机器馆：115 m 三铰拱，剖面里就是纯粹的受力线条。"
+    },
+    {
+     "en": "Sainte-Geneviève is a library with iron arches inside stone walls, a much smaller span.",
+     "zh": "Sainte-Geneviève 是石墙内铁拱的图书馆，跨度小得多。"
+    },
+    {
+     "en": "The Crystal Palace is a repetitive modular system of standard cast-iron parts, not one great arch.",
+     "zh": "水晶宫是标准铸铁构件的重复模数体系，不是一榀大拱。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2366,7 +3848,25 @@
    },
    "img": "mock_assets/ste_genevieve.jpg",
    "id": "image-12",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "The Crystal Palace is all prefabricated iron and glass, the opposite of a stone exterior.",
+     "zh": "水晶宫全是预制铁与玻璃，没有石砌立面。"
+    },
+    {
+     "en": "Opéra Garnier is stone outside and a grand staircase inside — not the iron-arch reading room.",
+     "zh": "Opéra Garnier 是石砌外观 + 大楼梯，不是铁拱阅览室。"
+    },
+    {
+     "en": "The Royal Saltworks is pure neoclassical masonry (1774–79), with no iron library interior.",
+     "zh": "皇家盐场是纯新古典砌体（1774–79），没有铁拱图书馆室内。"
+    },
+    {
+     "en": "Bibliothèque Sainte-Geneviève: stone outside, iron arches inside — Labrouste, 1843–50.",
+     "zh": "圣热讷维耶芙图书馆：外石内铁拱——Labrouste，1843–50。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2385,7 +3885,25 @@
    },
    "img": "mock_assets/haus_am_horn.jpg",
    "id": "image-13",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Georg Muche — Haus am Horn (1923), the Bauhaus sample house.",
+     "zh": "Georg Muche——Haus am Horn（1923），包豪斯展样板房。"
+    },
+    {
+     "en": "Marcel Breuer was a Bauhaus furniture and interior designer, not the designer of Haus am Horn.",
+     "zh": "Marcel Breuer 是包豪斯家具与室内设计者，不是 Haus am Horn 的设计者。"
+    },
+    {
+     "en": "Hannes Meyer was the second director (1928–30), not the 1923 designer.",
+     "zh": "Hannes Meyer 是第二任校长（1928–30），不是 1923 年的设计者。"
+    },
+    {
+     "en": "Walter Gropius was the Bauhaus director but not the designer of Haus am Horn; this is the classic trap.",
+     "zh": "Gropius 是包豪斯校长，但不是 Haus am Horn 的设计者——经典陷阱。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2404,7 +3922,25 @@
    },
    "img": "mock_assets/plan_voisin.jpg",
    "id": "image-14",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Brasília's Plano Piloto (1957) is an airplane-shaped plan for a new capital, not this grid over an old city.",
+     "zh": "巴西利亚 Plano Piloto（1957）是飞机形的新首都总图，不是覆盖旧城的网格。"
+    },
+    {
+     "en": "Berlin was never the site of Plan Voisin; its modernist examples are Taut's Britz and the later Free University.",
+     "zh": "Plan Voisin 不在柏林；柏林的现代例子是 Taut 的 Britz 与后来的自由大学。"
+    },
+    {
+     "en": "Paris — Plan Voisin proposed replacing part of central Paris with cruciform towers in a park grid.",
+     "zh": "巴黎——Plan Voisin 提议用公园网格中的十字塔楼替换巴黎中心。"
+    },
+    {
+     "en": "Vienna was not the site of this proposal; Plan Voisin is Le Corbusier's Paris project.",
+     "zh": "维也纳不是该方案的基地；Plan Voisin 是柯布的巴黎方案。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2423,26 +3959,62 @@
    },
    "img": "mock_assets/ste_genevieve.jpg",
    "id": "image-15",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Prefabricated cast iron and glass on a modular grid is the Crystal Palace, not this stone library.",
+     "zh": "模数网格上的预制铸铁与玻璃是水晶宫，不是这座石砌图书馆。"
+    },
+    {
+     "en": "Brick walls with a ceramic tile collage describe Muuratsalo Experimental House (Aalto).",
+     "zh": "砖墙 + 瓷砖拼贴描述 Muuratsalo 实验住宅（Aalto）。"
+    },
+    {
+     "en": "Reinforced-concrete ribs with ferrocemento describe Nervi's Palazzetto dello Sport.",
+     "zh": "混凝土肋 + 钢丝网水泥描述 Nervi 的 Palazzetto dello Sport。"
+    },
+    {
+     "en": "Sainte-Geneviève: stone exterior, iron arches inside the reading room — outside and inside in two materials.",
+     "zh": "圣热讷维耶芙：外立面石砌、阅览室铁拱——内外两种材料。"
+    }
+   ]
   },
   {
    "type": "single",
    "title": "Which floor of Villa Savoye is shown in this plan?",
-   "sub": "看两件事：大片方格露台 + 房间数最多。",
+   "sub": "看两件事：大片方格露台 + 房间数最多。原卷 Q10 中此图为 <b>A · Second floor</b>（piano nobile，英式称 first floor）。",
    "opts": [
-    "Ground floor — entrance and garage",
-    "First floor — piano nobile",
+    "Ground floor — curved entrance E and garage G (exam figure C)",
+    "Piano nobile — living room L, terrace T and most rooms (exam figure A, 'Second floor')",
     "Basement",
-    "Roof — solarium"
+    "Roof — solarium S (exam figure B, 'Third floor')"
    ],
    "ans": 1,
    "explain": {
-    "en": "This is the piano nobile (first floor): the largest number of rooms, the square gridded roof garden T on the right and the long living room L, with the ramp R on the axis. The ground floor has the curved entrance E and garage G; the roof has the curved solarium S.",
-    "zh": "这是二层（piano nobile）：房间最多 + 右侧方格屋顶花园 T + 长客厅 L + 中轴坡道 R。底层有弧形门厅 E 与车库 G；屋顶是半圆弧墙日光浴室 S。"
+    "en": "This is the piano nobile: exam Q10 figure A, called 'Second floor' on the paper (British 'first floor'). It has the largest number of rooms, the square gridded roof garden T on the right and the long living room L, with the ramp R on the axis. Ground floor = exam figure C ('First floor'): curved entrance E and garage G; roof = exam figure B ('Third floor'): curved solarium S.",
+    "zh": "这是 piano nobile（起居主层）：原卷 Q10 图 <b>A · Second floor</b>（英式称 first floor）。房间最多 + 右侧方形方格屋顶花园 T + 长客厅 L + 中轴坡道 R。底层 = 原卷图 C（First floor）：弧形入口 E 与车库 G；屋顶 = 原卷图 B（Third floor）：半圆弧墙日光浴室 S。"
    },
    "img": "mock_assets/sav_A.png",
    "id": "image-16",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Ground floor is exam figure C ('First floor'): curved entrance E, garage G, ramp start, fewest rooms.",
+     "zh": "底层是原卷图 C（First floor）：弧形入口 E、车库 G、坡道起点，房间最少。"
+    },
+    {
+     "en": "Correct: piano nobile = exam figure A ('Second floor'): living room L, terrace T, most rooms.",
+     "zh": "正确：piano nobile 即原卷图 A（Second floor）：客厅 L、露台 T，房间最多。"
+    },
+    {
+     "en": "A basement is service space, not this plan.",
+     "zh": "地下室是服务空间，不是这张图。"
+    },
+    {
+     "en": "Roof/solarium is exam figure B ('Third floor'): the smallest plan, semicircular wall around S.",
+     "zh": "屋顶 / 日光浴层是原卷图 B（Third floor）：面积最小，曲墙围合 S。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2461,7 +4033,25 @@
    },
    "img": "mock_assets/ronchamp.jpg",
    "id": "image-17",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Nervi worked in exposed structural concrete (Palazzetto, Palazzo del Lavoro), not this sculptural chapel.",
+     "zh": "Nervi 做的是裸露结构混凝土（Palazzetto、Palazzo del Lavoro），不是这座雕塑性礼拜堂。"
+    },
+    {
+     "en": "Niemeyer's curves are Brasília's (Cathedral, Congress), not Ronchamp.",
+     "zh": "Niemeyer 的曲线在巴西利亚（大教堂、国会），不是 Ronchamp。"
+    },
+    {
+     "en": "Aalto's work is timber, brick and organic plans (Viipuri, Säynätsalo), not Ronchamp.",
+     "zh": "Aalto 用的是木、砖与有机平面（Viipuri、Säynätsalo），不是 Ronchamp。"
+    },
+    {
+     "en": "Le Corbusier — Ronchamp (Notre-Dame du Haut, 1950–55): thick curved walls, deep-set windows, sculptural roof.",
+     "zh": "Le Corbusier——Ronchamp（1950–55）：厚曲墙、深窗洞、雕塑性屋顶。"
+    }
+   ]
   },
   {
    "type": "single",
@@ -2480,7 +4070,25 @@
    },
    "img": "mock_assets/viipuri_plan.jpg",
    "id": "image-18",
-   "cat": "image"
+   "cat": "image",
+   "optEx": [
+    {
+     "en": "Mies's plans are orthogonal grids of columns and wall planes (Barcelona, Tugendhat), not a fan-shaped auditorium.",
+     "zh": "Mies 的平面是正交柱网与墙片（Barcelona、Tugendhat），不是扇形报告厅。"
+    },
+    {
+     "en": "Terragni's Casa del Fascio is a 33 m square grid plan, not stacked library levels.",
+     "zh": "Terragni 的 Casa del Fascio 是 33 m 方形格网平面，不是叠置的图书馆楼层。"
+    },
+    {
+     "en": "Le Corbusier's plans use ramps and free plan/domino grids, not a fan-shaped auditorium.",
+     "zh": "Le Corbusier 的平面用坡道与自由平面 / domino 网格，不是扇形报告厅。"
+    },
+    {
+     "en": "Alvar Aalto — Viipuri Municipal Library (1927–35): stacked floor plans and a fan-shaped auditorium.",
+     "zh": "Alvar Aalto——Viipuri 图书馆（1927–35）：多层叠置平面 + 扇形报告厅。"
+    }
+   ]
   },
   {
    "type": "imgseq",
@@ -2496,7 +4104,25 @@
       "Pampulha Church",
       "National Congress, Brasília"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Alvorada is a low glass box with thin white columns (residence), not this crown of ribs.",
+       "zh": "Alvorada 是细白柱 + 玻璃盒（总统府），不是这种肋冠。"
+      },
+      {
+       "en": "Cathedral of Brasília: 16 curved ribs converging to a hyperboloid, glass between.",
+       "zh": "巴西利亚大教堂：16 根曲肋收拢成双曲面，肋间玻璃。"
+      },
+      {
+       "en": "Pampulha Church (1940–42) has parabolic shells and blue tiles — an earlier, smaller Niemeyer work.",
+       "zh": "Pampulha 教堂（1940–42）是抛物面壳 + 蓝色瓷砖——更早、更小的 Niemeyer 作品。"
+      },
+      {
+       "en": "The National Congress is the twin-tower + bowl + dome composition, not the ribbed cathedral.",
+       "zh": "国会大厦是双子塔 + 碗 + 穹顶的组合，不是肋形大教堂。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2506,7 +4132,25 @@
       "Le Corbusier",
       "Pier Luigi Nervi"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Lúcio Costa designed the Plano Piloto master plan, not this building.",
+       "zh": "Lúcio Costa 负责 Plano Piloto 总图，不是这座建筑。"
+      },
+      {
+       "en": "Oscar Niemeyer: all the Brasília buildings (Cathedral 1958–70) are his.",
+       "zh": "Oscar Niemeyer：巴西利亚各单体（大教堂 1958–70）都出自他手。"
+      },
+      {
+       "en": "Le Corbusier was not involved in Brasília; his late work is Ronchamp and Chandigarh.",
+       "zh": "Le Corbusier 未参与巴西利亚；他晚期作品是 Ronchamp 与昌迪加尔。"
+      },
+      {
+       "en": "Nervi was an Italian engineer (structures in concrete); the cathedral is Niemeyer's.",
+       "zh": "Nervi 是意大利结构工程师；大教堂是 Niemeyer 的。"
+      }
+     ]
     },
     {
      "q": "In which country is it?",
@@ -2516,7 +4160,25 @@
       "Argentina",
       "Portugal"
      ],
-     "ans": 0
+     "ans": 0,
+     "optEx": [
+      {
+       "en": "Correct: Brasília is in Brazil.",
+       "zh": "正确：巴西利亚在巴西。"
+      },
+      {
+       "en": "Mexico has Chávez Morado etc.; Brasília is Brazilian.",
+       "zh": "墨西哥有自己的一批现代建筑；巴西利亚在巴西。"
+      },
+      {
+       "en": "Argentina (Buenos Aires) never hosted Brasília; the building is Brazilian.",
+       "zh": "阿根廷没有巴西利亚；这座建筑是巴西的。"
+      },
+      {
+       "en": "Portugal is Brazil's former coloniser; the building stands in Brazil.",
+       "zh": "葡萄牙是巴西旧宗主国；建筑在巴西。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2546,7 +4208,25 @@
       "Farnsworth House",
       "Crown Hall, IIT"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Seagram is a 38-storey mature tower, not a one-storey glass box in a field.",
+       "zh": "Seagram 是 38 层的高层塔楼，不是田野中的单层玻璃盒。"
+      },
+      {
+       "en": "Tugendhat sits on a slope with an onyx wall and semicircular dining area, not this raised single terrace.",
+       "zh": "Tugendhat 建在坡地上，有缟玛瑙墙与半圆餐区，不是这个抬高平台。"
+      },
+      {
+       "en": "Farnsworth House: one glass box lifted on eight white steel columns above the flood line.",
+       "zh": "Farnsworth House：玻璃盒由 8 根白色钢柱架高，高出洪水线。"
+      },
+      {
+       "en": "Crown Hall is a large column-free school hall with a steel plate-girder roof, not a small house.",
+       "zh": "Crown Hall 是钢板梁屋顶的无柱教学楼大厅，不是小住宅。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2556,7 +4236,25 @@
       "Marcel Breuer",
       "Mies van der Rohe"
      ],
-     "ans": 3
+     "ans": 3,
+     "optEx": [
+      {
+       "en": "Le Corbusier's houses are white concrete on pilotis (Savoye), not this steel-and-glass box.",
+       "zh": "柯布的住宅是白色混凝土 + pilotis（Savoye），不是这种钢玻璃盒。"
+      },
+      {
+       "en": "Gropius led the Bauhaus and designed Dessau's building, not Farnsworth.",
+       "zh": "Gropius 领导包豪斯、设计德绍校舍，不是 Farnsworth。"
+      },
+      {
+       "en": "Marcel Breuer designed tubular steel furniture; Farnsworth is Mies's.",
+       "zh": "Marcel Breuer 设计钢管家具；Farnsworth 是 Mies 的。"
+      },
+      {
+       "en": "Mies van der Rohe: 'almost nothing' — Farnsworth House, 1946–51.",
+       "zh": "Mies van der Rohe：‘almost nothing’——Farnsworth House，1946–51。"
+      }
+     ]
     },
     {
      "q": "In which country is it?",
@@ -2566,7 +4264,25 @@
       "USA",
       "Germany"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Belgium is not the site; Farnsworth is in Plano, Illinois, USA.",
+       "zh": "比利时不是基地；Farnsworth 在美国伊利诺伊 Plano。"
+      },
+      {
+       "en": "Czechoslovakia is where Tugendhat (Brno) stands — Mies's other house.",
+       "zh": "捷克斯洛伐克是 Tugendhat（Brno）所在地——Mies 的另一处住宅。"
+      },
+      {
+       "en": "Correct: USA (Plano, Illinois).",
+       "zh": "正确：美国（伊利诺伊州 Plano）。"
+      },
+      {
+       "en": "Mies was German and later American; the house stands in the USA, not Germany.",
+       "zh": "Mies 是德国人（后入美国籍）；住宅建在美国，不在德国。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2596,7 +4312,25 @@
       "Unity Temple",
       "Fallingwater (Kaufmann House)"
      ],
-     "ans": 3
+     "ans": 3,
+     "optEx": [
+      {
+       "en": "Johnson Wax is a low office building with a mushroom-column hall and dendriform columns, not this waterfall house.",
+       "zh": "Johnson Wax 是蘑菇柱大厅的办公楼，不是这座瀑布住宅。"
+      },
+      {
+       "en": "Robie House is a flat-site prairie house with hipped roofs, not cantilevered over a stream.",
+       "zh": "Robie House 是平地草原住宅 + 四坡顶，不悬在溪流上。"
+      },
+      {
+       "en": "Unity Temple is a concrete cube church, not a house on a waterfall.",
+       "zh": "Unity Temple 是混凝土立方体教堂，不是瀑布上的住宅。"
+      },
+      {
+       "en": "Fallingwater: concrete terraces cantilever over the waterfall, stone walls and glass.",
+       "zh": "Fallingwater：混凝土平台悬挑在瀑布之上，石墙 + 玻璃。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2606,7 +4340,25 @@
       "Le Corbusier",
       "Frank Lloyd Wright"
      ],
-     "ans": 3
+     "ans": 3,
+     "optEx": [
+      {
+       "en": "Mies's houses are steel-and-glass boxes on a flat site (Farnsworth), not this stone-and-concrete cantilever.",
+       "zh": "Mies 的住宅是平地钢玻璃盒（Farnsworth），不是这种石与混凝土悬挑。"
+      },
+      {
+       "en": "Aalto's villas use timber, brick and organic plans (Villa Mairea), not this waterfall composition.",
+       "zh": "Aalto 的住宅用木、砖与有机平面（Villa Mairea），不是这种瀑布构图。"
+      },
+      {
+       "en": "Le Corbusier's houses are white prisms on pilotis (Savoye, La Roche), not this stone structure.",
+       "zh": "柯布的住宅是白色架空棱体（Savoye、La Roche），不是这种石构。"
+      },
+      {
+       "en": "Frank Lloyd Wright: Fallingwater (Kaufmann House), 1934–37.",
+       "zh": "Frank Lloyd Wright：Fallingwater（Kaufmann 宅），1934–37。"
+      }
+     ]
     },
     {
      "q": "In which country is it?",
@@ -2616,7 +4368,25 @@
       "USA",
       "United Kingdom"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Switzerland is not the site; Fallingwater is in Pennsylvania, USA.",
+       "zh": "瑞士不是基地；Fallingwater 在美国宾夕法尼亚。"
+      },
+      {
+       "en": "Canada is not the site; the house is in the USA.",
+       "zh": "加拿大不是基地；住宅在美国。"
+      },
+      {
+       "en": "Correct: USA (Bear Run, Pennsylvania).",
+       "zh": "正确：美国（宾夕法尼亚 Bear Run）。"
+      },
+      {
+       "en": "The UK is not the site; Fallingwater is American.",
+       "zh": "英国不是基地；Fallingwater 是美国的。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2646,7 +4416,25 @@
       "Melnikov House",
       "Casa del Fascio"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Narkomfin is Ginzburg's linear communal slab, not these two intersecting cylinders.",
+       "zh": "Narkomfin 是 Ginzburg 的线形公社板楼，不是这两个相交圆柱体。"
+      },
+      {
+       "en": "Rusakov is Melnikov's workers' club with three fan auditoria, not this house.",
+       "zh": "Rusakov 是 Melnikov 的工人俱乐部（三个扇形观众厅），不是这座住宅。"
+      },
+      {
+       "en": "Melnikov House: two intersecting cylinders with hexagonal honeycomb windows, brick and timber.",
+       "zh": "Melnikov 自宅：两个相交圆柱体 + 六边形蜂窝窗，砖木结构。"
+      },
+      {
+       "en": "Casa del Fascio is Terragni's 33 m concrete cube in Como, Italy.",
+       "zh": "Casa del Fascio 是 Terragni 在意大利科莫的 33 m 混凝土立方体。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2656,7 +4444,25 @@
       "Moisei Ginzburg",
       "Boris Iofan"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Le Corbusier was in Paris; Melnikov built only in the USSR.",
+       "zh": "Le Corbusier 在巴黎；Melnikov 只在苏联建造。"
+      },
+      {
+       "en": "Konstantin Melnikov: his own house (1927–29), Russian avant-garde architect.",
+       "zh": "Konstantin Melnikov：他的自宅（1927–29），苏联先锋派建筑师。"
+      },
+      {
+       "en": "Ginzburg designed Narkomfin, not the Melnikov House.",
+       "zh": "Ginzburg 设计 Narkomfin，不是 Melnikov 自宅。"
+      },
+      {
+       "en": "Iofan won the Palace of Soviets (1931), not the Melnikov House.",
+       "zh": "Iofan 赢得苏维埃宫竞赛（1931），不是 Melnikov 自宅。"
+      }
+     ]
     },
     {
      "q": "In which country was it built?",
@@ -2666,7 +4472,25 @@
       "USSR",
       "Poland"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Germany is where the Bauhaus worked (Dessau), not this house.",
+       "zh": "德国是包豪斯所在地（德绍），不是这座住宅。"
+      },
+      {
+       "en": "France is Le Corbusier's base, not Melnikov's.",
+       "zh": "法国是 Le Corbusier 的基地，不是 Melnikov 的。"
+      },
+      {
+       "en": "Correct: USSR (Moscow).",
+       "zh": "正确：苏联（莫斯科）。"
+      },
+      {
+       "en": "Poland is not the site; Melnikov built in Moscow.",
+       "zh": "波兰不是基地；Melnikov 建在莫斯科。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2696,7 +4520,25 @@
       "Casa del Fascio",
       "Palazzetto dello Sport"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Palazzo della Civiltà Italiana is the square 'Colosseum' in EUR, Rome — masonry arches, not concrete mushrooms.",
+       "zh": "Palazzo della Civiltà Italiana 是 EUR 的方形‘斗兽场’——砌体拱，不是混凝土蘑菇柱。"
+      },
+      {
+       "en": "Palazzo del Lavoro: 16 prefabricated concrete mushroom columns under a large square roof.",
+       "zh": "Palazzo del Lavoro：16 根预制混凝土蘑菇柱托起大方形屋顶。"
+      },
+      {
+       "en": "Casa del Fascio is a 33 m concrete cube by Terragni, not this column hall.",
+       "zh": "Casa del Fascio 是 Terragni 的 33 m 混凝土立方体，不是柱厅。"
+      },
+      {
+       "en": "Palazzetto dello Sport is Nervi's ribbed dome arena, not this flat-roofed hall.",
+       "zh": "Palazzetto dello Sport 是 Nervi 的肋壳穹顶体育馆，不是平顶大厅。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2706,7 +4548,25 @@
       "Le Corbusier",
       "Oscar Niemeyer"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Terragni is the rationalist of Casa del Fascio, not the structural engineer of this hall.",
+       "zh": "Terragni 是 Casa del Fascio 的理性主义建筑师，不是这座大厅的结构师。"
+      },
+      {
+       "en": "Pier Luigi Nervi: form-resistance, 16 mushroom columns, Turin 1959–61.",
+       "zh": "Pier Luigi Nervi：形态抗力、16 根蘑菇柱，都灵 1959–61。"
+      },
+      {
+       "en": "Le Corbusier's late work is Ronchamp and Chandigarh, not this hall.",
+       "zh": "柯布晚期是 Ronchamp 与昌迪加尔，不是这座大厅。"
+      },
+      {
+       "en": "Niemeyer worked in Brazil (Brasília), not in Turin.",
+       "zh": "Niemeyer 在巴西（巴西利亚）创作，不在都灵。"
+      }
+     ]
     },
     {
      "q": "In which country is it?",
@@ -2716,7 +4576,25 @@
       "Italy",
       "France"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Brazil is Niemeyer's country, not Nervi's.",
+       "zh": "巴西是 Niemeyer 的国度，不是 Nervi 的。"
+      },
+      {
+       "en": "Spain (Barcelona Pavilion) is unrelated; Palazzo del Lavoro is in Turin.",
+       "zh": "西班牙（Barcelona Pavilion）与此无关；Palazzo del Lavoro 在都灵。"
+      },
+      {
+       "en": "Correct: Italy (Turin).",
+       "zh": "正确：意大利（都灵）。"
+      },
+      {
+       "en": "France is Le Corbusier's base, not Nervi's.",
+       "zh": "法国是 Le Corbusier 的基地，不是 Nervi 的。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2746,7 +4624,25 @@
       "National Congress, Brasília",
       "Cathedral of Brasília"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Alvorada is the presidential glass box (1957), not this blue-tiled curve.",
+       "zh": "Alvorada 是玻璃盒总统府（1957），不是这种蓝色瓷砖曲线。"
+      },
+      {
+       "en": "Pampulha Church: parabolic shell vaults with blue tile panels — Niemeyer, 1940–42.",
+       "zh": "Pampulha 教堂：抛物面壳 + 蓝色瓷砖——Niemeyer，1940–42。"
+      },
+      {
+       "en": "The National Congress is the twin-tower composition (1958), not this church.",
+       "zh": "国会大厦是双子塔构图（1958），不是这座教堂。"
+      },
+      {
+       "en": "The Cathedral of Brasília is the 16-rib hyperboloid (1958–70), later and larger.",
+       "zh": "巴西利亚大教堂是 16 肋双曲面（1958–70），更晚更大。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2756,7 +4652,25 @@
       "Oscar Niemeyer",
       "Alvar Aalto"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Le Corbusier had no role in Pampulha; it is Niemeyer's early work.",
+       "zh": "Le Corbusier 未参与 Pampulha；这是 Niemeyer 的早期作品。"
+      },
+      {
+       "en": "Lúcio Costa collaborated on Brasília's plan; Pampulha is credited to Niemeyer.",
+       "zh": "Lúcio Costa 参与巴西利亚总图；Pampulha 归 Niemeyer。"
+      },
+      {
+       "en": "Oscar Niemeyer: Pampulha Church (1940–42), an early curve.",
+       "zh": "Oscar Niemeyer：Pampulha 教堂（1940–42），早期曲线作品。"
+      },
+      {
+       "en": "Aalto worked in Finland; Pampulha is Brazilian.",
+       "zh": "Aalto 在芬兰创作；Pampulha 是巴西的。"
+      }
+     ]
     },
     {
      "q": "In which country is it?",
@@ -2766,7 +4680,25 @@
       "Brazil",
       "Uruguay"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Portugal is not the site; Pampulha is in Belo Horizonte, Brazil.",
+       "zh": "葡萄牙不是基地；Pampulha 在巴西贝洛奥里藏特。"
+      },
+      {
+       "en": "France is Le Corbusier's country, not Niemeyer's.",
+       "zh": "法国是 Le Corbusier 的国度，不是 Niemeyer 的。"
+      },
+      {
+       "en": "Correct: Brazil (Belo Horizonte).",
+       "zh": "正确：巴西（贝洛奥里藏特）。"
+      },
+      {
+       "en": "Uruguay is not the site; the church is in Brazil.",
+       "zh": "乌拉圭不是基地；教堂在巴西。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2796,7 +4728,25 @@
       "Villa La Roche",
       "Villa Savoye"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Maisons Jaoul (1954–56) are brick-and-Catalan-vault houses, not this sculptural chapel.",
+       "zh": "Maisons Jaoul（1954–56）是砖与加泰罗尼亚拱住宅，不是这座雕塑性礼拜堂。"
+      },
+      {
+       "en": "Ronchamp: thick curved walls, deep-set windows, sculptural roof — Le Corbusier, 1950–55.",
+       "zh": "Ronchamp：厚曲墙、深窗洞、雕塑性屋顶——Le Corbusier，1950–55。"
+      },
+      {
+       "en": "Villa La Roche (1923–25) is an urban white house with a ramp, not this chapel.",
+       "zh": "Villa La Roche（1923–25）是带坡道的城市白色住宅，不是这座礼拜堂。"
+      },
+      {
+       "en": "Villa Savoye is a white prism on pilotis with ribbon windows, not thick curved walls.",
+       "zh": "Villa Savoye 是架空白色棱体 + 横向长窗，不是厚曲墙。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2806,7 +4756,25 @@
       "Le Corbusier",
       "Oscar Niemeyer"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Aalto's chapels and churches are in Finland with timber/brick, not Ronchamp.",
+       "zh": "Aalto 的教堂在芬兰、用木砖，不是 Ronchamp。"
+      },
+      {
+       "en": "Mies's work is steel-and-glass grids (Barcelona, Seagram), not this sculptural masonry.",
+       "zh": "Mies 是钢玻璃网格（Barcelona、Seagram），不是这种雕塑性砌体。"
+      },
+      {
+       "en": "Le Corbusier: the postwar turn from the machine to tactile, sculptural light.",
+       "zh": "Le Corbusier：战后从机器美学转向触觉与雕塑性的光。"
+      },
+      {
+       "en": "Niemeyer's curves are in Brazil (Pampulha, Brasília), not Ronchamp.",
+       "zh": "Niemeyer 的曲线在巴西（Pampulha、巴西利亚），不是 Ronchamp。"
+      }
+     ]
     },
     {
      "q": "In which country is it?",
@@ -2816,7 +4784,25 @@
       "France",
       "Germany"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Spain is not the site; Ronchamp is in eastern France.",
+       "zh": "西班牙不是基地；Ronchamp 在法国东部。"
+      },
+      {
+       "en": "Belgium is not the site; Ronchamp is French.",
+       "zh": "比利时不是基地；Ronchamp 在法国。"
+      },
+      {
+       "en": "Correct: France (Haute-Saône).",
+       "zh": "正确：法国（上索恩省）。"
+      },
+      {
+       "en": "Germany is not the site; Ronchamp is on the French side.",
+       "zh": "德国不是基地；Ronchamp 在法国一侧。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2846,7 +4832,25 @@
       "Melnikov House",
       "Palace of Soviets"
      ],
-     "ans": 0
+     "ans": 0,
+     "optEx": [
+      {
+       "en": "Rusakov Workers' Club: three fan-shaped auditoria projecting from a central volume.",
+       "zh": "Rusakov 工人俱乐部：三个扇形观众厅从中央体量伸出。"
+      },
+      {
+       "en": "Narkomfin is a linear communal housing slab, not three fan auditoria.",
+       "zh": "Narkomfin 是线形公社住宅板楼，不是三个扇形厅。"
+      },
+      {
+       "en": "Melnikov House is two intersecting cylinders with honeycomb windows, not this club.",
+       "zh": "Melnikov 自宅是两个相交圆柱 + 蜂窝窗，不是这座俱乐部。"
+      },
+      {
+       "en": "The Palace of Soviets is Iofan's unbuilt 415 m tower, not this built club.",
+       "zh": "苏维埃宫是 Iofan 未建的 415 m 塔，不是这座建成的俱乐部。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2856,7 +4860,25 @@
       "Boris Iofan",
       "Moisei Ginzburg"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Le Corbusier was in Paris; Rusakov is Soviet.",
+       "zh": "Le Corbusier 在巴黎；Rusakov 是苏联的。"
+      },
+      {
+       "en": "Konstantin Melnikov: Rusakov Workers' Club, 1927–28.",
+       "zh": "Konstantin Melnikov：Rusakov 工人俱乐部，1927–28。"
+      },
+      {
+       "en": "Iofan won the Palace of Soviets (1931), not the Rusakov club.",
+       "zh": "Iofan 赢得苏维埃宫（1931），不是 Rusakov 俱乐部。"
+      },
+      {
+       "en": "Ginzburg designed Narkomfin (1928–30), not Rusakov.",
+       "zh": "Ginzburg 设计 Narkomfin（1928–30），不是 Rusakov。"
+      }
+     ]
     },
     {
      "q": "In which country was it built?",
@@ -2866,7 +4888,25 @@
       "France",
       "Czechoslovakia"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Germany is the Bauhaus's country, not the USSR's.",
+       "zh": "德国是包豪斯的国度，不是苏联的。"
+      },
+      {
+       "en": "Correct: USSR (Moscow).",
+       "zh": "正确：苏联（莫斯科）。"
+      },
+      {
+       "en": "France is Le Corbusier's country; the club is Soviet.",
+       "zh": "法国是 Le Corbusier 的国度；俱乐部是苏联的。"
+      },
+      {
+       "en": "Czechoslovakia is not the site; Rusakov is in Moscow.",
+       "zh": "捷克斯洛伐克不是基地；Rusakov 在莫斯科。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2896,7 +4936,25 @@
       "Paimio Sanatorium",
       "Villa Mairea"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Viipuri Library is stacked levels with a fan-shaped auditorium and skylights, not a courtyard block.",
+       "zh": "Viipuri 图书馆是多层叠置 + 扇形报告厅 + 天窗，不是庭院块。"
+      },
+      {
+       "en": "Säynätsalo Town Hall: red brick around a raised courtyard, Aalto, 1948–52.",
+       "zh": "Säynätsalo 市政厅：红砖围合抬高庭院，Aalto，1948–52。"
+      },
+      {
+       "en": "Paimio Sanatorium is a long patient wing with sun balconies, not a courtyard town hall.",
+       "zh": "Paimio 疗养院是带日光阳台的长病房翼，不是庭院市政厅。"
+      },
+      {
+       "en": "Villa Mairea is a forest house with a courtyard and pool, not this brick town hall.",
+       "zh": "Villa Mairea 是森林中的住宅（内院与水池），不是这座砖砌市政厅。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2906,7 +4964,25 @@
       "Alvar Aalto",
       "Eliel Saarinen"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Mies's work is steel-and-glass grids; Säynätsalo is warm brick and timber.",
+       "zh": "Mies 是钢玻璃网格；Säynätsalo 是暖色砖木。"
+      },
+      {
+       "en": "Le Corbusier's town halls are Indian (Chandigarh), not Finnish brick.",
+       "zh": "柯布的市政厅在印度（昌迪加尔），不是芬兰红砖。"
+      },
+      {
+       "en": "Alvar Aalto: Säynätsalo Town Hall, Finland, 1948–52.",
+       "zh": "Alvar Aalto：Säynätsalo 市政厅，芬兰，1948–52。"
+      },
+      {
+       "en": "Eliel Saarinen's work is earlier (Helsinki Station, Cranbrook), not Säynätsalo.",
+       "zh": "Eliel Saarinen 的作品更早（赫尔辛基车站、Cranbrook），不是 Säynätsalo。"
+      }
+     ]
     },
     {
      "q": "In which country is it?",
@@ -2916,7 +4992,25 @@
       "Norway",
       "Sweden"
      ],
-     "ans": 0
+     "ans": 0,
+     "optEx": [
+      {
+       "en": "Correct: Finland (Säynätsalo).",
+       "zh": "正确：芬兰（Säynätsalo）。"
+      },
+      {
+       "en": "Denmark is not the site; Aalto worked in Finland.",
+       "zh": "丹麦不是基地；Aalto 在芬兰创作。"
+      },
+      {
+       "en": "Norway is not the site; the town hall is Finnish.",
+       "zh": "挪威不是基地；市政厅在芬兰。"
+      },
+      {
+       "en": "Sweden is not the site; Säynätsalo is Finnish.",
+       "zh": "瑞典不是基地；Säynätsalo 在芬兰。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2946,7 +5040,25 @@
       "Neue Nationalgalerie",
       "Crown Hall, IIT"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Farnsworth is a one-storey glass box, not a 38-storey tower.",
+       "zh": "Farnsworth 是单层玻璃盒，不是 38 层塔楼。"
+      },
+      {
+       "en": "Seagram Building: 38 storeys, bronze-toned curtain wall, plaza set back from the street.",
+       "zh": "Seagram：38 层、古铜色幕墙、后退街道的广场。"
+      },
+      {
+       "en": "Neue Nationalgalerie is a one-storey glass hall under a square steel roof, not a tower.",
+       "zh": "Neue Nationalgalerie 是方形钢屋顶下的单层玻璃大厅，不是塔楼。"
+      },
+      {
+       "en": "Crown Hall is a horizontal school hall with plate girders, not this tower.",
+       "zh": "Crown Hall 是水平向的教学大厅 + 钢板梁，不是这座塔楼。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -2956,7 +5068,25 @@
       "Mies van der Rohe (with Philip Johnson)",
       "Le Corbusier"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Gropius's American work (Harvard) is brick and concrete, not this bronze tower.",
+       "zh": "Gropius 在美作品（哈佛）是砖与混凝土，不是这座古铜塔楼。"
+      },
+      {
+       "en": "Wright's towers are organic (Johnson Wax, Guggenheim), not the Seagram grid.",
+       "zh": "Wright 的塔楼是有机的（Johnson Wax、Guggenheim），不是 Seagram 格网。"
+      },
+      {
+       "en": "Mies van der Rohe with Philip Johnson: Seagram Building, 1958.",
+       "zh": "Mies van der Rohe 与 Philip Johnson：Seagram Building，1958。"
+      },
+      {
+       "en": "Le Corbusier's late work is Ronchamp/Chandigarh, not this New York tower.",
+       "zh": "柯布晚期是 Ronchamp / 昌迪加尔，不是这座纽约塔楼。"
+      }
+     ]
     },
     {
      "q": "In which country is it?",
@@ -2966,7 +5096,25 @@
       "Germany",
       "Canada"
      ],
-     "ans": 0
+     "ans": 0,
+     "optEx": [
+      {
+       "en": "Correct: USA (New York, Park Avenue).",
+       "zh": "正确：美国（纽约公园大道）。"
+      },
+      {
+       "en": "The UK is not the site; Seagram is in New York.",
+       "zh": "英国不是基地；Seagram 在纽约。"
+      },
+      {
+       "en": "Mies was German-born, but Seagram is in the USA.",
+       "zh": "Mies 生于德国，但 Seagram 在美国。"
+      },
+      {
+       "en": "Canada is not the site; the tower is in New York.",
+       "zh": "加拿大不是基地；塔楼在纽约。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -2996,7 +5144,25 @@
       "Opéra Garnier",
       "Bibliothèque Sainte-Geneviève"
      ],
-     "ans": 3
+     "ans": 3,
+     "optEx": [
+      {
+       "en": "The Crystal Palace is prefabricated iron and glass, not a stone façade with iron inside.",
+       "zh": "水晶宫是预制铁与玻璃，不是石立面 + 内部铁拱。"
+      },
+      {
+       "en": "The Royal Saltworks is neoclassical masonry (1774–79), no iron library interior.",
+       "zh": "皇家盐场是新古典砌体（1774–79），没有铁拱图书馆室内。"
+      },
+      {
+       "en": "Opéra Garnier is a stone opera house with a grand stair, not this iron reading room.",
+       "zh": "Opéra Garnier 是石砌歌剧院 + 大楼梯，不是这个铁拱阅览室。"
+      },
+      {
+       "en": "Bibliothèque Sainte-Geneviève: stone outside, iron arches inside, Labrouste 1843–50.",
+       "zh": "圣热讷维耶芙图书馆：外石内铁拱，Labrouste，1843–50。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -3006,7 +5172,25 @@
       "Joseph Paxton",
       "Charles Garnier"
      ],
-     "ans": 1
+     "ans": 1,
+     "optEx": [
+      {
+       "en": "Ledoux designed the Royal Saltworks, not this library.",
+       "zh": "Ledoux 设计皇家盐场，不是这座图书馆。"
+      },
+      {
+       "en": "Henri Labrouste: Sainte-Geneviève (1843–50), the first great public iron interior.",
+       "zh": "Henri Labrouste：圣热讷维耶芙（1843–50），铁在公共建筑内的首次伟大运用。"
+      },
+      {
+       "en": "Paxton designed the Crystal Palace, not Sainte-Geneviève.",
+       "zh": "Paxton 设计水晶宫，不是圣热讷维耶芙。"
+      },
+      {
+       "en": "Garnier designed the Opéra, not this library.",
+       "zh": "Garnier 设计歌剧院，不是这座图书馆。"
+      }
+     ]
     },
     {
      "q": "In which country is it?",
@@ -3016,7 +5200,25 @@
       "United Kingdom",
       "France"
      ],
-     "ans": 3
+     "ans": 3,
+     "optEx": [
+      {
+       "en": "Italy is not the site; the library is in Paris.",
+       "zh": "意大利不是基地；图书馆在巴黎。"
+      },
+      {
+       "en": "Belgium is not the site; Sainte-Geneviève is in Paris.",
+       "zh": "比利时不是基地；圣热讷维耶芙在巴黎。"
+      },
+      {
+       "en": "The UK is Paxton's country, not Labrouste's.",
+       "zh": "英国是 Paxton 的国度，不是 Labrouste 的。"
+      },
+      {
+       "en": "Correct: France (Paris, Place du Panthéon).",
+       "zh": "正确：法国（巴黎先贤祠广场）。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -3046,7 +5248,25 @@
       "Barcelona Pavilion",
       "Villa La Roche"
      ],
-     "ans": 2
+     "ans": 2,
+     "optEx": [
+      {
+       "en": "Farnsworth is a raised glass box in a field, not this onyx-wall interior.",
+       "zh": "Farnsworth 是田野中抬高的玻璃盒，不是这个缟玛瑙墙室内。"
+      },
+      {
+       "en": "Tugendhat's interior includes a semicircular dining area and a large living floor; this is the exhibition pavilion.",
+       "zh": "Tugendhat 室内有半圆餐区与大客厅；这里是展馆。"
+      },
+      {
+       "en": "Barcelona Pavilion: onyx wall, glass, chrome-clad columns, two pools.",
+       "zh": "Barcelona Pavilion：缟玛瑙墙、玻璃、包铬柱、两片水池。"
+      },
+      {
+       "en": "Villa La Roche is a Paris house with a ramp and curved gallery wall, not this marble/onyx interior.",
+       "zh": "Villa La Roche 是带坡道与弧形展墙的巴黎住宅，不是这个石材室内。"
+      }
+     ]
     },
     {
      "q": "Who designed it?",
@@ -3056,7 +5276,25 @@
       "Giuseppe Terragni",
       "Alvar Aalto"
      ],
-     "ans": 0
+     "ans": 0,
+     "optEx": [
+      {
+       "en": "Mies van der Rohe: Barcelona Pavilion (1929), the German Pavilion.",
+       "zh": "Mies van der Rohe：Barcelona Pavilion（1929），德国馆。"
+      },
+      {
+       "en": "Le Corbusier's pavilions use concrete and white planes, not this onyx/steel vocabulary.",
+       "zh": "柯布的展馆是混凝土与白色平面，不是这种缟玛瑙 / 钢语汇。"
+      },
+      {
+       "en": "Terragni's Casa del Fascio is a 33 m concrete cube, not a marble-and-onyx pavilion.",
+       "zh": "Terragni 的 Casa del Fascio 是 33 m 混凝土立方体，不是石材亭。"
+      },
+      {
+       "en": "Aalto worked in timber, brick and organic plans, not this Mies interior.",
+       "zh": "Aalto 用木、砖与有机平面，不是这个 Mies 室内。"
+      }
+     ]
     },
     {
      "q": "In which country was it built?",
@@ -3066,7 +5304,25 @@
       "Germany",
       "Spain"
      ],
-     "ans": 3
+     "ans": 3,
+     "optEx": [
+      {
+       "en": "France is Le Corbusier's country, not the pavilion's site.",
+       "zh": "法国是 Le Corbusier 的国度，不是亭子的所在地。"
+      },
+      {
+       "en": "Italy (Terragni, Nervi) is not the site; the pavilion is in Spain.",
+       "zh": "意大利（Terragni、Nervi）不是基地；亭子在西班牙。"
+      },
+      {
+       "en": "Germany is the pavilion's commissioner, but the building stood in Barcelona.",
+       "zh": "德国是亭子的委托方，但建筑建在巴塞罗那。"
+      },
+      {
+       "en": "Correct: Spain (Barcelona).",
+       "zh": "正确：西班牙（巴塞罗那）。"
+      }
+     ]
     }
    ],
    "stepNames": [
@@ -3083,31 +5339,946 @@
    "cat": "bigid"
   },
   {
-   "type": "order",
-   "title": "Order the three plans of Villa Savoye from the ground floor to the roof.",
-   "sub": "按 <b>底层 → 二层（piano nobile）→ 屋顶（solarium）</b> 的顺序点击三张图。再点一次可移出。",
-   "items": [
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_savoye.jpg",
+   "blanks": [
     {
-     "t": "B",
-     "img": "mock_assets/sav_B.png"
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Le Corbusier",
+      "Corbusier",
+      "Charles-Édouard Jeanneret",
+      "Charles-Edouard Jeanneret"
+     ]
     },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Villa Savoye",
+      "Savoye",
+      "Savoye House",
+      "Villa Savoye (Poissy)"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Poissy",
+      "Poissy, France",
+      "Poissy, Yvelines"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "France"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1928-31",
+      "1928-1931"
+     ]
+    }
+   ],
+   "facts": "<b>Villa Savoye</b> · Le Corbusier · Poissy, France · 1928–31 · Five Points + ramp",
+   "explain": {
+    "en": "Villa Savoye (Poissy, France, 1928–31) is Le Corbusier's complete demonstration of the Five Points: pilotis, roof garden, free plan, ribbon windows and free façade, with a ramp on the central axis. It is a white rectangular prism lifted off the ground — not Ronchamp's curved walls or a stone house.",
+    "zh": "Villa Savoye（Poissy，法国，1928–31）是 Le Corbusier 五要点的完整宣言：底层架空、屋顶花园、自由平面、横向长窗、自由立面，中轴设坡道。白色方形体量被托离地面，不要与 Ronchamp 的曲墙或石材住宅混淆。"
+   },
+   "id": "bigfill-01",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_dessau.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Walter Gropius",
+      "Gropius",
+      "Walter Gropius and Adolf Meyer",
+      "Gropius and Meyer",
+      "Walter Gropius & Adolf Meyer"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Bauhaus Building",
+      "Bauhaus Building, Dessau",
+      "Bauhaus Dessau",
+      "Bauhaus",
+      "Bauhaus School",
+      "Bauhaus School, Dessau",
+      "Dessau Bauhaus"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Dessau",
+      "Dessau, Germany",
+      "Dessau-Roßlau",
+      "Dessau-Rosslau"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "Germany"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1925-26",
+      "1925-1926"
+     ]
+    }
+   ],
+   "facts": "<b>Bauhaus Building, Dessau</b> · Walter Gropius · Dessau, Germany · 1925–26 · pinwheel + bridge + glass curtain wall",
+   "explain": {
+    "en": "The Bauhaus Building in Dessau (Gropius, 1925–26) is a pinwheel plan: the glazed workshop wing carries the vertical 'BAUHAUS' lettering, and a bridge over a public road links the wings. It is not Haus am Horn (Weimar, 1923, Georg Muche).",
+    "zh": "德绍包豪斯校舍（Gropius，1925–26）是风车形平面：玻璃幕墙车间翼上有竖排 BAUHAUS 字样，跨公共道路的桥连接各翼。它不是 1923 年魏玛展的样板房 Haus am Horn（Georg Muche 设计）。"
+   },
+   "id": "bigfill-02",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_tugendhat.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Mies van der Rohe",
+      "Ludwig Mies van der Rohe",
+      "Mies",
+      "Van der Rohe",
+      "Ludwig Mies"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Villa Tugendhat",
+      "Tugendhat",
+      "Tugendhat House",
+      "Tugendhat Villa"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Brno",
+      "Brno, Czech Republic",
+      "Brünn"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "Czechoslovakia",
+      "Czech Republic",
+      "Czechia",
+      "Czechoslovak Republic"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1928-30",
+      "1928-1930"
+     ]
+    }
+   ],
+   "facts": "<b>Villa Tugendhat</b> · Mies van der Rohe · Brno, Czechoslovakia · 1928–30 · steel columns + onyx wall",
+   "explain": {
+    "en": "Villa Tugendhat (Mies van der Rohe, Brno, Czechoslovakia, 1928–30) stands on a slope; its living floor combines steel columns, an onyx wall and large plate glass, with a semicircular dining area. It is a house, unlike the flowing, roomless Barcelona Pavilion — and it is not by Le Corbusier.",
+    "zh": "Villa Tugendhat（Mies，Brno，捷克斯洛伐克，1928–30）建在坡地上：起居层用钢柱、缟玛瑙墙与大面积玻璃，带半圆形餐区。它是住宅，不是无房间流动的 Barcelona Pavilion，也不是柯布的作品。"
+   },
+   "id": "bigfill-03",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_paimio.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Alvar Aalto",
+      "Aalto",
+      "Hugo Alvar Henrik Aalto"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Paimio Sanatorium",
+      "Paimio Hospital",
+      "Paimio Tuberculosis Sanatorium",
+      "Sanatorium Paimio"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Paimio",
+      "Paimio, Finland"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "Finland"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1929-33",
+      "1929-1933"
+     ]
+    }
+   ],
+   "facts": "<b>Paimio Sanatorium</b> · Alvar Aalto · Paimio, Finland · 1929–33 · sun balconies + patient wing",
+   "explain": {
+    "en": "Paimio Sanatorium (Aalto, Finland, 1929–33) is a long white patient wing with projecting sun balconies and coloured bands; inside, wave-like ceilings and a patient-oriented plan serve the tuberculosis cure. It is not Viipuri Library, whose signature is the fan-shaped auditorium.",
+    "zh": "Paimio 疗养院（Aalto，芬兰，1929–33）是一条白色长病房翼，带外挑日光阳台与彩色横带；室内有波浪形天花与面向病人的平面。不要与以扇形报告厅著称的 Viipuri 图书馆混淆。"
+   },
+   "id": "bigfill-04",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_crown_hall.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Mies van der Rohe",
+      "Ludwig Mies van der Rohe",
+      "Mies",
+      "Van der Rohe",
+      "Ludwig Mies"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Crown Hall",
+      "S. R. Crown Hall",
+      "SR Crown Hall",
+      "Crown Hall, IIT",
+      "Crown Hall, Illinois Institute of Technology",
+      "Illinois Institute of Technology, Crown Hall"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Chicago",
+      "Chicago, Illinois",
+      "Chicago, IL"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "USA",
+      "US",
+      "United States",
+      "United States of America",
+      "America"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1950-56",
+      "1950-1956"
+     ]
+    }
+   ],
+   "facts": "<b>Crown Hall, IIT</b> · Mies van der Rohe · Chicago, USA · 1950–56 · column-free 36.6 × 67 m steel hall",
+   "explain": {
+    "en": "S. R. Crown Hall (Mies, IIT, Chicago, 1950–56) is a column-free steel hall: the roof hangs from exposed plate girders, leaving one clear span for studios and exhibitions, with services below ground. It is not Nervi's 16-mushroom-column Palazzo del Lavoro, nor Mies's Farnsworth House.",
+    "zh": "Crown Hall（Mies，IIT，芝加哥，1950–56）是无柱钢构大厅：屋顶挂在裸露钢板梁上，一个无柱空间容纳设计课与展览，服务空间置于地下。它不是 Nervi 的 16 根蘑菇柱 Palazzo del Lavoro，也不是 Farnsworth House。"
+   },
+   "id": "bigfill-05",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_casa_fascio.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Giuseppe Terragni",
+      "Terragni"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Casa del Fascio",
+      "Casa del Fascio, Como",
+      "Casa del Fascio di Como",
+      "Casa del Popolo"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Como",
+      "Como, Italy"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "Italy",
+      "Italia"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1932-36",
+      "1932-1936"
+     ]
+    }
+   ],
+   "facts": "<b>Casa del Fascio</b> · Giuseppe Terragni · Como, Italy · 1932–36 · 33 × 33 m concrete grid cube",
+   "explain": {
+    "en": "Casa del Fascio (Terragni, Como, Italy, 1932–36) is a 33 × 33 m reinforced-concrete cube whose façade follows the structural grid; inside, the glass atrium and stair are opened to the public. It is Italian rationalism, not the Fascist imperial classicism of the Palazzo della Civiltà Italiana.",
+    "zh": "Casa del Fascio（Terragni，Como，意大利，1932–36）是 33 × 33 m 的钢筋混凝土立方体，立面按结构网格分格，内部玻璃中庭与楼梯向公众开放。它属意大利理性主义，不要与法西斯帝国古典建筑（如 Palazzo della Civiltà Italiana）混淆。"
+   },
+   "id": "bigfill-06",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_villa_mairea.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Alvar Aalto",
+      "Aalto",
+      "Hugo Alvar Henrik Aalto"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Villa Mairea",
+      "Mairea",
+      "Villa Mairea, Noormarkku"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Noormarkku",
+      "Noormarkku, Finland",
+      "Noormarkku, Pori",
+      "Pori"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "Finland"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1938-39",
+      "1938-1939"
+     ]
+    }
+   ],
+   "facts": "<b>Villa Mairea</b> · Alvar Aalto · Noormarkku, Finland · 1938–39 · timber + steel, courtyard, pool",
+   "explain": {
+    "en": "Villa Mairea (Aalto, Noormarkku, Finland, 1938–39) is an L-shaped country house in a forest: timber and steel together, a grass roof, a courtyard and a pool. It is Aalto's organic modernism, not Mies's steel-and-glass pavilion or Le Corbusier's white villa.",
+    "zh": "Villa Mairea（Aalto，Noormarkku，芬兰，1938–39）是森林中的 L 形住宅：木与钢并用、草皮屋顶、内院与水池。它代表 Aalto 的有机现代主义，不要与 Mies 的钢玻璃住宅或柯布的白色别墅混淆。"
+   },
+   "id": "bigfill-07",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_neue_nat.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Mies van der Rohe",
+      "Ludwig Mies van der Rohe",
+      "Mies",
+      "Van der Rohe",
+      "Ludwig Mies"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Neue Nationalgalerie",
+      "New National Gallery",
+      "Neue Nationalgalerie, Berlin",
+      "New National Gallery, Berlin",
+      "National Gallery, Berlin"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Berlin",
+      "Berlin, Germany"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "Germany"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1968"
+     ]
+    }
+   ],
+   "facts": "<b>Neue Nationalgalerie</b> · Mies van der Rohe · Berlin, Germany · 1968 · 8 cruciform columns + square roof",
+   "explain": {
+    "en": "Neue Nationalgalerie (Mies, Berlin, 1968) is Mies's late universal space: eight cruciform steel columns carry a single large square steel roof over an almost free glazed hall. It is not Crown Hall (Chicago, 1950–56) and not the 16-column Palazzo del Lavoro.",
+    "zh": "Neue Nationalgalerie（Mies，柏林，1968）是 Mies 晚期的通用空间：8 根十字形钢柱托起一整块方形钢屋顶，下面几乎全玻璃。它不是 Crown Hall（芝加哥，1950–56），也不是 16 根蘑菇柱的 Palazzo del Lavoro。"
+   },
+   "id": "bigfill-08",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_robie.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Frank Lloyd Wright",
+      "Frank Wright",
+      "F. L. Wright",
+      "FL Wright",
+      "Wright"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Robie House",
+      "Frederick C. Robie House",
+      "Frederick Robie House",
+      "Robie House, Chicago"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Chicago",
+      "Chicago, Illinois",
+      "Chicago, IL",
+      "Hyde Park, Chicago"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "USA",
+      "US",
+      "United States",
+      "United States of America",
+      "America"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1908-10",
+      "1908-1910"
+     ]
+    }
+   ],
+   "facts": "<b>Robie House</b> · Frank Lloyd Wright · Chicago, USA · 1908–10 · prairie house with projecting hipped roofs",
+   "explain": {
+    "en": "Frederick C. Robie House (Wright, Chicago, 1908–10) is a Prairie School house: low projecting hipped roofs, continuous horizontal brick-and-window bands, and a central hearth around which the plan spreads. It is not Fallingwater (over a waterfall, 1934–37) and not Unity Temple.",
+    "zh": "Robie House（Wright，芝加哥，1908–10）是草原学派住宅：低平出挑的四坡屋顶、连续的水平砖与窗带、中央壁炉向左右展开平面。它不是瀑布上的 Fallingwater（1934–37），也不是 Unity Temple。"
+   },
+   "id": "bigfill-09",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_crystal_palace.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Joseph Paxton",
+      "Sir Joseph Paxton",
+      "Paxton"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Crystal Palace",
+      "The Crystal Palace",
+      "Crystal Palace, London",
+      "Crystal Palace, Hyde Park"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "London",
+      "London, England",
+      "London, UK",
+      "Hyde Park",
+      "Hyde Park, London",
+      "Sydenham"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "United Kingdom",
+      "UK",
+      "Great Britain",
+      "Britain",
+      "England"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1850-51",
+      "1850-1851",
+      "1851"
+     ]
+    }
+   ],
+   "facts": "<b>Crystal Palace</b> · Joseph Paxton · London, United Kingdom · 1850–51 · prefabricated cast iron and glass, modular grid",
+   "explain": {
+    "en": "The Crystal Palace (Paxton, London, 1850–51) was the exhibition hall of 1851: a modular grid of prefabricated cast-iron columns, beams and glass sheets, assembled quickly and demountable. It is not the 1889 Galerie des Machines (a 115 m three-hinged arch in Paris).",
+    "zh": "水晶宫（Paxton，伦敦，1850–51）是 1851 年世博会主展馆：预制铸铁柱、梁与玻璃板按模数网格装配，可快速建造与拆卸。它不是 1889 年巴黎的机器馆（115 m 三铰拱）。"
+   },
+   "id": "bigfill-10",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_narkomfin.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Moisei Ginzburg",
+      "Moisei Ginzburg and Ignaty Milinis",
+      "Ginzburg and Milinis",
+      "Ginzburg & Milinis",
+      "Ginzburg",
+      "Moisei Ginzburg & Ignaty Milinis"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Narkomfin Communal House",
+      "Narkomfin",
+      "Narkomfin House",
+      "Narkomfin Building",
+      "Communal House Narkomfin",
+      "Narkomfin Communal House, Moscow",
+      "Dom Narkomfin"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Moscow",
+      "Moscow, USSR",
+      "Moscow, Russia"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "USSR",
+      "Soviet Union",
+      "Russia",
+      "Union of Soviet Socialist Republics"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1928-30",
+      "1928-1930"
+     ]
+    }
+   ],
+   "facts": "<b>Narkomfin Communal House</b> · Moisei Ginzburg & Ignaty Milinis · Moscow, USSR · 1928–30 · linear slab on pilotis",
+   "explain": {
+    "en": "Narkomfin Communal House (Ginzburg & Milinis, Moscow, USSR, 1928–30) is a long residential slab on pilotis with a glazed corridor band, a separate communal block (canteen, kitchen) and roof terraces — the Soviet 'social condenser'. It is not Melnikov's Rusakov Club (three fan auditoria), nor a single-family house.",
+    "zh": "Narkomfin 公社住宅（Ginzburg & Milinis，莫斯科，苏联，1928–30）是架在 pilotis 上的长条住宅板楼，带通长玻璃走廊、独立公共体量（食堂、厨房）与屋顶平台——苏联的‘社会冷凝器’。不是 Melnikov 的 Rusakov 工人俱乐部（三个扇形厅），也不是单户住宅。"
+   },
+   "id": "bigfill-11",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Recognize this building. Write the architect, building, city, country and year yourself.",
+   "sub": "原卷 Q8 / Q9 的填空版：看大图，不看选项，用英文自己写出 5 项；每空 20%，逐空判分（大小写、重音、连字符不计）。",
+   "img": "mock_assets/fill_unity_temple.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Frank Lloyd Wright",
+      "Frank Wright",
+      "F. L. Wright",
+      "FL Wright",
+      "Wright"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name",
+     "ans": [
+      "Unity Temple",
+      "Unity Temple, Oak Park",
+      "Unity Temple Unitarian Universalist Church",
+      "Unitarian Temple"
+     ]
+    },
+    {
+     "label": "City",
+     "labelZh": "城市",
+     "ph": "city",
+     "ans": [
+      "Oak Park",
+      "Oak Park, Illinois",
+      "Oak Park, Chicago",
+      "Chicago",
+      "Chicago, Illinois"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "country",
+     "ans": [
+      "USA",
+      "US",
+      "United States",
+      "United States of America",
+      "America"
+     ]
+    },
+    {
+     "label": "Year",
+     "labelZh": "年份",
+     "ph": "e.g. 1900–10",
+     "ans": [
+      "1905-08",
+      "1905-1908"
+     ]
+    }
+   ],
+   "facts": "<b>Unity Temple</b> · Frank Lloyd Wright · Oak Park (Chicago), USA · 1905–08 · poured-in-place concrete + top light",
+   "explain": {
+    "en": "Unity Temple (Wright, Oak Park, Chicago, 1905–08) is an early poured-in-place concrete building: a compact cube with deep-set windows and a top-lit interior. It is not Robie House (a brick Prairie house) and not Mies's concrete towers.",
+    "zh": "Unity Temple（Wright，Oak Park，芝加哥，1905–08）是整体浇筑混凝土的早期重要实例：紧凑立方体量、深嵌窗与顶部采光的室内。它不是砖砌草原住宅 Robie House，也不是 Mies 的混凝土塔楼。"
+   },
+   "id": "bigfill-12",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Please recognize this building (architect, name of the building, in which state it was built)! (original paper Q8)",
+   "sub": "上届原卷 Q8 原题（12 分）：原卷给平面图 + 三栏表，只填 <b>Architect / Building / Country</b> 三栏（这里就是 3 个空，每空 1/3）。",
+   "img": "mock_assets/exam_q8_baker.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Alvar Aalto",
+      "Aalto",
+      "Hugo Alvar Henrik Aalto"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name, city / university",
+     "ans": [
+      "Baker House, MIT, Cambridge, Massachusetts",
+      "Baker House, MIT",
+      "Baker House",
+      "Baker House, Cambridge, Massachusetts",
+      "Baker House Dormitory, MIT",
+      "Baker House, MIT, Cambridge",
+      "Baker House, Massachusetts Institute of Technology",
+      "MIT Baker House"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "state / country",
+     "ans": [
+      "United States of America (USA)",
+      "United States of America",
+      "USA",
+      "US",
+      "United States",
+      "America"
+     ]
+    }
+   ],
+   "facts": "<b>Baker House, MIT</b> · Alvar Aalto · Cambridge, Massachusetts, USA · 1946–49 · serpentine brick slab + saw-tooth ends",
+   "explain": {
+    "en": "Exam answer: Architect — Alvar Aalto; Building — Baker House, MIT, Cambridge, Massachusetts; Country — United States of America (USA). The serpentine brick slab bends so that rooms look diagonally over the Charles River, with saw-tooth ends and staggered windows. It is Aalto's postwar brick dormitory, not Mies's Farnsworth House or Viipuri Library.",
+    "zh": "原卷答案：Architect — <b>Alvar Aalto</b>；Building — <b>Baker House, MIT, Cambridge, Massachusetts</b>；Country — <b>United States of America (USA)</b>。蛇形砖板楼沿查尔斯河展开，让宿舍斜向望河；两端锯齿、窗错位。它是 Aalto 战后砖砌宿舍（不是 Mies 的 Farnsworth，也不是 Viipuri 图书馆）。"
+   },
+   "id": "bigfill-13",
+   "cat": "bigid"
+  },
+  {
+   "type": "imgfill",
+   "title": "Please recognize this building (architect, name of the building, in which state it was built)! (original paper Q9)",
+   "sub": "上届原卷 Q9 原题（12 分）：原卷给德绍包豪斯平面图 + 三栏表（Architect / Building / Country）；讲义 p57 在 Walter Gropius 外还列了 Adolf Meyer。每空 1/3。",
+   "img": "mock_assets/exam_q9_dessau.jpg",
+   "blanks": [
+    {
+     "label": "Architect",
+     "labelZh": "建筑师",
+     "ph": "full name",
+     "ans": [
+      "Walter Gropius",
+      "Gropius",
+      "Walter Gropius and Adolf Meyer",
+      "Gropius and Meyer",
+      "Walter Gropius & Adolf Meyer",
+      "Adolf Meyer and Walter Gropius",
+      "Adolf Meyer",
+      "Walter Adolph Gropius"
+     ]
+    },
+    {
+     "label": "Building",
+     "labelZh": "建筑",
+     "ph": "building name, city",
+     "ans": [
+      "Bauhaus Building, Dessau",
+      "Bauhaus Building",
+      "Bauhaus Dessau",
+      "Bauhaus",
+      "Bauhaus Building, Dessau, Germany",
+      "Dessau Bauhaus",
+      "Bauhaus School, Dessau",
+      "Bauhaus School"
+     ]
+    },
+    {
+     "label": "Country",
+     "labelZh": "国家",
+     "ph": "state / country",
+     "ans": [
+      "Germany",
+      "German Reich",
+      "Deutschland"
+     ]
+    }
+   ],
+   "facts": "<b>Bauhaus Building, Dessau</b> · Walter Gropius (with Adolf Meyer) · Dessau, Germany · 1925–26 · pinwheel plan + bridge + glass workshop wing",
+   "explain": {
+    "en": "Exam answer: Architect — Walter Gropius (slide p.57 also lists Adolf Meyer); Building — Bauhaus Building, Dessau; Country — Germany. The plan is a pinwheel: glazed curtain-wall workshop wing, a bridge over the public road, studios, canteen and dormitory wings. The 1923 Weimar sample house (Haus am Horn) is by Georg Muche, not Gropius.",
+    "zh": "原卷答案：Architect — <b>Walter Gropius</b>（讲义 p57 同时列了 Adolf Meyer）；Building — <b>Bauhaus Building, Dessau</b>；Country — <b>Germany</b>。平面是风车形：玻璃幕墙车间翼、跨公共道路的桥、工作室、食堂与宿舍翼。1923 年魏玛样板房 Haus am Horn 是 Georg Muche 设计，不是 Gropius。"
+   },
+   "id": "bigfill-14",
+   "cat": "bigid"
+  },
+  {
+   "type": "order",
+   "title": "Order the planimetries of Villa Savoye from first to third floor (original paper Q10).",
+   "sub": "上届原卷 Q10 原题（12 分）。按原卷图号 <b>A / B / C</b> 排 <b>一层 → 二层 → 三层</b>；原卷编号：C = First floor（底层）、A = Second floor（起居层）、B = Third floor（屋顶）。再点一次可移出。",
+   "items": [
     {
      "t": "A",
      "img": "mock_assets/sav_A.png"
     },
     {
-     "t": "C",
+     "t": "B",
      "img": "mock_assets/sav_C.png"
+    },
+    {
+     "t": "C",
+     "img": "mock_assets/sav_B.png"
     }
    ],
    "ans": [
+    2,
     0,
-    1,
-    2
+    1
    ],
    "explain": {
-    "en": "B → A → C. Ground floor B: curved glazed entrance hall E, garage G, ramp start, fewest rooms. First floor A: most rooms, the square gridded roof garden T, living room L. Roof C: smallest, the semicircular solarium S. The ramp R appears on all three levels along the central axis.",
-    "zh": "<b>B → A → C</b>。底层 B：弧形玻璃门厅 E + 车库 G + 坡道起点，房间最少；二层 A：房间最多 + 大片方格屋顶花园 T + 客厅 L；屋顶 C：面积最小 + 半圆弧墙围合的日光浴室 S。坡道 R 在三层中轴线上都有。"
+    "en": "Exam answer: C → A → B. C (first floor / ground): curved glazed entrance E, garage G, start of the ramp R, fewest rooms. A (second floor): living room L, most rooms, the square gridded roof terrace T. B (third floor): the solarium S enclosed by the curved wall. The ramp R appears on all three levels along the central axis. Labels follow the original paper: C = first, A = second, B = third.",
+    "zh": "原卷答案 <b>C → A → B</b>：C（First floor，底层）有弧形玻璃入口 E、车库 G、坡道 R 起点，房间最少；A（Second floor，起居层）有客厅 L、大片方格屋顶露台 T，房间最多；B（Third floor，屋顶）是曲墙围合的日光浴平台 S。坡道 R 在三层中轴都出现。按原卷图号：C 一层、A 二层、B 三层。"
    },
    "id": "plan-01",
    "cat": "plan"
@@ -3451,6 +6622,80 @@
     "zh": "Maisons Jaoul（1954–56）→ Seagram（1958）→ Palazzo del Lavoro（1959–61）→ Free University Berlin（1964–73）→ Neue Nationalgalerie（1968）。"
    },
    "id": "plan-10",
+   "cat": "plan"
+  },
+  {
+   "type": "order",
+   "title": "Arrange the four projects in chronological order, from earliest to latest (original paper Q7).",
+   "sub": "上届原卷 Q7 原题（8 分）。按年代从早到晚点击四张图（再点一次可移出）。注意：D 以讲义图版的出版年份计；A 以原馆建成年份计，不是 1986 重建年。",
+   "items": [
+    {
+     "t": "A",
+     "img": "mock_assets/q7_A.jpg"
+    },
+    {
+     "t": "B",
+     "img": "mock_assets/q7_B.jpg"
+    },
+    {
+     "t": "C",
+     "img": "mock_assets/q7_C.jpg"
+    },
+    {
+     "t": "D",
+     "img": "mock_assets/q7_D.jpg"
+    }
+   ],
+   "ans": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "explain": {
+    "en": "Exam answer: D → C → A → B. D: Claude-Nicolas Ledoux, House for Two Artists, 1804 (date of the published plate shown in the lectures). C: Louis Sullivan, Carson, Pirie, Scott Building, Chicago, begun 1899. A: Ludwig Mies van der Rohe with Lilly Reich, Barcelona Pavilion, 1929. B: Lúcio Costa, Plano Piloto, Brasília, 1957 proposal. Note the two conventions stated in the answer note: D follows the lecture plate/publication year, A follows the original 1929 pavilion (1986 is the reconstruction).",
+    "zh": "原卷答案 <b>D → C → A → B</b>。D：Ledoux《House for Two Artists》，按讲义图版出版年 1804；C：Sullivan 的 Carson, Pirie, Scott（芝加哥，1899 始建）；A：Mies 与 Lilly Reich 的 Barcelona Pavilion（1929 原馆）；B：Lúcio Costa 的 Brasília Plano Piloto（1957 方案）。特别提醒：D 按图版出版年排序，A 按 1929 原馆排（1986 是重建年）。"
+   },
+   "id": "plan-11",
+   "cat": "plan"
+  },
+  {
+   "type": "pairs",
+   "title": "Q10 (part 2): match each letter on the Villa Savoye plans to the space it marks.",
+   "sub": "上届原卷 Q10 原题第二部分（12 分里的一部分）：原卷要在图 A / B / C 上标出 E、T、L、R、S、G。注：三张图的 R 是同一条坡道。",
+   "pairs": [
+    {
+     "l": "E",
+     "r": "Entrance"
+    },
+    {
+     "l": "T",
+     "r": "Terrace"
+    },
+    {
+     "l": "L",
+     "r": "Living room"
+    },
+    {
+     "l": "R",
+     "r": "Ramp"
+    },
+    {
+     "l": "S",
+     "r": "Solarium"
+    },
+    {
+     "l": "G",
+     "r": "Garage"
+    }
+   ],
+   "lh": "Letter（原卷标号）",
+   "rh": "Space（空间名称）",
+   "explain": {
+    "en": "Exam key and locations: E Entrance — centre of the curved glazed wall at the bottom of C (first/ground floor); T Terrace — the outdoor paved square on the right side of A (second floor); L Living room — the long rectangular hall at the bottom of A; R Ramp — the narrow central strip on all three plans (same ramp at different levels); S Solarium — the curved-wall enclosure at the bottom of B (third/roof level); G Garage — the large space to the right of the ramp on C.",
+    "zh": "原卷标号与位置：E 主入口 —— C 图（一层 / 底层）下方弧形外墙正中；T 露台 —— A 图（二层）右侧室外铺地区域；L 起居室 —— A 图下方长方形大厅；R 坡道 —— 三张图中央的狭长通道（同一条坡道在不同层）；S 日光浴平台 —— B 图（三层 / 屋顶）下方曲墙围合区；G 车库 —— C 图坡道右侧的大空间。"
+   },
+   "id": "plan-12",
    "cat": "plan"
   },
   {
