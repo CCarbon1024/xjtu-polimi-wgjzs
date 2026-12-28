@@ -178,3 +178,15 @@ body.quizmode .qhint{display:block}
 /* deep links from handbooks (building name -> slide page) */
 .page:target{border-color:var(--red);box-shadow:0 0 0 2px rgba(168,57,42,.25),0 10px 26px rgba(0,0,0,.07)}
 @media print{.page:target{box-shadow:none;border-color:var(--line)}}
+
+/* return-to-handbook pill (arriving from building-name deep link) */
+.backhand{position:fixed;right:18px;bottom:18px;z-index:80;display:inline-flex;align-items:center;gap:5px;
+  padding:9px 16px;border-radius:99px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;
+  letter-spacing:.02em;text-decoration:none;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 8px 24px rgba(29,27,24,.24);transition:background .15s,transform .15s}
+.backhand:hover{background:var(--red);color:#fff;transform:translateY(-1px)}
+.backhand:active{transform:translateY(0)}
+@media (max-width:640px){.backhand{right:12px;bottom:12px;padding:8px 13px;font-size:12.5px}}
+@media print{.backhand{display:none!important}}
+@media (max-width:640px){.chk{white-space:normal;align-items:flex-start;line-height:1.4}.chk input{flex:none;margin-top:3px}}
+@media (max-width:640px){.chk{white-space:normal;align-items:flex-start;line-height:1.4}.chk input{flex:none;margin-top:3px}}

@@ -50,3 +50,46 @@
   else window.addEventListener('load', jump);
   window.addEventListener('hashchange', jump);
 })();
+
+
+/* return pill: after jumping here from a building name in the handbooks */
+(function(){
+  var KEY = 'wjjs_ret_v1';
+  var map = {
+    '外建史2_两天冲刺复习.html': {h: '../外建史2_两天冲刺复习.html', lab: '\u2190 \u8fd4\u56de\u4e24\u5929\u51b2\u523a'},
+    '外建史2_按题型复习清单.html': {h: '../外建史2_按题型复习清单.html', lab: '\u2190 \u8fd4\u56de\u6309\u9898\u578b\u6e05\u5355'}
+  };
+  function saved(){
+    try{
+      var s = JSON.parse(sessionStorage.getItem(KEY) || 'null');
+      if(s && s.f && s.t && Date.now() - s.t < 6 * 3600 * 1000) return s;
+    }catch(e){}
+    return null;
+  }
+  function mount(){
+    if(document.getElementById('backHandbook')) return;
+    var s = saved();
+    if(!location.hash && !s) return;
+    var info = (s && map[s.f]) || map['外建史2_两天冲刺复习.html'];
+    var a = document.createElement('a');
+    a.id = 'backHandbook';
+    a.className = 'backhand';
+    a.href = info.h;
+    a.textContent = info.lab;
+    a.title = '\u56de\u5230\u521a\u624d\u90a3\u4e00\u9875\u7684\u4f4d\u7f6e';
+    a.addEventListener('click', function(){
+      var cur = saved();
+      try{
+        sessionStorage.setItem('wjjs_go_v1', JSON.stringify({
+          f: (cur && cur.f) || '外建史2_两天冲刺复习.html',
+          y: cur ? cur.y : 0,
+          t: Date.now()
+        }));
+      }catch(e){}
+    });
+    document.body.appendChild(a);
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
+  else mount();
+  window.addEventListener('pageshow', mount);
+})();
