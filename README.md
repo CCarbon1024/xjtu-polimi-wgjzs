@@ -71,6 +71,7 @@ server {
 外建史2_复习网站/
 ├── index.html                      ← 站点首页（门户导航，部署入口）
 ├── favicon.svg
+├── 水印预览.html                   「庞然大物」水印规范与预览（可现场调参、下载 PNG）
 ├── README.md                       ← 本文件
 ├── start-windows.bat / start-mac.command
 │
@@ -85,7 +86,8 @@ server {
 ├── 外建史2_题库.json               全面版 378 题结构化题库（含选项逐条解析 optEx、识图填空 blanks 与答案别名、tier 标记，可导入 Anki / 二次加工）
 ├── 外建史2_题库_核心版.json         核心版 233 题结构化题库
 │
-├── assets/                        冲刺手册、题型清单与识图题用的 77 张配图
+├── assets/                        冲刺手册、题型清单与识图题用的 77 张配图 + 水印文件 watermark-*
+├── tools/build_watermark.py       水印矢量稿生成脚本（换字 / 换字体 / 换印色后重跑）
 ├── mock_assets/                   模拟卷、原卷真题图与识图填空用的 55 张配图
 │
 ├── PPT逐页双语讲解/               20 讲 · 1767 页逐页双语讲解
@@ -101,7 +103,34 @@ server {
     └── 外建史2_模拟试卷_答案卷.pdf       15 页（A p1–5 / B p6–10 / C p11–15）
 ```
 
-## 三、常见问题
+---
+
+## 三、水印：庞然大物
+
+全站 29 个页面都挂了一层「庞然大物」平铺水印（默认 9% 朱砂、−24° 倾角、420px 一砖），首页与预览页的页脚另盖一枚 2×2 朱文方印。字形已转曲，不依赖访客本机字体；纯 CSS 实现，离线与 `file://` 直接打开同样生效，打印时自动再淡三成。
+
+- 规范与预览：打开 `水印预览.html`，可拖动滑杆现场调浓度 / 倾角 / 砖宽，并下载透明底 PNG
+- 样式入口：每页 `<head>` 里的 `<link rel="stylesheet" href="assets/watermark.css">`（PPT 子目录页面为 `../assets/watermark.css`）；新增页面照此加一行即可带上水印
+- 改全站：改 `assets/watermark.css` 里 `:root` 的变量即可
+
+| 变量 / 开关 | 默认 | 作用 |
+|---|---|---|
+| `--prdw-opacity` | `.09` | 平铺层浓度，建议 0.07–0.11，超过 0.14 开始压正文 |
+| `--prdw-angle` | `-24deg` | 平铺倾角，`0` 为水平 |
+| `--prdw-tile` | `420px` | 单块砖宽度（≤720px 小屏自动降到 300px） |
+| `--prdw-seal-size` | `54px` | `.prdw-seal` 印章边长 |
+| `--prdw-lockup-w` | `320px` | `.prdw-lockup` 横版标版宽度 |
+| `data-prdw="off"` | — | 加在某一页 `<html>` 上关闭该页平铺水印 |
+
+- 单页关闭：给该页 `<html>` 加 `data-prdw="off"`，或删掉那一行 `<link>`
+- 盖印章：`<i class="prdw-seal" style="--prdw-seal-size:42px"></i>`　放标版：`<span class="prdw-lockup" style="--prdw-lockup-w:360px"></span>`
+- 文件：`assets/watermark-tile.svg / .png`（平铺砖）、`watermark-seal.svg / .png`（印章 800×800）、`watermark-lockup.svg / .png`（标版 1240×328），PNG 均为透明底
+- 想换字 / 换字体 / 换印色：改 `tools/build_watermark.py` 顶部常量后重跑 `python tools/build_watermark.py`（并重新导出 PNG）
+
+---
+
+## 四、常见问题
+
 
 | 问题 | 说明 |
 |---|---|
@@ -111,3 +140,4 @@ server {
 | 手机能用吗 | 能。页面已适配手机宽度，可把整个文件夹放到手机本地或部署到公网后用手机浏览器访问 |
 | 文件有点大 | 主要是 `PPT逐页双语讲解/assets/pages` 里的 1767 张课件原页图（约 147 MB），用于点击放大看平面图，不建议删减 |
 | 能打印吗 | 四份 PDF 就是 A4 打印版；网页版也可以用浏览器「打印 / 另存为 PDF」 |
+| 水印能改或关掉吗 | 能。改 `assets/watermark.css` 的变量即可影响全站；单页关闭给 `<html>` 加 `data-prdw="off"` 或删掉那行 `<link>`；详见第三节与 `水印预览.html` |

@@ -390,6 +390,7 @@ main{max-width:1060px;margin:0 auto;padding:0 20px 70px}
 .mastrow .mtip b{color:var(--ink);font-weight:600}
 @media(max-width:640px){.qhead{flex-wrap:wrap;gap:6px 8px}.qhead .mast{font-size:11.5px;padding:2px 10px 3px 8px}.mastrow{padding:8px 10px}}
 </style>
+<link rel="stylesheet" href="assets/watermark.css">
 </head>
 <body>
 <header class="top"><div class="topin">
@@ -446,7 +447,7 @@ main{max-width:1060px;margin:0 auto;padding:0 20px 70px}
     <div class="cats" id="catGrid"></div>
 
     <div class="footnote">
-      <span><b>快捷键</b>：1–9 选选项 · Enter 提交 / 下一题</span>
+      <span><b>快捷键</b>：1–9 选选项 · Enter 提交 / 下一题 · 多空填空 Enter 逐空前进，写完才提交</span>
       <span><b>说明</b>：每题解析为中英双语；答错时显示“你的选项为什么错”＋其余错误选项辨析；简答为自评，点“显示参考答案”对照后自选掌握与否；每道题右上角都有「☆ 标为熟练 / ★ 已熟练」按钮，可随时手动改</span>
       <button class="linkbtn" id="resetBtn">清空练习记录</button>
     </div>
@@ -687,11 +688,11 @@ const BANK = [{"type": "single", "title": "When does modernity in architecture b
     return {
       single: '点击选项作答 · 快捷键 1–' + (q.opts ? q.opts.length : 4),
       multi: '选满 ' + (q.pick || 2) + ' 项后提交 · 快捷键 1–' + (q.opts ? q.opts.length : 5),
-      fill: '输入英文术语后提交 · Enter 提交',
+      fill: '输入英文术语 · Enter 下一空 / 全部写完再提交',
       pairs: '先点左边，再点右边；已配对的再点一次可取消',
       order: '按顺序点击卡片；再点一次可移出 · 点满自动判分',
       imgseq: '看大图，依次回答 楼 / 人 / 国 三问',
-      imgfill: '看大图，自己用英文写出各栏 · Enter 提交',
+      imgfill: '看大图，自己用英文写出各栏 · Enter 下一空 / 全部写完再提交',
       self: '先用英文在脑子里说一遍，再看参考答案'
     }[q.type] || '';
   }
@@ -959,8 +960,23 @@ const BANK = [{"type": "single", "title": "When does modernity in architecture b
       grade(okCount / q.blanks.length);
     }
     submit.addEventListener('click', doSubmit);
-    inputs.forEach(function (inp) {
-      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); doSubmit(); } });
+    inputs.forEach(function (inp, idx) {
+      inp.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter' || e.isComposing || e.keyCode === 229) return;
+        // Enter 由输入框自己接管：多空时逐空前进，最后一空且全部写完才提交（不再冒泡到全局触发下一题）
+        e.preventDefault();
+        e.stopPropagation();
+        if (S.answered) return;
+        if (idx < inputs.length - 1) {
+          inputs[idx + 1].focus();
+          inputs[idx + 1].select();
+          return;
+        }
+        for (var k = 0; k < inputs.length; k++) {
+          if (!inputs[k].value.trim()) { inputs[k].focus(); inputs[k].select(); return; }
+        }
+        doSubmit();
+      });
     });
     if (inputs[0]) inputs[0].focus();
   }
@@ -1475,8 +1491,11 @@ const BANK = [{"type": "single", "title": "When does modernity in architecture b
         return;
       }
       if (view !== 'quiz' || !S) return;
+      if (e.isComposing || e.keyCode === 229) return; // 输入法选词中的回车不算提交
       var tag = (e.target && e.target.tagName) || '';
       if (e.key === 'Enter') {
+        // 输入框内的 Enter 交给 renderFill 自己处理（逐空前进 / 全部写完才提交）
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
         if (S.answered) { e.preventDefault(); nextQ(); }
         else {
           var sub = $('#submit');
@@ -1484,7 +1503,7 @@ const BANK = [{"type": "single", "title": "When does modernity in architecture b
         }
         return;
       }
-      if (/^[1-9]$/.test(e.key) && tag !== 'INPUT' && !S.answered) {
+      if (/^[1-9]$/.test(e.key) && tag !== 'INPUT' && tag !== 'TEXTAREA' && !e.ctrlKey && !e.metaKey && !e.altKey && !S.answered) {
         var opts = $$('#area .opt');
         var idx = +e.key - 1;
         if (opts[idx] && !opts[idx].classList.contains('locked')) { e.preventDefault(); opts[idx].click(); }
